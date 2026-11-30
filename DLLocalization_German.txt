@@ -6,7 +6,7 @@ Sprache
 FOLGE UNS
 Wird geladen
 Würfel Erhalten
-für das beste spielerlebnis\nkopfhörer verwenden
+für das beste Spielerlebnis\nKopfhörer verwenden
 Video nicht verfügbar
 Sieh dir ein Video an, um es vorübergehend freizuschalten
 Kostenlos Freischalten
@@ -17,7 +17,7 @@ Neues Level freigeschaltet:
 Unbegrenzte Würfel
 Aufladung in: {0}
 Würfel aufgeladen. Lass uns wieder tanzen!
-zum starten tippen
+zum Starten tippen
 OK
 Ja
 Nein
@@ -74,7 +74,7 @@ Barrierefreiheit
 Schaffst du X% in Dancing Line? Spiel mit mir!
 Debug-Protokolle Anzeigen
 Standardeinstellungen Wiederherstellen
-Rechtliches Und Datenschutz
+Rechtliches und Datenschutz
 Bevor du die App nutzt, musst du unserer Endbenutzer-Lizenzvereinbarung und Datenschutzerklärung zustimmen.
 Akzeptieren und fortfahren
 Spiel beenden
@@ -125,7 +125,7 @@ Pazifismus
 Erreiche den friedlichen Handlungsverlauf in Der Krieg
 Party zum 2. Jubiläum
 Frohe Weihnachten …\nund alles Gute zum 2. Jubiläum
-Meister Ohne Edelsteine
+Meister ohne Edelsteine
 Begegne einem aus dem Kerker Geflohenen in Das Abenteuer
 Sternenhimmel
 Der Sternenhimmel verspricht wunderbare Überraschungen
@@ -238,7 +238,7 @@ Das Fünfte Jubiläum
 Das Chaos
 Die Kathedrale
 Die Kathedrale
-Die Geschichte Des Seemanns
+Die Geschichte des Seemanns
 Die Legende des Assassinen
 Der Chinesische Garten
 Das Rennen
@@ -261,7 +261,7 @@ Die Reise Durch Indien
 Der Krieg
 Das Geheimnis
 Der Fußball
-Die Entwicklung Des Hip-Hop
+Die Entwicklung des Hip-Hop
 Ostern
 Das Frühlingswiegenlied
 Das Halloween-Rätsel
@@ -331,7 +331,7 @@ Ausverkauft
 Sterne × {0}
 Würfel × {0}
 Herausforderung
-Dienstag Bis Sonntag
+Dienstag bis Sonntag
 Regeln
 Schließe dieses Level perfekt ab, um Noten zu erhalten!
 Die Noten-Herausforderung ist beendet. Versuche es später erneut!
@@ -347,12 +347,12 @@ Bowlingkugel
 Tennisball
 Herausforderung Abgeschlossen: #Level#
 Download über mobile Daten fortsetzen?
-Warnung Zu Mobilen Daten
+Warnung zu Mobilen Daten
 Fehler
 Ein unbekannter Fehler ist aufgetreten!
 Mauszeiger Ausblenden
 Bei Inaktivität
-Während Des Spielens
+Während des Spielens
 Nie
 Offiziell
 Remix
@@ -516,13 +516,13 @@ Stereo
 7.1-Surround
 Level Auswählen
 Levelsammlung
-Auf Steam kaufen
+Auf Steam Kaufen
 Kaufe und installiere diesen DLC im Steam-Shop
 Klassiker
 Level Einreichen
 {0}s
 {0}m {1}s
-{0}h {1}m {3}s
+{0}h {1}m {2}s
 {0}h {1}m
 Update-Download fehlgeschlagen. Erneut versuchen?
 Neue Updates verfügbar. Download von {0} erforderlich. Fortfahren?
@@ -576,7 +576,7 @@ Audio
 Gesamtlautstärke
 Steam-Client konnte nicht initialisiert werden. Bitte starte das Spiel neu.
 Verbindung zum Steam-Client nicht möglich. Stelle sicher, dass Steam läuft, und starte das Spiel neu.
-der Steam-client scheint veraltet zu sein. bitte aktualisiere Steam.
+Der Steam-Client scheint veraltet zu sein. Bitte aktualisiere Steam.
 Steam-Fehler
 Der Steam-Cloud-Spielstand ist beschädigt und kann nicht gelesen werden.\nMöglicherweise hast du das Spiel während des Speicherns beendet, sodass unvollständige Daten gespeichert wurden.\nDas Spiel hat versucht, den Spielstand aus dem lokalen Cache zu lesen, aber auch das ist fehlgeschlagen.\nDu kannst das Spiel mit einem neuen Spielstand starten. Möchtest du fortfahren?
 Steam-Cloud-Fehler

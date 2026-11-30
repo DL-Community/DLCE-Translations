@@ -5,16 +5,16 @@ Dancing Line
 Språk
 GILLA OSS
 Laddar
-Få kuber
+Få Kuber
 för bästa upplevelsen\nanvänd hörlurar
 Video inte tillgänglig
 Titta på en video för att låsa upp tillfälligt
-Lås upp gratis
+Lås Upp Gratis
 Lås upp
 Ny bana upplåst:
-Få {0} gratis
-Köp {0} kuber
-Obegränsat med kuber
+Få {0} Gratis
+Köp {0} Kuber
+Obegränsat med Kuber
 Laddas om om: {0}
 Kuberna har laddats om. Nu dansar vi igen.
 tryck för att börja
@@ -26,7 +26,7 @@ Av
 Avbryt
 Pausat
 Kvalitet
-Mycket låg
+Mycket Låg
 Låg
 Medel
 Hög
@@ -36,10 +36,10 @@ Kantutjämning
 Ljud
 VSync
 Synkronisering
-Automatisk justering
+Automatisk Justering
 Musikfördröjning
 Tryckåterkoppling
-Bekräfta avslut
+Bekräfta Avslut
 Vill du avsluta spelet?
 Om
 Version
@@ -51,8 +51,8 @@ Slutanvändarlicensavtal
 Integritetspolicy
 Discord
 Visningsläge
-Exklusivt helskärmsläge
-Fönster i helskärm
+Exklusivt Helskärmsläge
+Fönster i Helskärm
 Fönsterläge
 Stående
 Liggande
@@ -64,7 +64,7 @@ Behöver #X%# till för #Slutförande#
 Gratis
 Fortsätt
 Sök
-Radera data
+Radera Data
 Speldata har återställts. Starta om spelet.
 Dina speldata raderas när processen är klar. Fortsätt med försiktighet.
 Observera att när du slutför processen raderas dina Dancing Line-data (inklusive personuppgifter och andra data som skapats när du använt Dancing Line-produkter) permanent och kan inte återställas. Tänk efter noga innan du fortsätter.
@@ -72,27 +72,27 @@ Radera
 Raderar data…\nDina sparfiler i molnet och lokalt rensas
 Tillgänglighet
 Kan du slå X% i Dancing Line? Kom och spela med mig!
-Visa felsökningsloggar
-Återställ standardinställningar
-Juridik och integritet
+Visa Felsökningsloggar
+Återställ Standardinställningar
+Juridik och Integritet
 Innan du använder appen måste du godkänna vårt slutanvändarlicensavtal och vår integritetspolicy.
 Godkänn och fortsätt
 Avsluta spelet
-Storlek på I/O-buffert
-Ljudutgångens latens
-Tryckinmatningens latens
+Storlek på I/O-Buffert
+Ljudutgångens Latens
+Tryckinmatningens Latens
 BETAVERSION ##UID# SPRID INTE
 Gyroskopeffekter
 Game Center
 Hämta
-Dagliga gratisstjärnor
+Dagliga Gratisstjärnor
 Kan hämtas om {0}
 Utrustad
 Utrusta
-Gratis återupplivningar: {0}/{1}
+Gratis Återupplivningar: {0}/{1}
 Vill du använda {0} stjärnor för att låsa upp hjälplinjen tillfälligt?
 Kunde inte hämta dagliga gratisstjärnor. Tidsverifieringen misslyckades.
-Avancerade inställningar
+Avancerade Inställningar
 Den här inställningen gäller endast den aktuella banan och låter dig justera varje bana individuellt utifrån den globala musikfördröjningen.\n\n<b>Faktisk fördröjning = Banans fördröjning + Global fördröjning</b>
 Belöningar
 Belöningar: {0}
@@ -110,13 +110,13 @@ Prestationer
 [Dold] 
 Klarad: #x#
 #x# - Klarad
-#x# - 10 diamanter
-#x# - 3 kronor
+#x# - 10 Diamanter
+#x# - 3 Kronor
 Klara #x#
 Samla alla diamanter i #x#
 Samla alla kronor i #x#
-Drakonias hemlighet
-Hitta minst en dold väg i Drakonias berättelser
+Drakonias Hemlighet
+Hitta minst en dold väg i Drakonias Berättelser
 Är det Paimon?
 Ska vi utforska området framför oss senare?
 L.A.B.Y.R.I.N.T.
@@ -125,14 +125,14 @@ Pacifism
 Välj den fredliga berättelsevägen i Kriget
 Tvåårsfest
 God jul……\noch grattis på tvåårsdagen
-Mästare utan ädelstenar
+Mästare utan Ädelstenar
 Möt en rymling från fängelsehålan i Äventyret
 Stjärnhimmel
 Den stjärnklara himlen lovar härliga överraskningar
 Tangentbindningar
 Väntar på inmatning…\nTryck på den tangent eller kontrollknapp du vill använda
 Tillbaka
-Pausa spelet
+Pausa Spelet
 Figurkontroll
 Hjälplinje
 Inställningar
@@ -166,13 +166,13 @@ Höger Alternativ
 Meny
 Klarad
 Kontrollpunkt
-God jul
+God Jul
 Samla
 Tryck
 Det här hade inte varit möjligt utan dig.\nVi hör ihop.
 Varför…
 Allt blir värre…
-Världens slut
+Världens Slut
 Följ din egen stjärna! – Dante
 När du väl har flugit kommer du att vandra med blicken mot himlen \n\t\t\t\t\t\t\t\t Leonardo da Vinci
 Du är inte ensam.
@@ -183,8 +183,8 @@ Papper
 Zeus
 Kaos
 Berg
-Kinesisk pensel
-Magisk häxa
+Kinesisk Pensel
+Magisk Häxa
 Slingra
 Dominobrickor
 Modul
@@ -195,22 +195,22 @@ Val
 Snödimma
 Stalagmit
 Clown
-Flygande moln
+Flygande Moln
 Orm
 Gelé
-Magisk mantel
+Magisk Mantel
 Bombskelett
 Ballong
 Eldklot
 Pyramid
 Boll
-Turkos boll
-Svart boll
-Enkel boll
+Turkos Boll
+Svart Boll
+Enkel Boll
 Basketboll
 Stjärnkraft
 Robot
-Namnlös bana
+Namnlös Bana
 Början
 Tiden
 Pianot
@@ -218,7 +218,7 @@ Stranden
 Vintern
 Savannen
 Västern
-Alla hjärtans dag
+Alla Hjärtans Dag
 Halloween
 Gränden
 Öknen
@@ -238,36 +238,36 @@ Femårsjubileet
 Kaoset
 Katedralen
 Katedralen
-Sjömannens berättelse
-Lönnmördarens legend
-Den kinesiska trädgården
+Sjömannens Berättelse
+Lönnmördarens Legend
+Den Kinesiska Trädgården
 Kapplöpningen
-Kommer snart
+Kommer Snart
 Slutet - Theo5970
 Romantiken
 Våren
-Det kinesiska nyåret
+Det Kinesiska Nyåret
 Samurajen
-Drakonias berättelser
-Den fula ankungen
+Drakonias Berättelser
+Den Fula Ankungen
 Tv-spelet
 Uttåget
 Havet
 Stjärntecknet Oxen
-Dröm om himlen
+Dröm om Himlen
 Basketbollen
 Julfesten
-Den indiska resan
+Den Indiska Resan
 Kriget
 Mysteriet
 Fotbollen
-Hiphopens utveckling
+Hiphopens Utveckling
 Påsken
-Vårens vaggvisa
+Vårens Vaggvisa
 Halloweenpusslet
 Nöjesparken
 Faded - Alan Walker
-Faded (handledningsversion)
+Faded (Handledningsversion)
 Despacito
 Alone - Alan Walker
 Zenträdgården
@@ -287,41 +287,41 @@ Duggregnet
 Vandringen
 Tomheten
 Minnet
-Vredens storm
+Vredens Storm
 Ingen
 Tomteluva
 Bambusnurra
 Trollkarlshatt
-Mexikansk hatt
+Mexikansk Hatt
 Plommonstop
-Söt hundhatt
+Söt Hundhatt
 Ande
 Råtta
 En ny bana laddas ned
 Behåll internetanslutningen
 Inmatningsindikator
 Det gick inte att ladda ned banan
-Rensa cache
+Rensa Cache
 Cachelagrade data, till exempel nedladdade banor och musik, kommer att raderas. Vill du fortsätta?
 Den nuvarande versionen #Current# är för gammal. Du måste uppdatera till minst #Latest# för att spela.
 Det gick inte att läsa in annonsinställningarna
 Försök igen
-Söker efter uppdateringar…
-Uppdaterar inställningar
-Laddar ned uppdateringar
+Söker Efter Uppdateringar…
+Uppdaterar Inställningar
+Laddar Ned Uppdateringar
 Resan är inte över…
 Mer är på väg…
 Tack till alla Dancing Line-spelare!
-Uppdatering krävs
-Global synkroniseringsjustering
-Synkroniseringsjustering för bana
-Automatisk korrigering
+Uppdatering Krävs
+Global Synkroniseringsjustering
+Synkroniseringsjustering för Bana
+Automatisk Korrigering
 Dela
-Kopiera text
-Spara bild
-Kopiera bild
+Kopiera Text
+Spara Bild
+Kopiera Bild
 Välj vad som ska rensas
-Rensa spelframsteg
+Rensa Spelframsteg
 Nytt Rekord
 Perfekt
 Inte till salu
@@ -331,13 +331,13 @@ Slutsålt
 Stjärnor × {0}
 Kuber × {0}
 Utmaning
-Tisdag – söndag
+Tisdag – Söndag
 Regler
 Klara den här banan perfekt för att få noter!
 Notutmaningen har avslutats. Försök nästa gång!
 • Under det här evenemanget ska du samla alla diamanter och kronor och klara banan med bara en kub – och kom ihåg att du inte får återupplivas! Antar du utmaningen?\n\n• Hjälplinjer är avstängda under spelet, så allt hänger på din skicklighet!\n\n• När du har klarat banan perfekt, glöm inte att gå tillbaka till evenemangssidan och hämta dina belöningar!
 Det gick inte att ansluta till internet. Kontrollera att anslutningen är stabil och försök igen.
-Föremål inlöst
+Föremål Inlöst
 #item# har lösts in
 Vill du lösa in #item#?
 Butiken uppdateras varje måndag
@@ -345,14 +345,14 @@ Notbutiken har uppdaterats. Se vad som är nytt!
 Veckans notutmaning är nu tillgänglig. Kom och klara banorna!
 Bowlingklot
 Tennisboll
-Utmaning klarad: #Level#
+Utmaning Klarad: #Level#
 Fortsätta nedladdningen via mobildata?
-Varning för mobildata
+Varning för Mobildata
 Fel
 Ett okänt fel inträffade!
-Dölj markören
-När den är stilla
-Under spelet
+Dölj Markören
+Vid Stillastående
+Under Spelet
 Aldrig
 Officiell
 Remix
@@ -370,19 +370,19 @@ Profil
 Kontoinställningar
 Användarnamn: {0}\nAnvändar-ID: {1}
 Bildfrekvens
-Visa bildfrekvens
+Visa Bildfrekvens
 Server
-Stöd för multitouch
+Stöd för Multitouch
 Come & Get It - Selena Gomez
 Låt
 Kopierat till urklipp
 Appikon
-Exportera spelframsteg
-Importera spelframsteg
-Tomhetens träd
+Exportera Spelframsteg
+Importera Spelframsteg
+Tomhetens Träd
 Gå in på den hemliga vägen i Tomheten
 Automatiska tryckningar kanske inte fungerar korrekt förrän banan har laddats ned.
-Uppgraderar speldatabasen
+Uppgraderar Speldatabasen
 Standard
 Grön
 Duetten
@@ -392,7 +392,7 @@ Renderingsupplösning
 Auto
 Hattar
 Ta av
-Science fiction
+Science Fiction
 https://dl-community.github.io/Docs/#/en/legal/eula
 https://dl-community.github.io/Docs/#/en/legal/privacy
 https://dl-community.github.io/Docs/#/dlce/level_information
@@ -401,29 +401,29 @@ klarad
 Blå
 Gul
 Klassisk
-Ljudsessionen avbröts
+Ljudsessionen Avbröts
 Eftersom systemet har avbrutit den aktuella ljudsessionen kan spelet tillfälligt inte fortsätta. Försök undvika appar eller processer som kan störa spelets ljud och försök igen.
-Senast synkroniserad: {0}\nMolndataversion: {1}
-Synkronisera nu
+Senast Synkroniserad: {0}\nMolndataversion: {1}
+Synkronisera Nu
 Synkronisering sker för ofta
 Synkroniseringen lyckades
 Synkroniseringen misslyckades
 Molnsparning
-Senast synkroniserad
+Senast Synkroniserad
 Molndataversion
 Synkroniserar…
-Följ systemspråket
+Följ Systemspråket
 Kopiera
-Öppna extern mapp
+Öppna Extern Mapp
 Det går för närvarande inte att öppna en mapp direkt. Klicka på knappen för att kopiera följande sökväg och öppna den manuellt:\n\n#DIRECTORY#
-DL RS Games kontosystem
+DL RS Games Kontosystem
 E-post…
 Lösenord…
-Kom ihåg användaren
+Kom Ihåg Användaren
 Kontoinloggning
 Logga in
 Registrera
-Glömt lösenord
+Glömt Lösenord
 Loggar in…
 Tidsgränsen för inloggning överskreds
 Fel
@@ -436,8 +436,8 @@ Inloggningen lyckades
 Ange e-postadress
 Ange lösenord
 Genom att logga in godkänner du <b><color=#3d6ec0>DLRS GAS användarvillkor</color></b>
-Senaste kontot
-Ny inloggning
+Senaste Kontot
+Ny Inloggning
 Är du säker på att du vill ta bort kontot #name#?
 Öppnar i en extern webbläsare…
 Det här kontot har stängts av
@@ -445,7 +445,7 @@ Laddar ned användardata…
 Det gick inte att läsa in spelardata
 Logga ut
 Är du säker på att du vill logga ut från #USERNAME#?
-Bibliotek med öppen källkod
+Bibliotek med Öppen Källkod
 https://dlce.fengyan.ip-ddns.com/#/en/legal/open-source
 Statistik
 Klarade
@@ -454,21 +454,21 @@ Kronor
 Dödsfall
 Banförsök
 Återupplivningar
-Antal gånger klarad
-Insamlade diamanter
-Insamlade kronor
-Intjänade stjärnor
-Använda stjärnor
-Intjänade energikuber
-Använda energikuber
-Intjänade noter
-Använda noter
-Ägda utseenden
-Ägda hattar
+Antal Gånger Klarad
+Insamlade Diamanter
+Insamlade Kronor
+Intjänade Stjärnor
+Använda Stjärnor
+Intjänade Energikuber
+Använda Energikuber
+Intjänade Noter
+Använda Noter
+Ägda Utseenden
+Ägda Hattar
 Multisampling-kantutjämning (#SHORT#)
-Snabb approximativ kantutjämning (#SHORT#)
-Temporal kantutjämning (#SHORT#)
-Subpixelbaserad morfologisk kantutjämning (#SHORT#)
+Snabb Approximativ Kantutjämning (#SHORT#)
+Temporal Kantutjämning (#SHORT#)
+Subpixelbaserad Morfologisk Kantutjämning (#SHORT#)
 AMD FidelityFX™ Super Resolution (#SHORT#)
 Planet
 Stjärna
@@ -476,11 +476,11 @@ Gå till #LEVELNAME#
 Det här alternativet kan orsaka hack eller felaktig bildvisning under spelet.
 Varning
 Ljudenhet
-Inbyggd högtalare
+Inbyggd Högtalare
 Högtalare
 Hittade inga banor som matchar sökorden.
-Matcha alla
-Matcha någon
+Matcha Alla
+Matcha Någon
 Spelbar
 Logga in med e-postadress och lösenord
 Logga in med OAuth
@@ -499,14 +499,14 @@ Bana: #NAME#
 Utseende: #NAME#
 Hatt: #NAME#
 Noter × {0}
-Med huvudet bland molnen
+Med Huvudet Bland Molnen
 Användarvillkor
 Kontrollen av spelmiljöns integritet misslyckades.
 Steam-överlägg
 Monument Valley
 Cheetah-nalle
 Trollkarlen från Oz
-Den kinesiska draken
+Den Kinesiska Draken
 Ljudmixer
 Mono
 Stereo
@@ -514,23 +514,23 @@ Stereo
 5.0-surround
 5.1-surround
 7.1-surround
-Välj bana
+Välj Bana
 Bansamling
 Köp på Steam
 Köp och installera detta DLC i Steam-butiken
 Klassisk
-Skicka in bana
+Skicka In Bana
 {0}s
 {0}m {1}s
-{0}h {1}m {3}s
+{0}h {1}m {2}s
 {0}h {1}m
 Nedladdningen av uppdateringar misslyckades. Försöka igen?
 Nya uppdateringar finns tillgängliga. {0} måste laddas ned. Fortsätta?
-Den bortglömda fristaden
+Den Bortglömda Fristaden
 Det gick inte att söka efter uppdateringar. Försöka igen?
 Nedladdningen av uppdateringar misslyckades. Försöker igen…
 Samarbete
-Hoppa över bana
+Hoppa Över Bana
 Använda {0} noter för att hoppa över den här utmaningsbanan?
 Inte tillräckligt med noter. Du behöver minst {0} för att hoppa över.
 {0}d {1}h
@@ -551,12 +551,12 @@ Dö {0} gånger på valfri bana
 Samla {0} diamanter på valfri bana
 Samla {0} kronor på valfri bana
 Återupplivas {0} gånger på valfri bana
-Få stjärnor
-Särskild baninteraktion
+Få Stjärnor
+Särskild Baninteraktion
 Den här banan har särskilda interaktioner som kan aktiveras genom att trycka på skärmen eller hålla ned en tangent.
 Det går inte att ansluta till Steam-nätverket
 Steam Cloud
-Låst bana
+Låst Bana
 Funktion 1
 Funktion 2
 Funktion 3
@@ -565,13 +565,13 @@ Funktion 5
 Tillbaka
 Avbryt
 Köp
-Nästa bana
+Nästa Bana
 Huvudmeny
-Starta bana
-Avsluta spelet
-Föregående bana
-Föregående sida
-Nästa sida
+Starta Bana
+Avsluta Spelet
+Föregående Bana
+Föregående Sida
+Nästa Sida
 Ljud
 Huvudvolym
 Det gick inte att initiera Steam-klienten. Starta om spelet.
@@ -587,4 +587,4 @@ VARNING: LJUSKÄNSLIGHET/EPILEPTISKA ANFALL
 <b>LÄS DETTA MEDDELANDE INNAN DU SPELAR</b>\n\nEn mycket liten andel människor kan få epileptiska anfall eller förlora medvetandet när de utsätts för vissa typer av blinkande ljus eller ljusmönster. Dessa personer, och även personer utan tidigare anfall eller epilepsi, kan uppleva epileptiska symtom eller anfall när de spelar tv-spel.\n\nOm du eller någon i din familj har epilepsi eller tidigare har haft någon form av anfall ska du rådfråga läkare innan du spelar tv-spel.\n\nSLUTA OMEDELBART att spela och kontakta läkare om du eller ditt barn upplever något av följande symtom: yrsel, synförändringar, ryckningar i ögon eller muskler, ofrivilliga rörelser, medvetandeförlust, desorientering eller kramper. Föräldrar bör vara uppmärksamma på dessa symtom hos sina barn och fråga om dem.\n\nDu kan minska risken för ljuskänslighetsutlösta epileptiska anfall genom att sitta längre från skärmen, använda en mindre skärm, spela i ett väl upplyst rum och undvika att spela när du är sömnig eller trött.
 Steam-topplista
 Hjälplinje
-Lås upp bana
+Lås Upp Bana

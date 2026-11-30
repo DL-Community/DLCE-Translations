@@ -76,8 +76,8 @@ Hata Ayıklama Günlüklerini Görüntüle
 Varsayılana Sıfırla
 Yasal Bilgiler ve Gizlilik
 Uygulamayı kullanmadan önce Son Kullanıcı Lisans Sözleşmemizi ve Gizlilik Politikamızı kabul etmelisiniz.
-Kabul Et ve Devam Et
-Oyundan Çık
+Kabul et ve devam et
+Oyundan çık
 G/Ç Arabellek Boyutu
 Ses Çıkışı Gecikmesi
 Dokunma Girişi Gecikmesi
@@ -306,9 +306,9 @@ Bölüm indirilemedi
 Mevcut #Current# sürümü güncel değil. Oynamak için en az #Latest# sürümüne güncellemeniz gerekiyor.
 Reklam yapılandırmaları yüklenemedi
 Tekrar Dene
-Güncellemeler denetleniyor…
-Yapılandırmalar güncelleniyor
-Güncellemeler indiriliyor
+Güncellemeler Denetleniyor…
+Yapılandırmalar Güncelleniyor
+Güncellemeler İndiriliyor
 Yolculuk henüz bitmedi…
 Daha fazlası geliyor…
 Tüm Dancing Line oyuncularına teşekkürler!
@@ -324,7 +324,7 @@ Nelerin temizleneceğini seçin
 Oyun İlerlemesini Temizle
 Yeni Rekor
 Kusursuz
-Satılık Değil
+Satılık değil
 Nota Mücadelesi
 Nota Mağazası
 Tükendi
@@ -518,11 +518,11 @@ Bölüm Seç
 Bölüm Koleksiyonu
 Steam'den Satın Al
 Bu DLC'yi Steam Mağazası'ndan satın alıp yükleyin
-Miras
+Klasik
 Bölüm Gönderimi
 {0}sn
 {0}dk {1}sn
-{0}sa {1}dk {3}sn
+{0}sa {1}dk {2}sn
 {0}sa {1}dk
 Güncellemeler indirilemedi. Tekrar denensin mi?
 Yeni güncellemeler mevcut, {0} indirilmesi gerekiyor. Devam edilsin mi?

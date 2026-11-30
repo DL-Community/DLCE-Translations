@@ -14,7 +14,7 @@ Díghlasáil
 Díghlasáladh leibhéal nua:
 Faigh {0} Saor in Aisce
 Ceannaigh {0} Ciúb
-Ciúbanna Gan Teorainn
+Ciúbanna gan Teorainn
 Athluchtú i gceann: {0}
 Athluchtaíodh na ciúbanna. Déanaimis damhsa arís.
 tapáil chun tosú
@@ -125,7 +125,7 @@ Síochánachas
 Téigh isteach i scéal na síochána in  An Cogadh 
 Cóisir an Dara Comóradh
 Nollaig Shona……\nagus an Dara Comóradh
-Máistir Gan Seoda
+Máistir gan Seoda
 Cas le duine a d'éalaigh as dúnfort in  An Eachtra 
 Spéir Réaltach
 Geallann fairsinge na spéire réaltacha iontais aoibhne.
@@ -210,7 +210,7 @@ Liathróid Shimplí
 Liathróid Cispheile
 Cumhacht Réalta
 Róbat
-Leibhéal Gan Ainm
+Leibhéal gan Ainm
 An Tús
 An tAm
 An Pianó
@@ -242,7 +242,7 @@ Scéal an Mhairnéalaigh
 Finscéal an Fheallmharfóra
 An Gairdín Síneach
 An Rásaíocht
-Ag Teacht Go Luath
+Ag Teacht go Luath
 An Deireadh - Theo5970
 An Rómáns
 An tEarrach
@@ -288,7 +288,7 @@ An Fánaíocht
 An Folús
 An Chuimhne
 Stoirm na Feirge
-Ceann Ar Bith
+Ceann ar Bith
 Hata Nollag
 Héileacaptar Bambú
 Hata Draoi
@@ -306,7 +306,7 @@ Glanfar sonraí taisce amhail leibhéil agus ceol íoslódáilte. Ar mhaith leat
 Tá an leagan reatha #Current# as dáta. Ní mór duit nuashonrú go #Latest# ar a laghad chun imirt.
 Theip ar chumraíochtaí fógraí a lódáil
 Bain Triail Eile As
-Ag Seiceáil le haghaidh Nuashonruithe…
+Ag Seiceáil le Haghaidh Nuashonruithe…
 Ag Nuashonrú Cumraíochtaí
 Ag Íoslódáil Nuashonruithe
 Níl deireadh leis an turas fós…
@@ -320,11 +320,11 @@ Comhroinn
 Cóipeáil Téacs
 Sábháil Íomhá
 Cóipeáil Íomhá
-Roghnaigh Cad atá le Glanadh
+Roghnaigh cad atá le glanadh
 Glan Dul Chun Cinn an Chluiche
 Taifead Nua
 Foirfe
-Níl ar Díol
+Níl ar díol
 Dúshlán Nótaí
 Siopa Nótaí
 Díolta Amach
@@ -351,8 +351,8 @@ Rabhadh Sonraí Móibíleacha
 Earráid
 Tharla earráid anaithnid!
 Folaigh an Cúrsóir
-Nuair atá sé ina Stad
-Agus tú ag Imirt
+Nuair Atá Sé ina Stad
+Agus Tú ag Imirt
 Riamh
 Oifigiúil
 Athmheascadh
@@ -436,12 +436,12 @@ D'éirigh leis an logáil isteach
 Cuir isteach ríomhphost, le do thoil
 Cuir isteach pasfhocal, le do thoil
 Trí logáil isteach, aontaíonn tú le <b><color=#3d6ec0>Téarmaí Seirbhíse DLRS GAS</color></b>
-Cuntas Le Déanaí
+Cuntas le Déanaí
 Logáil Isteach Nua
 An bhfuil tú cinnte gur mhaith leat cuntas #name# a bhaint?
 Á oscailt i mbrabhsálaí seachtrach…
 Cuireadh cosc ar an gcuntas seo
-Ag Íoslódáil Sonraí Úsáideora…
+Ag íoslódáil sonraí úsáideora…
 Theip ar shonraí an imreora a lódáil
 Logáil Amach
 An bhfuil tú cinnte gur mhaith leat logáil amach as #USERNAME#?
@@ -480,7 +480,7 @@ Callaire Ionsuite
 Callairí
 Níor aimsíodh aon leibhéil a mheaitseálann na heochairfhocail.
 Meaitseáil Gach Ceann
-Meaitseáil Ceann Ar Bith
+Meaitseáil Ceann ar Bith
 Inimeartha
 Logáil isteach le ríomhphost agus pasfhocal
 Logáil isteach trí OAuth
@@ -522,7 +522,7 @@ Oidhreacht
 Leibhéal a Chur Isteach
 {0}s
 {0}m {1}s
-{0}h {1}m {3}s
+{0}h {1}m {2}s
 {0}h {1}m
 Theip ar íoslódáil nuashonruithe. Bain triail eile as?
 Tá nuashonruithe nua ar fáil. Tá íoslódáil {0} de dhíth. Lean ar aghaidh?

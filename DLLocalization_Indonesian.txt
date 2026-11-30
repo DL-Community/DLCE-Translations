@@ -15,14 +15,14 @@ Level baru terbuka:
 Dapatkan {0} Gratis
 Beli {0} Kubus
 Kubus Tak Terbatas
-Isi ulang dalam: {0}s
+Isi ulang dalam: {0}
 Kubus terisi ulang. Mari menari lagi.
 ketuk untuk bermain
 OKE
 Ya
 Tidak
 Aktif
-Tidak Aktif
+Nonaktif
 Batal
 Jeda
 Kualitas
@@ -37,7 +37,7 @@ Suara
 
 Sinkronisasi
 Penyesuaian Otomatis
-Offset Musik
+Penundaan Musik
 Umpan Balik Sentuhan
 Konfirmasi Keluar
 Apakah kamu ingin keluar dari permainan?
@@ -49,7 +49,7 @@ Tim Lokalisasi
 
 Perjanjian Lisensi Pengguna Akhir
 Kebijakan Privasi
-Server Discord Resmi
+Discord
 Mode Tampilan
 Layar Penuh Eksklusif
 Layar Penuh Tanpa Bingkai
@@ -60,7 +60,7 @@ Resolusi
 Melanjutkan dari checkpoint terakhir?
 Membutuhkan #X%# lagi untuk #Rekor Baru#
 Membutuhkan #X%# lagi untuk #Checkpoint Berikutnya#
-Membutuhkan #X%# lagi ke  #Selesai#
+Membutuhkan #X%# lagi untuk #Selesai#
 Gratis
 Lanjut
 Cari
@@ -93,7 +93,7 @@ Kebangkitan Gratis: {0}/{1}
 Apakah kamu ingin menghabiskan {0} bintang untuk membuka garis panduan sementara?
 Tidak dapat mengklaim bintang gratis setiap hari, verifikasi waktu gagal.
 Pengaturan Lanjutan
-Pengaturan ini hanya berlaku untuk level saat ini, yang memungkinkan penyesuaian individual untuk setiap level berdasarkan offset musik global.\n\n<b>Offset Aktual = Offset Level + Offset Global</b> 
+Pengaturan ini hanya berlaku untuk level saat ini, yang memungkinkan penyesuaian individual untuk setiap level berdasarkan offset musik global.\n\n<b>Offset Aktual = Offset Level + Offset Global</b>
 Hadiah
 Hadiah: {0}
 {0} Berlian dikumpulkan di level: {1}
@@ -112,7 +112,7 @@ Selesai: #x#
 #x# - Selesai
 #x# - 10 Berlian
 #x# - 3 Mahkota
-Menyelesaikan #x#
+Selesaikan #x#
 Kumpulkan semua berlian di #x#
 Kumpulkan semua mahkota di #x#
 Rahasia Dragonia
@@ -124,10 +124,10 @@ Temukan jalur tersembunyi di level  Labirin
 Pasifisme
 Masuki alur cerita perdamaian di level  Perang 
 Pesta Ulang Tahun ke-2
-Selamat Natal...... \ndan Ulang Tahun ke-2
+Selamat Natal……\ndan Ulang Tahun ke-2
 Master Tanpa Permata
 Bertemu dengan pelarian penjara bawah tanah di level  Petualangan 
-Langit Berbintang 
+Langit Berbintang
 Hamparan bintang menjanjikan kejutan yang menyenangkan
 Pemetaan Tombol
 Menunggu input...\nTekan tombol yang ingin kamu gunakan pada keyboard atau kontroler
@@ -140,7 +140,7 @@ Pengaturan
 Kiri
 Kanan
 Konfirmasi
-Mulai ulang
+Mulai Ulang
 Pencapaian
 
 
@@ -167,7 +167,7 @@ Menu
 Selesai
 
 Selamat Natal
-Dapatkan
+Kumpulkan
 Ketuk
 Ini tidak akan bisa terjadi tanpamu.\nKita adalah satu.
 Kenapa...
@@ -216,7 +216,7 @@ Waktu
 Piano
 Pantai
 Musim Dingin
-Savana 
+Savana
 Barat
 Hari Valentine
 Hari Halloween
@@ -242,7 +242,7 @@ Kisah Pelaut
 Legenda Pembunuh
 Taman Tiongkok
 Balapan
-Segera hadir
+Segera Hadir
 Akhir - Theo5970
 Romantis
 Musim Semi
@@ -277,7 +277,7 @@ Peternakan
 
 Evolusi (P13)
 Dunia Manisan
-Ruang
+Ruang Angkasa
 Penemuan - Chronos
 Petualangan
 Apokalips
@@ -288,7 +288,7 @@ Pengembaraan
 Kehampaan
 Memori
 Badai Kemarahan
-Tidak ada
+Tidak Ada
 Topi Natal
 Baling-Baling Bambu
 Topi Penyihir
@@ -312,7 +312,7 @@ Mengunduh Pembaruan
 Perjalanan belum berakhir...
 Masih banyak lagi yang akan datang...
 Terima kasih atas segalanya, pemain Dancing Line!
-Pembaruan diperlukan
+Pembaruan Diperlukan
 Penyesuaian Sinkronisasi Global
 Penyesuaian Sinkronisasi Level
 Koreksi Otomatis
@@ -442,7 +442,7 @@ Apakah kamu yakin ingin menghapus akun #name#?
 Membuka di browser eksternal...
 Akun ini telah diblokir
 Mengunduh data pengguna...
-Gagal mengunduh data pengguna
+Gagal memuat data pemain
 
 Apakah kamu yakin ingin logout dari  #USERNAME#?
 Perpustakaan Sumber Terbuka
@@ -522,11 +522,11 @@ Lawas
 Pengajuan Level
 {0} detik
 {0} menit {1} detik
-{0} jam {1} menit {3} detik
+{0} jam {1} menit {2} detik
 {0} jam {1} menit
 Gagal mengunduh pembaruan. Coba lagi?
 Pembaruan baru tersedia, diperlukan unduhan sebesar {0}. Lanjutkan?
-Surga yang Terlupakan
+Tempat Perlindungan yang Terlupakan
 Gagal memeriksa pembaruan, mau coba lagi?
 Gagal mengunduh pembaruan. Mencoba lagi…
 Kolaborasi

@@ -125,7 +125,7 @@ Pacifismo
 Segui il percorso pacifico in  La Guerra 
 Festa del 2° Anniversario
 Buon Natale……\ne buon 2° anniversario
-Maestro Senza Gemme
+Maestro senza Gemme
 Incontra un evaso dal dungeon in  L'Avventura 
 Cielo Stellato
 La distesa stellata promette piacevoli sorprese
@@ -210,7 +210,7 @@ Palla Semplice
 Pallone da Basket
 Potere Stellare
 Robot
-Livello Senza Nome
+Livello senza Nome
 L'Inizio
 Il Tempo
 Il Pianoforte
@@ -299,7 +299,7 @@ Folletto
 Topo
 Download del nuovo livello in corso
 Rimani connesso a Internet
-HUD degli Input
+HUD di Input
 Download del livello non riuscito
 Svuota Cache
 I dati memorizzati nella cache, come i livelli e la musica scaricati, verranno eliminati. Continuare?
@@ -368,7 +368,7 @@ Barra di Stato
 DLRS GAS
 Profilo
 Impostazioni Account
-Nome utente: {0}\nID utente: {1}
+Nome Utente: {0}\nID Utente: {1}
 Frequenza Fotogrammi
 Mostra Frequenza Fotogrammi
 Server
@@ -403,7 +403,7 @@ Giallo
 Classico
 Sessione Audio Interrotta
 Poiché la sessione audio è stata interrotta dal sistema, il gioco non può temporaneamente proseguire. Cerca di evitare app o processi che potrebbero interferire con l'audio del gioco e riprova.
-Ultima sincronizzazione: {0}\nVersione dati cloud: {1}
+Ultima Sincronizzazione: {0}\nVersione Dati Cloud: {1}
 Sincronizza Ora
 Sincronizzazioni troppo frequenti
 Sincronizzazione riuscita
@@ -522,7 +522,7 @@ Classico
 Invio Livello
 {0}s
 {0}m {1}s
-{0}h {1}m {3}s
+{0}h {1}m {2}s
 {0}h {1}m
 Download aggiornamenti non riuscito. Riprovare?
 Nuovi aggiornamenti disponibili: download di {0} necessario. Continuare?
@@ -554,7 +554,7 @@ Rianimati {0} volte in un livello qualsiasi
 Ottieni Stelle
 Interazione Speciale del Livello
 Questo livello presenta interazioni speciali, attivabili tramite lo schermo tattile o tenendo premuto il tasto.
-Impossibile connettersi alla Rete Steam
+Impossibile connettersi alla rete Steam
 Steam Cloud
 Livello Bloccato
 Funzione 1

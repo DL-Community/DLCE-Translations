@@ -37,34 +37,34 @@ So
 Sincronització vertical
 Sincronització
 Ajust Automàtic
-Retard De La Música
+Retard de la Música
 Resposta Tàctil
-Confirma La Sortida
+Confirma la Sortida
 Vols sortir del joc?
 Quant a
 Versió
-Dissenyadors De Nivells
-Equip De Localització
+Dissenyadors de Nivells
+Equip de Localització
 Bilibili
 YouTube
-Acord De Llicència D'usuari Final
-Política De Privadesa
+Acord de Llicència d'Usuari Final
+Política de Privadesa
 Discord
-Mode De Visualització
+Mode de Visualització
 Pantalla Completa Exclusiva
-Finestra A Pantalla Completa
+Finestra a Pantalla Completa
 Mode finestra
 Vertical
 Horitzontal
 Resolució
 Vols continuar des de l'últim punt de control?
-Falta un #X%# per al #Nou rècord#
-Falta un #X%# per al #Següent punt de control#
+Falta un #X%# per al #Nou Rècord#
+Falta un #X%# per al #Següent Punt de Control#
 Falta un #X%# per #Completar#
 Gratis
 Continua
 Cerca
-Suprimeix Les Dades
+Suprimeix les Dades
 S'han restablert les dades. Reinicia el joc.
 Les dades del joc se suprimiran quan acabi aquest procés. Continua amb precaució.
 Tingues en compte que, un cop completat aquest procés, les teves dades de Dancing Line (incloses les dades personals i qualsevol altra dada generada en utilitzar els productes de Dancing Line) se suprimiran permanentment i no es podran recuperar. Decideix-ho amb cura abans de continuar.
@@ -72,17 +72,17 @@ Suprimeix
 Suprimint les dades…\nS'esborraran les partides desades al núvol i al dispositiu
 Accessibilitat
 Pots superar el X% a Dancing Line? Vine a jugar amb mi!
-Mostra Els Registres De Depuració
-Restaura Els Valors Predeterminats
-Informació Legal I Privadesa
+Mostra els Registres de Depuració
+Restaura els Valors Predeterminats
+Informació Legal i Privadesa
 Abans d'utilitzar l'aplicació, has d'acceptar l'Acord de llicència d'usuari final i la Política de privadesa.
 Accepta i continua
 Surt del joc
-Mida De La Memòria Intermèdia D'E/S
-Latència De Sortida D'àudio
-Latència D'entrada Tàctil
+Mida de la Memòria Intermèdia d'E/S
+Latència de Sortida d'Àudio
+Latència d'Entrada Tàctil
 VERSIÓ BETA ##UID# NO LA DIFONGUIS
-Efectes Del Giroscopi
+Efectes del Giroscopi
 Game Center
 Reclama
 Estrelles Diàries Gratuïtes
@@ -110,30 +110,30 @@ Assoliments
 [Ocult]
 Completats: #x#
 #x# - Completat
-#x# - 10 diamants
-#x# - 3 corones
+#x# - 10 Diamants
+#x# - 3 Corones
 Completa #x#
 Recull tots els diamants a #x#
 Recull totes les corones a #x#
-El secret de Dragonia
-Troba almenys un camí ocult a Les històries de Dragonia
+El Secret de Dragonia
+Troba almenys un camí ocult a Les Històries de Dragonia
 És la Paimon?
 I si explorem la zona que tenim al davant més tard?
 L.A.B.E.R.I.N.T.
-Troba el camí ocult a El laberint
+Troba el camí ocult a El Laberint
 Pacifisme
-Accedeix a la història de pau a La guerra
-Festa del segon aniversari
+Accedeix a la història de pau a La Guerra
+Festa del Segon Aniversari
 Bon Nadal…\ni feliç segon aniversari
-Mestre Sense Gemmes
-Troba algú que s'hagi escapat d'una masmorra a L'aventura
+Mestre sense Gemmes
+Troba algú que s'hagi escapat d'una masmorra a L'Aventura
 Cel Estrellat
 La immensitat estrellada promet sorpreses meravelloses
-Assignació De Tecles
+Assignació de Tecles
 Esperant una entrada…\nPrem la tecla que vulguis utilitzar al teclat o al comandament
 Enrere
-Posa El Joc En Pausa
-Control Del Personatge
+Posa el Joc en Pausa
+Control del Personatge
 Línia Guia
 Configuració
 Aspecte
@@ -172,7 +172,7 @@ Toca
 Això no hauria estat possible sense tu.\nSom un de sol.
 Per què…
 Tot empitjora…
-La Fi Del Món
+La Fi del Món
 Segueix la teva pròpia estrella! —Dante
 Quan hagis volat, caminaràs mirant cap al cel.\n\t\t\t\t\t\t\t\t Leonardo da Vinci
 No estàs sol.
@@ -192,7 +192,7 @@ Llum
 Bola de neu
 Fletxa
 Balena
-Boira De Neu
+Boira de Neu
 Estalagmita
 Pallasso
 Núvol Volador
@@ -208,16 +208,16 @@ Pilota Cian
 Pilota Negra
 Pilota Llisa
 Pilota de bàsquet
-Poder Estel·Lar
+Poder Estel·lar
 Robot
-Nivell Sense Nom
+Nivell sense Nom
 El Començament
 El Temps
 El Piano
 La Platja
-L'hivern
+L'Hivern
 La Sabana
-L'oest
+L'Oest
 Sant Valentí
 Halloween
 El Carreró
@@ -229,8 +229,8 @@ Les Planes
 Les Planes
 El Laberint
 La Terra
-El Paradís Dels Focs Artificials
-La Nit De Nadal
+El Paradís dels Focs Artificials
+La Nit de Nadal
 La Tardor
 El Cristall
 El Tercer Aniversari
@@ -238,8 +238,8 @@ El Cinquè Aniversari
 El Caos
 La Catedral
 La Catedral
-El Relat Del Mariner
-La llegenda de l'assassí
+El Relat del Mariner
+La Llegenda de l'Assassí
 El Jardí Xinès
 La Cursa
 Pròximament
@@ -248,24 +248,24 @@ El Romanç
 La Primavera
 L'Any Nou Xinès
 El Samurai
-Les històries de Dragonia
-L'aneguet Lleig
+Les Històries de Dragonia
+L'Aneguet Lleig
 El Videojoc
-L'èxode
-L'oceà
+L'Èxode
+L'Oceà
 El Signe de Taure
-Somni del cel
+Somni del Cel
 El Bàsquet
-La Festa De Nadal
-El Viatge A L'Índia
+La Festa de Nadal
+El Viatge a l'Índia
 La Guerra
 El Misteri
 El Futbol
-L'evolució Del Hip-hop
+L'Evolució del Hip-hop
 Pasqua
-La Cançó De Bressol Primaveral
-El Trencaclosques De Halloween
-El Parc D'atraccions
+La Cançó de Bressol Primaveral
+El Trencaclosques de Halloween
+El Parc d'Atraccions
 Faded - Alan Walker
 Faded (Versió Tutorial)
 Despacito
@@ -275,63 +275,63 @@ El Samurai HD
 El Ranxo
 Faded - Alan Walker
 All About Us
-L'evolució (P13)
-El País De Les Meravelles Dels Postres
-L'espai
+L'Evolució (P13)
+El País de les Meravelles dels Postres
+L'Espai
 El Descobriment - Chronos
-L'aventura
-L'apocalipsi
+L'Aventura
+L'Apocalipsi
 El Viatge
 Les Matemàtiques
 El Plugim
 El Vagareig
 El Buit
 El Record
-Tempesta d'ira
+Tempesta d'Ira
 Cap
-Barret De Nadal
-Libèl·Lula De Bambú
-Barret De Mag
+Barret de Nadal
+Libèl·lula de Bambú
+Barret de Mag
 Barret Mexicà
 Barret Bombí
-Barret De Gosset Dolç
+Barret de Gosset Dolç
 Follet
 Rata
 S'està baixant un nivell nou
 Mantén la connexió a Internet
-Indicadors D'entrada
+Indicadors d'Entrada
 No s'ha pogut baixar el nivell
-Esborra La Memòria Cau
+Esborra la Memòria Cau
 S'esborraran les dades desades a la memòria cau, com ara els nivells i la música baixats. Vols continuar?
 La versió actual #Current# està obsoleta. Has d'actualitzar com a mínim a la versió #Latest# per jugar.
 No s'han pogut carregar les configuracions dels anuncis
 Torna-ho a provar
-Comprovant si hi ha actualitzacions…
-Actualitzant Les Configuracions
-Baixant Les Actualitzacions
+Cercant Actualitzacions…
+Actualitzant les Configuracions
+Baixant les Actualitzacions
 El viatge encara no s'ha acabat…
 N'arribaran més…
 Gràcies per tot, jugadors de Dancing Line!
 Cal Actualitzar
-Ajust De Sincronització Global
-Ajust De Sincronització Del Nivell
+Ajust de Sincronització Global
+Ajust de Sincronització del Nivell
 Correcció Automàtica
 Comparteix
-Copia El Text
-Desa La Imatge
-Copia La Imatge
+Copia el Text
+Desa la Imatge
+Copia la Imatge
 Tria què vols esborrar
-Esborra El Progrés Del Joc
+Esborra el Progrés del Joc
 Nou Rècord
 Perfecte
 No està a la venda
-Repte De Notes
-Botiga De Notes
+Repte de Notes
+Botiga de Notes
 Esgotat
 Estrelles × {0}
 Cubs × {0}
 Repte
-De Dimarts A Diumenge
+De Dimarts a Diumenge
 Normes
 Completa aquest nivell perfectament per aconseguir notes!
 El repte de notes ha acabat. Torna-ho a provar més endavant!
@@ -343,16 +343,16 @@ Vols bescanviar #item#?
 La botiga es renova cada dilluns
 La botiga de notes s'ha renovat. Descobreix les novetats!
 El repte de notes d'aquesta setmana ja està disponible. Vine a superar els nivells!
-Bola De Bitlles
-Pilota De Tennis
+Bola de Bitlles
+Pilota de Tennis
 Repte Completat: #Level#
 Vols continuar la baixada amb dades mòbils?
-Avís Sobre Les Dades Mòbils
+Avís sobre les Dades Mòbils
 Error
 S'ha produït un error desconegut!
-Amaga El Cursor
+Amaga el Cursor
 Quan Estigui Inactiu
-Durant La Partida
+Durant la Partida
 Mai
 Oficial
 Remescla
@@ -364,31 +364,31 @@ Creat per fans
 Max Studio
 WINDER Studio
 Inicia la sessió a Game Center des de la configuració del sistema
-Barra D'estat
+Barra d'Estat
 DLRS GAS
 Perfil
-Configuració Del Compte
-Nom D'usuari: {0}\nID D'usuari: {1}
-Fotogrames Per Segon
-Mostra Els Fotogrames Per Segon
+Configuració del Compte
+Nom d'Usuari: {0}\nID d'Usuari: {1}
+Fotogrames per Segon
+Mostra els Fotogrames per Segon
 Servidor
 Compatibilitat Multitàctil
 Come & Get It - Selena Gomez
 Cançó
 Copiat al porta-retalls
-Icona De L'aplicació
-Exporta El Progrés Del Joc
-Importa El Progrés Del Joc
-L'arbre del buit
-Entra al camí secret d'El buit
+Icona de l'Aplicació
+Exporta el Progrés del Joc
+Importa el Progrés del Joc
+L'Arbre del Buit
+Entra al camí secret d'El Buit
 Els clics automàtics poden ser imprecisos fins que s'hagi baixat el nivell.
-Actualitzant La Base De Dades Del Joc
+Actualitzant la Base de Dades del Joc
 Predeterminat
 Verd
 El Duet
 Grup de QQ
 Canal de QQ
-Resolució De Renderització
+Resolució de Renderització
 Automàtic
 Barrets
 Desequipa
@@ -401,29 +401,29 @@ completat
 Blau
 Groc
 Clàssic
-Sessió D'àudio Interrompuda
+Sessió d'Àudio Interrompuda
 El sistema ha interromput la sessió d'àudio actual i el joc no pot continuar temporalment. Evita les aplicacions o els processos que puguin interrompre l'àudio del joc i torna-ho a provar.
-Última Sincronització: {0}\nVersió De Les Dades Al Núvol: {1}
+Última Sincronització: {0}\nVersió de les Dades al Núvol: {1}
 Sincronitza Ara
 Les sincronitzacions són massa freqüents
 Sincronització correcta
 Ha fallat la sincronització
-Partida Desada Al Núvol
+Partida Desada al Núvol
 Última Sincronització
-Versió De Les Dades Al Núvol
+Versió de les Dades al Núvol
 Sincronitzant…
-Segueix L'idioma Del Sistema
+Segueix l'Idioma del Sistema
 Copia
-Obre El Directori Extern
+Obre el Directori Extern
 Actualment no es pot obrir un directori directament. Prem el botó per copiar el directori següent i obre'l manualment:\n\n#DIRECTORY#
-Sistema De Comptes DL RS Games
+Sistema de Comptes DL RS Games
 Correu electrònic…
 Contrasenya…
-Recorda L'usuari
-Inici De Sessió Del Compte
+Recorda l'Usuari
+Inici de Sessió del Compte
 Inicia la sessió
 Registra't
-Has Oblidat La Contrasenya?
+Has Oblidat la Contrasenya?
 Iniciant la sessió…
 S'ha esgotat el temps d'espera de l'inici de sessió
 Error
@@ -437,7 +437,7 @@ Introdueix el correu electrònic
 Introdueix la contrasenya
 En iniciar la sessió, acceptes les <b><color=#3d6ec0>Condicions del servei de DLRS GAS</color></b>
 Compte Recent
-Inici De Sessió Nou
+Inici de Sessió Nou
 Segur que vols eliminar el compte #name#?
 Obrint al navegador extern…
 Aquest compte ha estat bloquejat
@@ -445,42 +445,42 @@ Baixant les dades de l'usuari…
 No s'han pogut carregar les dades del jugador
 Tanca la sessió
 Segur que vols tancar la sessió de #USERNAME#?
-Biblioteques De Codi Obert
+Biblioteques de Codi Obert
 https://dlce.fengyan.ip-ddns.com/#/en/legal/open-source
 Estadístiques
 Completats
 Diamants
 Corones
 Morts
-Intents De Nivell
+Intents de Nivell
 Reanimacions
 Vegades Completat
 Diamants Recollits
 Corones Recollides
 Estrelles Aconseguides
 Estrelles Gastades
-Cubs D'energia Aconseguits
-Cubs D'energia Utilitzats
+Cubs d'Energia Aconseguits
+Cubs d'Energia Utilitzats
 Notes Aconseguides
 Notes Gastades
 Aspectes Obtinguts
 Barrets Obtinguts
-Antialiàsing De Mostreig Múltiple (#SHORT#)
+Antialiàsing de Mostreig Múltiple (#SHORT#)
 Antialiàsing Aproximat Ràpid (#SHORT#)
 Antialiàsing Temporal (#SHORT#)
-Antialiàsing Morfològic De Subpíxels (#SHORT#)
+Antialiàsing Morfològic de Subpíxels (#SHORT#)
 AMD FidelityFX™ Super Resolution (#SHORT#)
 Planeta
 Estrella
 Ves a #LEVELNAME#
 Aquesta opció pot provocar interrupcions o una visualització incorrecta de les imatges durant la partida.
 Avís
-Dispositiu D'àudio
+Dispositiu d'Àudio
 Altaveu Integrat
 Altaveus
 No s'han trobat nivells que coincideixin amb les paraules clau.
-Coincidència Amb Totes
-Coincidència Amb Qualsevol
+Coincidència amb Totes
+Coincidència amb Qualsevol
 Jugable
 Inicia la sessió amb correu electrònic i contrasenya
 Inicia la sessió amb OAuth
@@ -489,7 +489,7 @@ Desactiva
 Activa
 Si ho desactives, s'esborraran les estadístiques i el joc deixarà de registrar dades fins que ho tornis a activar.
 L'aplicació està obsoleta. Comprova si hi ha actualitzacions.
-Codi De Bescanvi
+Codi de Bescanvi
 Introdueix el codi de bescanvi…
 Bescanvia
 Has d'esperar abans de tornar a bescanviar un codi. Torna-ho a provar més tard.
@@ -499,30 +499,30 @@ Nivell: #NAME#
 Aspecte: #NAME#
 Barret: #NAME#
 Notes × {0}
-Amb el cap als núvols
-Condicions del servei
+Amb el Cap als Núvols
+Condicions del Servei
 Ha fallat la verificació de la integritat de l'entorn del joc.
 Superposició de Steam
 Monument Valley
 Osset Cheetah
-El màgic d'Oz
+El Màgic d'Oz
 El Drac Xinès
-Mesclador D'àudio
+Mesclador d'Àudio
 Mono
 Estèreo
-So envoltant 4.0
-So envoltant 5.0
-So envoltant 5.1
-So envoltant 7.1
-Selecciona Un Nivell
-Col·Lecció De Nivells
+So Envoltant 4.0
+So Envoltant 5.0
+So Envoltant 5.1
+So Envoltant 7.1
+Selecciona un Nivell
+Col·lecció de Nivells
 Compra a Steam
 Compra i instal·la aquest DLC a la botiga de Steam
 Clàssic
-Enviament De Nivells
+Enviament de Nivells
 {0}s
 {0}min {1}s
-{0}h {1}min {3}s
+{0}h {1}min {2}s
 {0}h {1}min
 Ha fallat la baixada de les actualitzacions. Vols tornar-ho a provar?
 Hi ha actualitzacions noves disponibles. Cal baixar {0}. Vols continuar?
@@ -530,7 +530,7 @@ El Refugi Oblidat
 No s'han pogut comprovar les actualitzacions. Vols tornar-ho a provar?
 Ha fallat la baixada de les actualitzacions. Tornant-ho a provar…
 Col·laboració
-Salta El Nivell
+Salta el Nivell
 Vols utilitzar {0} notes per saltar aquest nivell del repte?
 No tens prou notes. En necessites almenys {0} per saltar-lo.
 {0}d {1}h
@@ -552,7 +552,7 @@ Recull {0} diamants en qualsevol nivell
 Recull {0} corones en qualsevol nivell
 Reanima't {0} vegades en qualsevol nivell
 Aconsegueix Estrelles
-Interacció Especial Del Nivell
+Interacció Especial del Nivell
 Aquest nivell inclou interaccions especials que es poden activar tocant la pantalla o mantenint premuda una tecla.
 No es pot connectar a la xarxa de Steam
 Steam Cloud
@@ -567,8 +567,8 @@ Cancel·la
 Compra
 Nivell Següent
 Menú Principal
-Inicia El Nivell
-Surt Del Joc
+Inicia el Nivell
+Surt del Joc
 Nivell Anterior
 Pàgina Anterior
 Pàgina Següent
@@ -576,15 +576,15 @@ Pàgina Següent
 Volum General
 No s'ha pogut inicialitzar el client de Steam. Torna a iniciar el joc.
 No es pot connectar al client de Steam. Comprova que estigui en execució i torna a iniciar el joc.
-sembla que el client de Steam està obsolet. assegura't que estigui actualitzat.
+Sembla que el client de Steam està obsolet. Assegura't que estigui actualitzat.
 Error de Steam
 La partida desada a Steam Cloud està malmesa i no es pot llegir.\nÉs possible que hagis sortit del joc mentre es desava, cosa que ha provocat que les dades s'escrivissin incompletes.\nEl joc ha intentat llegir la partida des de la memòria cau local, però tampoc no ho ha aconseguit.\nPots iniciar el joc amb una partida nova. Vols continuar?
-Error De Steam Cloud
+Error de Steam Cloud
 El mode de pràctica activarà la línia guia.\n\nSegueix-la per aprendre el recorregut i gaudir lliurement de tot el que ofereix el nivell.\n\nPren-te el temps que necessitis per trobar el camí: el rècord pot esperar. El progrés del mode de pràctica no comptarà per a les puntuacions, les missions ni els assoliments.\n\nVols activar el mode de pràctica?
-Mode De Pràctica
-Mode De Pràctica
+Mode de Pràctica
+Mode de Pràctica
 AVÍS: FOTOSENSIBILITAT I CRISIS EPILÈPTIQUES
 <b>LLEGEIX AQUEST AVÍS ABANS DE JUGAR</b>\n\nUn percentatge molt petit de persones pot patir crisis epilèptiques o pèrdues de consciència en exposar-se a determinats llums intermitents o patrons lluminosos. Aquestes persones, i fins i tot persones sense antecedents de crisis o epilèpsia, poden experimentar símptomes epilèptics o crisis mentre juguen a videojocs.\n\nSi tu o algun familiar teniu epilèpsia o heu patit qualsevol tipus de crisi, consulteu un metge abans de jugar a videojocs.\n\nDEIXA DE JUGAR IMMEDIATAMENT i consulta un metge si tu o el teu fill experimenteu algun dels símptomes següents: mareig, alteracions de la visió, espasmes oculars o musculars, moviments involuntaris, pèrdua de consciència, desorientació o convulsions. Els pares han d'observar si els fills presenten aquests símptomes o preguntar-los-ho.\n\nPots reduir el risc de crisis epilèptiques fotosensibles prenent les precaucions següents: seu més lluny de la pantalla, utilitza una pantalla més petita, juga en una habitació ben il·luminada i no juguis si tens son o estàs cansat.
 Classificació de Steam
 Línia Guia
-Desbloqueig Del Nivell
+Desbloqueig del Nivell
