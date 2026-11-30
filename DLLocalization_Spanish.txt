@@ -93,7 +93,7 @@ Reanimaciones Gratuitas: {0}/{1}
 ¿Quieres gastar {0} estrellas para desbloquear temporalmente la línea guía?
 No se han podido reclamar las estrellas gratis diarias: ha fallado la verificación de la hora.
 Ajustes Avanzados
-Este ajuste solo se aplica al nivel actual y permite modificar cada nivel por separado según el retraso global de la música.\n\n<b>Retraso real = Retraso del nivel + Retraso global</b>
+Este ajuste solo se aplica al nivel actual y permite modificar cada nivel por separado según el retraso global de la música.\n\n<b>Retraso Real = Retraso del Nivel + Retraso Global</b>
 Recompensas
 Recompensas: {0}
 Diamantes recogidos en el nivel {1}: {0}
@@ -584,7 +584,7 @@ El modo Práctica activará la línea guía.\n\nSigue la línea guía para apren
 Modo Práctica
 Modo Práctica
 ADVERTENCIA: FOTOSENSIBILIDAD Y CRISIS EPILÉPTICAS
-<b>LEE ESTE AVISO ANTES DE JUGAR</b>\n\nUn porcentaje muy pequeño de personas puede sufrir crisis epilépticas o pérdidas de conocimiento al exponerse a determinados destellos o patrones luminosos. Incluso quienes no tienen antecedentes de epilepsia pueden experimentar síntomas epilépticos o convulsiones al jugar a videojuegos.\n\nSi tú o algún familiar tenéis epilepsia o habéis sufrido convulsiones de cualquier tipo, consultad a un médico antes de jugar a cualquier videojuego.\n\nDEJA DE JUGAR INMEDIATAMENTE y consulta a un médico si tú o tu hijo experimentáis alguno de estos síntomas: mareos, alteraciones de la visión, espasmos oculares o musculares, movimientos involuntarios, pérdida de conciencia, desorientación o convulsiones. Los padres deben estar atentos a estos síntomas y preguntar a sus hijos si los han experimentado.\n\nPara reducir el riesgo de crisis epilépticas fotosensibles, toma estas precauciones: siéntate más lejos de la pantalla, utiliza una pantalla más pequeña, juega en una habitación bien iluminada y evita jugar si tienes sueño o estás cansado.
+<b>LEE ESTE AVISO ANTES DE JUGAR</b>\n\nUn porcentaje muy pequeño de personas puede sufrir crisis epilépticas o pérdidas de conocimiento al exponerse a determinados destellos o patrones luminosos. Incluso quienes no tienen antecedentes de epilepsia pueden experimentar síntomas epilépticos o convulsiones al jugar a videojuegos.\n\nSi tienes epilepsia o algún familiar la padece, o si has sufrido convulsiones de cualquier tipo, consulta a un médico antes de jugar a cualquier videojuego.\n\nDEJA DE JUGAR INMEDIATAMENTE y consulta a un médico si tú o tu hijo presentáis alguno de estos síntomas: mareos, alteraciones de la visión, espasmos oculares o musculares, movimientos involuntarios, pérdida de conciencia, desorientación o convulsiones. Los padres deben estar atentos a estos síntomas y preguntar a sus hijos si los han experimentado.\n\nPara reducir el riesgo de crisis epilépticas fotosensibles, toma estas precauciones: siéntate más lejos de la pantalla, utiliza una pantalla más pequeña, juega en una habitación bien iluminada y evita jugar si tienes sueño o estás cansado.
 Clasificación de Steam
 Línea Guía
 Desbloqueo de Nivel

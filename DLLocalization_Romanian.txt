@@ -69,7 +69,7 @@ Datele au fost resetate; vă rugăm să reporniți jocul.
 Datele jocului dvs. vor fi șterse odată ce acest proces va fi finalizat. Vă rugăm să procedați cu prudență.
 Rețineți că, după finalizarea acestui proces, datele dvs. din Dancing Line (inclusiv orice informații personale sau alte date generate prin utilizarea produselor Dancing Line) vor fi șterse definitiv și nu vor mai putea fi recuperate. Alegeți și continuați cu atenție.
 Ștergeți
-Se șterg datele...\nSalvările în cloud și locale vor fi șterse
+Se șterg datele…\nSalvările în cloud și locale vor fi șterse
 Accesibilitate
 Puteți depăși X% în Dancing Line? Veniți să jucați cu mine!
 Vizualizați Jurnalele de Depanare
@@ -93,7 +93,7 @@ Reînvieri Gratuite: {0}/{1}
 Doriți să cheltuiți {0} stele pentru a debloca temporar linia de ghidare?
 Revendicarea stelelor gratuite zilnice a eșuat, verificarea timpului a eșuat.
 Setări Avansate
-Această setare se aplică doar nivelului curent, permițând ajustări individuale pentru fiecare nivel pe baza întârzierii globale a muzicii.\n\n<b>Întârziere efectivă = Întârziere nivel + Întârziere globală</b>
+Această setare se aplică doar nivelului curent, permițând ajustări individuale pentru fiecare nivel pe baza întârzierii globale a muzicii.\n\n<b>Întârziere Efectivă = Întârziere Nivel + Întârziere Globală</b>
 Recompense
 Recompense: {0}
 Ați colectat {0} diamante în nivelul: {1}
@@ -130,7 +130,7 @@ Maestru fără Pietre Prețioase
 Cer Înstelat
 Întinderea înstelată promite surprize încântătoare
 Atribuiri de Taste
-Se așteaptă introducerea...\nApăsați tasta pe care doriți să o utilizați pe tastatură sau pe controler
+Se așteaptă introducerea…\nApăsați tasta pe care doriți să o utilizați pe tastatură sau pe controler
 Înapoi
 Întrerupeți Jocul
 Controlul Personajului
@@ -170,8 +170,8 @@ Crăciun Fericit
 Colectați
 Atingeți
 Acest lucru nu se poate întâmpla fără voi.\nSuntem una.
-De ce...
-Totul merge mai rău...
+De ce…
+Totul merge mai rău…
 Sfârșitul Lumii
 Urmează-ți propria stea! -Dante
 Odată ce ai zburat, vei păși cu ochii spre cer \n\t\t\t\t\t\t\t\t Leonardo Da Vinci
@@ -302,15 +302,15 @@ Vă rugăm să rămâneți conectați la internet
 HUD de Intrare
 Descărcarea nivelului a eșuat
 Ștergeți Cache-ul
-Cache-ul precum datele nivelului și muzicii descărcate vor fi șterse, continuați ștergerea?
+Datele din cache, precum nivelurile și muzica descărcate, vor fi șterse. Continuați?
 Versiunea actuală #Current# este învechită, trebuie să actualizați la cel puțin #Latest# pentru a juca.
 Nu s-au putut încărca configurațiile pentru anunțuri
 Reîncercați
-Se Caută Actualizări...
+Se Caută Actualizări…
 Se Actualizează Configurațiile
 Se Descarcă Actualizările
-Călătoria nu s-a sfârșit...
-Altele vor urma...
+Călătoria nu s-a sfârșit…
+Altele vor urma…
 Vă mulțumim tuturor, jucători de Dancing Line!
 Actualizare Necesară
 Reglare Globală de Sincronizare
@@ -411,20 +411,20 @@ Sincronizare eșuată
 Salvare în Cloud
 Ultima Sincronizare
 Versiune Date Cloud
-Se sincronizează...
+Se sincronizează…
 Urmează Limba Sistemului
 Copiați
 Deschideți Directorul Extern
 Deschiderea directă a unui director nu este acceptată momentan. Faceți clic pe buton pentru a copia următorul director și deschideți-l manual:\n\n#DIRECTORY#
 Sistemul de Conturi DL RS Games
-E-mail...
-Parolă...
+E-mail…
+Parolă…
 Reține Utilizatorul
 Autentificare Cont
 Autentificare
 Înregistrare
 Ați Uitat Parola
-Se autentifică...
+Se autentifică…
 Timpul de autentificare a expirat
 Eroare
 E-mail sau parolă incorectă
@@ -439,9 +439,9 @@ Prin autentificare, sunteți de acord cu <b><color=#3d6ec0>Termenii de serviciu 
 Cont Recent
 Autentificare Nouă
 Sigur doriți să eliminați contul #name#?
-Se deschide într-un browser extern...
+Se deschide într-un browser extern…
 Acest cont a fost banat
-Se descarcă datele utilizatorului...
+Se descarcă datele utilizatorului…
 Încărcarea datelor jucătorului a eșuat
 Deconectare
 Sigur doriți să vă deconectați de la #USERNAME#?
@@ -490,7 +490,7 @@ Activați
 Când este dezactivat, statisticile dvs. vor fi șterse, iar jocul nu va mai înregistra date decât dacă îl reactivați.
 Aplicație învechită, verificați actualizările.
 Cod de Răscumpărare
-Introduceți codul de răscumpărare...
+Introduceți codul de răscumpărare…
 Răscumpărați
 Răscumpărarea este în pauză, încercați din nou mai târziu.
 Codul de răscumpărare este invalid sau a fost deja folosit.
@@ -528,7 +528,7 @@ Descărcarea actualizărilor a eșuat. Reîncercați?
 Noi actualizări disponibile, este necesară descărcarea {0}. Continuați?
 Refugiul Uitat
 Verificarea actualizărilor a eșuat, reîncercați?
-Descărcarea actualizărilor a eșuat. Se reîncearcă...
+Descărcarea actualizărilor a eșuat. Se reîncearcă…
 Colaborare
 Săriți Peste Nivel
 Utilizați {0} note pentru a sări peste acest nivel de provocare?
@@ -538,8 +538,8 @@ Se reînnoiește în: {0}
 Decorațiune
 VSync este activat momentan. Setările ratei de cadre produc efecte doar când VSync este dezactivat.\nDoriți să dezactivați VSync?
 Serverul este în mentenanță momentan. Jocul va fi indisponibil în această perioadă.\n\nMotiv mentenanță: {0}\nTimp de încheiere: {1}
-Rămâneți aproape pentru viitoare anunțuri oficiale.
-Sesiunea contului dvs. a expirat. Este posibil să fiți autentificat de pe alt dispozitiv.\nVă rugăm să vă autentificați din nou.
+Urmăriți anunțurile oficiale viitoare.
+Sesiunea contului dvs. a expirat. Este posibil să vă fi autentificat de pe alt dispozitiv.\nVă rugăm să vă autentificați din nou.
 Serverul este în mentenanță momentan. Vă puteți autentifica în joc în timpul mentenanței, dar serviciul jocului poate fi instabil.\n\nMotiv mentenanță: {0}\nTimp de încheiere: {1}
 Misiuni
 Se reînnoiește în: {0}

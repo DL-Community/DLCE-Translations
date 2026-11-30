@@ -93,7 +93,7 @@ Besplatna Oživljavanja: {0}/{1}
 Želite li potrošiti {0} zvjezdica da privremeno otključate liniju vodilju?
 Nije moguće preuzeti besplatne dnevne zvjezdice jer provjera vremena nije uspjela.
 Napredne Postavke
-Ova postavka važi samo za trenutni nivo i omogućava pojedinačno podešavanje svakog nivoa na osnovu globalnog kašnjenja muzike.\n\n<b>Stvarno kašnjenje = Kašnjenje nivoa + Globalno kašnjenje</b>
+Ova postavka važi samo za trenutni nivo i omogućava pojedinačno podešavanje svakog nivoa na osnovu globalnog kašnjenja muzike.\n\n<b>Stvarno Kašnjenje = Kašnjenje Nivoa + Globalno Kašnjenje</b>
 Nagrade
 Nagrade: {0}
 Sakupljeno {0} dijamanata na nivou: {1}

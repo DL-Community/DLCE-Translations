@@ -93,7 +93,7 @@ Gratis Herlevingen: {0}/{1}
 Wil je {0} sterren uitgeven om de hulplijn tijdelijk te ontgrendelen?
 Dagelijkse gratis sterren konden niet worden opgeëist: tijdverificatie mislukt.
 Geavanceerde Instellingen
-Deze instelling geldt alleen voor het huidige level, zodat je de vertraging per level kunt aanpassen op basis van de algemene muziekvertraging.\n\n<b>Werkelijke vertraging = Levelvertraging + Algemene vertraging</b>
+Deze instelling geldt alleen voor het huidige level, zodat je de vertraging per level kunt aanpassen op basis van de algemene muziekvertraging.\n\n<b>Werkelijke Vertraging = Levelvertraging + Algemene Vertraging</b>
 Beloningen
 Beloningen: {0}
 {0} diamanten verzameld in level: {1}

@@ -93,7 +93,7 @@ Darmowe Wskrzeszenia: {0}/{1}
 Czy chcesz wydać {0} gwiazdek, aby tymczasowo odblokować linię pomocniczą?
 Nie udało się odebrać codziennych darmowych gwiazdek: weryfikacja czasu nie powiodła się.
 Ustawienia Zaawansowane
-To ustawienie dotyczy tylko bieżącego poziomu i umożliwia osobną regulację każdego poziomu względem globalnego opóźnienia muzyki.\n\n<b>Rzeczywiste opóźnienie = Opóźnienie poziomu + Opóźnienie globalne</b>
+To ustawienie dotyczy tylko bieżącego poziomu i umożliwia osobną regulację każdego poziomu względem globalnego opóźnienia muzyki.\n\n<b>Rzeczywiste Opóźnienie = Opóźnienie Poziomu + Opóźnienie Globalne</b>
 Nagrody
 Nagrody: {0}
 Zebrano {0} diamentów na poziomie: {1}

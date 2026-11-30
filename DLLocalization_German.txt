@@ -93,7 +93,7 @@ Kostenlose Wiederbelebungen: {0}/{1}
 Möchtest du {0} Sterne ausgeben, um die Hilfslinie vorübergehend freizuschalten?
 Tägliche Gratissterne konnten nicht abgeholt werden: Zeitüberprüfung fehlgeschlagen.
 Erweiterte Einstellungen
-Diese Einstellung gilt nur für das aktuelle Level und ermöglicht eine individuelle Anpassung auf Grundlage der globalen Musikverzögerung.\n\n<b>Tatsächliche Verzögerung = Levelverzögerung + globale Verzögerung</b>
+Diese Einstellung gilt nur für das aktuelle Level und ermöglicht eine individuelle Anpassung auf Grundlage der globalen Musikverzögerung.\n\n<b>Tatsächliche Verzögerung = Levelverzögerung + Globale Verzögerung</b>
 Belohnungen
 Belohnungen: {0}
 {0} Diamanten gesammelt in Level: {1}
@@ -409,7 +409,7 @@ Synchronisierung erfolgt zu häufig
 Synchronisierung erfolgreich
 Synchronisierung fehlgeschlagen
 Cloud-Speicherstand
-Zuletzt Synchronisiert
+Letzte Synchronisierung
 Cloud-Datenversion
 Wird synchronisiert …
 Systemsprache Verwenden

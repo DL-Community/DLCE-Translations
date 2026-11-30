@@ -336,11 +336,11 @@ Mga Patakaran
 Kumpletuhin nang perpekto ang level na ito para makakuha ang notes!
 Tapos na ang Hamon sa mga Notes, subukan ulit ang hamon mamaya!
 • Sa event na ito, ang misyon mo ay kolektahin ang bawat diyamante at korona, tapusin ang level gamit ang isang cube lamang, at—tandaan—walang revive! Handa ka na ba sa hamon?\n\n• Naka-off ang Linyang Gabay habang naglalaro, kaya nakasalalay ang lahat sa iyong husay!\n\n• Kapag nakumpleto mo na nang perpekto ang level, huwag kalimutang bumalik sa event page para kunin ang iyong mga reward!
-Hindi makakonekta sa internet. Tiyaking matibay ang iyong network at subukan muli.
+Hindi makakonekta sa internet. Tiyaking matatag ang iyong network at subukan muli.
 Nakuha na ang Item
 Matagumpay na nakuha ang #item#
 Gusto mo bang kunin ang #item#?
-Nagre-refresh ang store tuwing Lunes.
+Nagre-refresh ang store tuwing Lunes
 Na-refresh na ang Notes Store, tingnan kung ano ang bago!
 Available na ang Notes Challenge ngayong linggo. Halika at talunin ang mga level!
 
@@ -488,7 +488,7 @@ Nabigo ang awtorisasyon, pakisubukang muli.
 I-disable
 I-enable
 Kapag naka-disable, mabubura ang iyong mga istatistika at hindi na magre-record ng data ang laro hanggang sa i-enable mo itong muli.
-Luma na ang app, pakisuri kung may mga update.
+Luma na ang app. Pakisuri kung may mga update.
 Redemption Code
 Ilagay ang redemption code…
 I-redeem
@@ -539,7 +539,7 @@ Dekorasyon
 Kasalukuyang naka-enable ang VSync. Magkakabisa lang ang mga setting ng frame rate kapag naka-disable ang VSync.\nGusto mo bang i-disable ang VSync?
 Kasalukuyang sumasailalim sa maintenance ang server. Hindi magiging available ang gameplay sa panahong ito.\n\nDahilan ng Maintenance: {0}\nOras ng Pagtatapos: {1}
 Abangan ang mga susunod na opisyal na anunsyo.
-Nag-expire na ang session ng iyong account. Maaaring nag-log in ka sa ibang device.\nPakilogin muli.
+Nag-expire na ang session ng iyong account. Maaaring nag-log in ka sa ibang device.\nPaki-log in muli.
 Kasalukuyang sumasailalim sa maintenance ang server. Maaari kang mag-log in sa laro habang may maintenance, ngunit maaaring maging unstable ang game service.\n\nDahilan ng Maintenance: {0}\nOras ng Pagtatapos: {1}
 Mga Misyon
 Magre-refresh sa: {0}

@@ -93,7 +93,7 @@ Ressurreições Grátis: {0}/{1}
 Deseja gastar {0} estrelas para desbloquear temporariamente a linha-guia?
 Não foi possível resgatar as estrelas grátis diárias: falha na verificação do horário.
 Configurações Avançadas
-Esta configuração se aplica apenas ao nível atual, permitindo ajustes individuais para cada nível com base no atraso global da música.\n\n<b>Atraso real = Atraso do nível + Atraso global</b>
+Esta configuração se aplica apenas ao nível atual, permitindo ajustes individuais para cada nível com base no atraso global da música.\n\n<b>Atraso Real = Atraso do Nível + Atraso Global</b>
 Recompensas
 Recompensas: {0}
 Coletou {0} diamantes no nível: {1}

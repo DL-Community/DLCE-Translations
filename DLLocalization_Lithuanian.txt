@@ -93,7 +93,7 @@ Nemokami Atgaivinimai: {0}/{1}
 Ar norite išleisti {0} žvaigždžių, kad laikinai atrakintumėte pagalbinę liniją?
 Nepavyko atsiimti kasdienių nemokamų žvaigždžių: nepavyko patikrinti laiko.
 Išplėstiniai Nustatymai
-Šis nustatymas taikomas tik dabartiniam lygiui ir leidžia kiekvienam lygiui atskirai reguliuoti delsą pagal bendrą muzikos delsą.\n\n<b>Faktinė delsa = Lygio delsa + Bendroji delsa</b>
+Šis nustatymas taikomas tik dabartiniam lygiui ir leidžia kiekvienam lygiui atskirai reguliuoti delsą pagal bendrą muzikos delsą.\n\n<b>Faktinė Delsa = Lygio Delsa + Bendroji Delsa</b>
 Apdovanojimai
 Apdovanojimai: {0}
 Surinkta {0} deimantų lygyje: {1}
@@ -578,7 +578,7 @@ Nepavyko inicijuoti „Steam“ kliento. Paleiskite žaidimą iš naujo.
 Nepavyksta prisijungti prie „Steam“ kliento. Įsitikinkite, kad jis veikia, ir paleiskite žaidimą iš naujo.
 Atrodo, kad „Steam“ klientas pasenęs. Įsitikinkite, kad naudojate naujausią versiją.
 Steam Klaida
-„Steam“ debesyje išsaugoti duomenys sugadinti ir jų perskaityti nepavyksta.\nTaip galėjo nutikti, jei išėjote iš žaidimo išsaugojimo metu ir duomenys buvo įrašyti nevisi.\nŽaidimas bandė perskaityti vietinio podėlio išsaugojimą, bet ir tai nepavyko.\nGalite pradėti žaidimą su nauju išsaugojimu. Ar norite tęsti?
+„Steam“ debesyje išsaugoti duomenys sugadinti ir jų perskaityti nepavyksta.\nTaip galėjo nutikti, jei išėjote iš žaidimo išsaugojimo metu ir duomenys buvo įrašyti nevisiškai.\nŽaidimas bandė perskaityti vietinio podėlio išsaugojimą, bet ir tai nepavyko.\nGalite pradėti žaidimą su nauju išsaugojimu. Ar norite tęsti?
 Steam Debesies Klaida
 Praktikos režimu įjungiama pagalbinė linija.\n\nSekite pagalbinę liniją, kad išmoktumėte maršrutą ir galėtumėte laisvai mėgautis viskuo, ką siūlo lygis.\n\nNeskubėkite ieškodami kelio pirmyn – rekordas gali palaukti. Praktikos režimu pasiekta pažanga nebus įskaitoma į rezultatus, užduotis ar pasiekimus.\n\nĮjungti praktikos režimą?
 Praktikos Režimas

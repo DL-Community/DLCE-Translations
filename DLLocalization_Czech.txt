@@ -93,7 +93,7 @@ Bezplatná Oživení: {0}/{1}
 Chcete utratit {0} hvězd za dočasné odemčení vodicí čáry?
 Denní hvězdy zdarma nelze vyzvednout: ověření času selhalo.
 Pokročilá Nastavení
-Toto nastavení platí pouze pro aktuální úroveň a umožňuje upravit každou úroveň samostatně podle globálního zpoždění hudby.\n\n<b>Skutečné zpoždění = Zpoždění úrovně + Globální zpoždění</b>
+Toto nastavení platí pouze pro aktuální úroveň a umožňuje upravit každou úroveň samostatně podle globálního zpoždění hudby.\n\n<b>Skutečné Zpoždění = Zpoždění Úrovně + Globální Zpoždění</b>
 Odměny
 Odměny: {0}
 Sebráno {0} diamantů v úrovni: {1}

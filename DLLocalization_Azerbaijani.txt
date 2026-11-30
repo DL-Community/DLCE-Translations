@@ -93,7 +93,7 @@ Pulsuz Dirilmələr: {0}/{1}
 İstiqamət xəttini müvəqqəti açmaq üçün {0} ulduz xərcləmək istəyirsiniz?
 Gündəlik pulsuz ulduzları götürmək mümkün olmadı: vaxt yoxlaması uğursuz oldu.
 Qabaqcıl Ayarlar
-Bu ayar yalnız cari səviyyəyə tətbiq olunur və qlobal musiqi gecikməsinə əsasən hər səviyyə üçün ayrıca tənzimləmə aparmağa imkan verir.\n\n<b>Faktiki gecikmə = Səviyyə gecikməsi + Qlobal gecikmə</b>
+Bu ayar yalnız cari səviyyəyə tətbiq olunur və qlobal musiqi gecikməsinə əsasən hər səviyyə üçün ayrıca tənzimləmə aparmağa imkan verir.\n\n<b>Faktiki Gecikmə = Səviyyə Gecikməsi + Qlobal Gecikmə</b>
 Mükafatlar
 Mükafatlar: {0}
 {1} səviyyəsində {0} almaz toplandı

@@ -7,8 +7,8 @@ THÍCH CHÚNG TÔI
 Đang Tải
 Thêm Cube
 để có trải nghiệm tốt nhất\nhãy sử dụng tai nghe
-Video hiện không có sẵn.
-Xem quảng cáo để tạm mở khoá màn chơi.
+Video hiện không có sẵn
+Xem quảng cáo để tạm mở khoá màn chơi
 Mở Khóa Miễn Phí
 Mở Khóa
 Đã mở khoá màn chơi:
@@ -66,10 +66,10 @@ Tiếp tục
 Tìm kiếm
 Xoá Dữ Liệu
 Hoàn tất xóa dữ liệu, vui lòng khởi động lại trò chơi.
-Toàn bộ dữ liệu sẽ bị xóa, vui lòng cân nhắc trước khi thao tác.
-Xin hãy cẩn trọng, thao tác này sẽ xóa toàn bộ dữ liệu trò chơi của bạn, bao gồm mọi thông tin cá nhân và thông tin khác, đồng thời KHÔNG THỂ hoàn tác, vui lòng cân nhắc kĩ lưỡng
+Dữ liệu trò chơi của bạn sẽ bị xóa sau khi hoàn tất thao tác này. Vui lòng cân nhắc kĩ trước khi tiếp tục.
+Xin hãy cẩn trọng, thao tác này sẽ xóa vĩnh viễn toàn bộ dữ liệu Dancing Line của bạn, bao gồm mọi thông tin cá nhân và các dữ liệu khác, và KHÔNG THỂ khôi phục. Vui lòng cân nhắc kĩ lưỡng.
 Xóa
-Đang xoá dữ liệu...\nLưu trữ đám mây và nội bộ sẽ bị xoá sạch
+Đang xoá dữ liệu…\nLưu trữ đám mây và nội bộ sẽ bị xoá sạch
 Tiếp cận
 Bạn có thể đạt được X% ở màn chơi này trong Dancing Line? Cùng nhau quẩy nhiệt tình nào!
 Xem Nhật Ký Gỡ Lỗi
@@ -93,7 +93,7 @@ Hồi Sinh Miễn Phí: {0}/{1}
 Bạn có muốn dùng {0} sao để tạm thời mở khóa đường chỉ dẫn không?
 Không thể nhận sao miễn phí hằng ngày, xác minh thời gian thất bại.
 Cài Đặt Nâng Cao
-Cài đặt này chỉ áp dụng DUY NHẤT cho màn chơi hiện tại.\n\n<b>Độ trễ thực = Độ trễ cấp độ + Độ trễ tổng thể</b>
+Cài đặt này chỉ áp dụng cho màn chơi hiện tại, cho phép điều chỉnh riêng từng màn chơi dựa trên độ trễ nhạc tổng.\n\n<b>Độ Trễ Thực = Độ Trễ Màn Chơi + Độ Trễ Tổng</b>
 Phần thưởng
 Phần thưởng: {0}
 Đã thu được {0} kim cương trong màn chơi: {1}
@@ -119,12 +119,12 @@ Bí Ẩn Đất Rồng
 Tìm ít nhất một lối đi ẩn trong màn chơi  "Truyền Thuyết Đất Rồng"
 Nó là Paimon ư?
 Hay là lần sau chúng ta cùng nhau khám phá phía trước nhé?
-M. Ê.  C. U. N. G.
+M.Ê.C.U.N.G.
 Tìm lối đi ẩn trong màn chơi  "Mê Cung"
 Chủ nghĩa hoà bình
 Đi vào cái kết có hậu trong  Chiến Tranh 
 Tiệc ăn mừng kỉ niệm lần thứ 2
-Giáng sinh vui vẻ......\nvà Kỉ niệm lần thứ 2
+Giáng sinh vui vẻ……\nvà Kỉ niệm lần thứ 2
 Bậc Thầy Né Kim Cương
 Chạm trán kẻ thoát ngục trong màn chơi Phiêu Lưu 
 Bầu Trời Đầy Sao
@@ -170,13 +170,13 @@ Giáng Sinh Vui Vẻ
 Thu thập
 Chạm
 Chúng ta đã đi được đến đây, tất cả là nhờ có bạn.\nHãy nhớ, chúng ta là một gia đình.
-Tại sao...
-Mọi thứ ngày càng tệ hơn...
+Tại sao…
+Mọi thứ ngày càng tệ hơn…
 Tận Thế
 "Hãy theo đuổi ngôi sao của bạn!" -Dante
 "Một khi bạn đã nếm trải cảm giác bay, bạn sẽ mãi bước đi trên mặt đất với ánh mắt hướng về bầu trời" \n\t\t\t\t\t\t\t\t -Leonardo Da Vinci
 Bạn không hề cô đơn.
-Không hối tiếc trong \ntình yêu và ẩm thực.
+Không hối tiếc trong\ntình yêu và ẩm thực.
 Mặc định
 Tai nghe
 Giấy
@@ -302,15 +302,15 @@ Hãy đảm bảo giữ kết nối với Internet
 Hiển Thị Đầu Vào
 Không thể tải xuống cấp độ
 Xóa Bộ Nhớ Đệm
-Các bộ nhớ đệm như cấp độ, nhạc,... sẽ bị xóa, tiếp tục?
-Phiên bản hiện tại (#Current#) đã lỗi thời, vui lòng cập nhật lên phiên bản mới nhất (#Latest#).
+Các bộ nhớ đệm như cấp độ, nhạc… sẽ bị xóa, tiếp tục?
+Phiên bản hiện tại #Current# đã lỗi thời. Bạn cần cập nhật lên ít nhất phiên bản #Latest# để chơi.
 Không thể tải cấu hình quảng cáo
 Thử lại
 Đang Kiểm Tra Cập Nhật…
 Đang Cập Nhật Cấu Hình
 Đang Tải Xuống Bản Cập Nhật
-Cuộc hành trình chưa kết thúc...
-Còn nhiều thứ vẫn đang ở phía trước...
+Cuộc hành trình chưa kết thúc…
+Còn nhiều thứ vẫn đang ở phía trước…
 Cảm ơn vì tất cả, những người chơi Dancing Line!
 Vui Lòng Cập Nhật
 Điều Chỉnh Độ Trễ Tổng
@@ -335,8 +335,8 @@ Thứ Ba - Chủ Nhật
 Luật chơi
 Hoàn thành màn chơi một cách hoàn hảo để nhận nốt nhạc!
 Thử thách đã kết thúc, hãy quay lại sau!
-• Trong sự kiện này, nhiệm vụ của bạn là thu thập toàn bộ kim cương, vương miện và hoàn thành màn chơi. Hãy nhớ: Bạn không thể hồi sinh! Bạn đã sẵn sàng chưa?\n\n• Đường chỉ dẫn sẽ không thể được sử dụng trong sự kiện này, vì vậy màn chơi sẽ phụ thuộc vào kĩ năng của bạn!\n\n• Khi bạn đã hoàn thành thử thách, đừng quên quay về trang sự kiện để nhận phần thưởng!
-Kết nối thất bại, hãy chắc chắn rằng mạng của bạn ổn định và thử lại
+• Trong sự kiện này, nhiệm vụ của bạn là thu thập toàn bộ kim cương và vương miện, vượt qua màn chơi chỉ với một cube và—hãy nhớ—không được hồi sinh! Bạn đã sẵn sàng nhận thử thách chưa?\n\n• Đường Chỉ Dẫn sẽ bị tắt trong lúc chơi, vì vậy mọi thứ đều phụ thuộc vào kĩ năng của bạn!\n\n• Sau khi hoàn thành hoàn hảo màn chơi, đừng quên quay lại trang sự kiện để nhận phần thưởng!
+Kết nối thất bại, hãy chắc chắn rằng mạng của bạn ổn định và thử lại.
 Đã Đổi Vật Phẩm
 Đã đổi #item# thành công
 Bạn muốn đổi #item#?
@@ -381,7 +381,7 @@ Xuất Tiến Trình Trò Chơi
 Nhập Tiến Trình Trò Chơi
 Cây Hư Không
 Đi vào lối đi bí ẩn trong màn chơi "Sự Trống Rỗng"
-Tự động chơi có thể không chính xác trừ khi cấp độ được tải
+Tự động chơi có thể không chính xác cho đến khi cấp độ được tải xuống.
 Đang Nâng Cấp Cơ Sở Dữ Liệu Trò Chơi
 Mặc định
 Xanh lá
@@ -402,7 +402,7 @@ Xanh lam
 Vàng
 Cổ điển
 Phiên Âm Thanh Đã Bị Gián Đoạn
-Do phiên âm thanh hiện tại đang bị gián đoạn bởi hệ thống khiến cho trò chơi không thể tiếp tục, Hãy tránh các ứng dụng hoặc tiến trình khiến âm thanh bị gián đoạn và thử lại.
+Do phiên âm thanh hiện tại bị hệ thống gián đoạn nên trò chơi tạm thời không thể tiếp tục. Hãy tránh các ứng dụng hoặc tiến trình có thể làm gián đoạn âm thanh của trò chơi và thử lại.
 Đồng Bộ Lần Cuối: {0}\nPhiên Bản Dữ Liệu Đám Mây: {1}
 Đồng Bộ Ngay
 Đồng bộ quá nhanh
@@ -411,14 +411,14 @@ Do phiên âm thanh hiện tại đang bị gián đoạn bởi hệ thống khi
 Lưu Trữ Đám Mây
 Đồng Bộ Lần Cuối
 Phiên Bản Dữ Liệu Đám Mây
-Đang đồng bộ...
+Đang đồng bộ…
 Theo Ngôn Ngữ Hệ Thống
 Sao chép
 Mở Thư Mục Bên Ngoài
 Hiện tại không hỗ trợ mở trực tiếp thư mục. Vui lòng bấm để sao chép thư mục sau và mở thủ công:\n\n#DIRECTORY#
 Hệ Thống Tài Khoản DL RS Games
-Email...
-Mật Khẩu...
+Email…
+Mật Khẩu…
 Lưu Thông Tin Đăng Nhập
 Đăng Nhập Tài Khoản
 Đăng Nhập
@@ -430,7 +430,7 @@ Lỗi
 Email hoặc mật khẩu không đúng
 Tài khoản không có trong danh sách trắng
 Tài khoản cần được kích hoạt
-Ứng dụng đã lỗi thời, vui lòng kiểm tra cập nhật
+Ứng dụng đã lỗi thời, vui lòng kiểm tra cập nhật.
 Chào mừng {0}!
 Đăng nhập thành công
 Vui lòng nhập email
@@ -439,7 +439,7 @@ Bằng cách đăng nhập, bạn đồng ý với <b><color=#3d6ec0>Điều kho
 Tài Khoản Gần Đây
 Đăng Nhập Bằng Tài Khoản Khác
 Bạn có muốn loại bỏ tài khoản #name#?
-Đang mở trong trình duyệt bên ngoài...
+Đang mở trong trình duyệt bên ngoài…
 Tài khoản đã bị cấm
 Đang tải dữ liệu người dùng…
 Tải dữ liệu người chơi thất bại
@@ -473,7 +473,7 @@ Khử Răng Cưa Hình Thái Dưới Điểm Ảnh (#SHORT#)
 Hành tinh
 Ngôi sao
 Đến #LEVELNAME#
-Sử dụng tính năng này có thể gây ra màn hình trập hoặc hình ảnh hiển thị không chính xác trong khi chơi.
+Sử dụng tùy chọn này có thể gây giật hình hoặc hiển thị hình ảnh không chính xác trong khi chơi.
 Cảnh báo
 Thiết Bị Âm Thanh
 Loa Tích Hợp Sẵn
@@ -488,9 +488,9 @@ Có thể chơi được
 Tắt
 Bật
 Khi tắt đi, các số liệu thống kê của bạn sẽ bị xóa và trò chơi sẽ không còn ghi dữ liệu trừ khi được bật lại.
-Trò chơi đã lỗi thời, vui lòng kiểm tra các bản cập nhật.
+Ứng dụng đã lỗi thời, vui lòng kiểm tra cập nhật.
 Mã Quy Đổi
-Nhập mã quy đổi...
+Nhập mã quy đổi…
 Đổi
 Quy đổi đang trong thời gian hồi, vui lòng thử lại sau.
 Mã quy đổi không hợp lệ hoặc đã được dùng.
@@ -501,7 +501,7 @@ Mũ: #NAME#
 Nốt Nhạc × {0}
 Đầu Óc Trên Mây
 Điều Khoản Dịch Vụ
-Quá trình xác minh tính toàn vẹn môi trường trò chơi  thất bại.
+Quá trình xác minh tính toàn vẹn môi trường trò chơi thất bại.
 Lớp Phủ Steam
 Thung Lũng Tượng Đài
 Gấu Bông Cheetah
@@ -525,10 +525,10 @@ Nộp Màn Chơi
 
 
 Tải xuống các bản cập nhật thất bại. Thử lại?
-Có bản cập nhật mới, cần {0} để tải xuống. Tiếp tục?
+Có bản cập nhật mới, cần tải xuống {0}. Tiếp tục?
 Bến Cảng Bị Lãng Quên
 Kiểm tra cập nhật thất bại. Thử lại?
-Tải xuống các bản cập nhật thất bại. Đang thử lại...
+Tải xuống các bản cập nhật thất bại. Đang thử lại…
 Hợp tác
 Bỏ Qua Màn Chơi
 Sử dụng {0} Nốt Nhạc để bỏ qua thử thách này?
@@ -536,13 +536,13 @@ Không đủ Nốt Nhạc. Cần ít nhất {0} Nốt Nhạc để bỏ qua.
 
 Làm mới sau: {0}
 Trang trí
-Đồng bộ dọc đang được bật. Các cài đặt khung hình chỉ có hiệu nghiệm khi Đồng bộ dọc được tắt. \nBạn có muốn tắt Đồng bộ dọc?
-Máy chủ hiện tại đang bảo trì. Trò chơi sẽ không thể chơi được trong giai đoạn này. \n\nLí do bảo trì: {0}\nThời gian kết thúc: {1}
+Đồng bộ dọc đang được bật. Các cài đặt khung hình chỉ có hiệu nghiệm khi Đồng bộ dọc được tắt.\nBạn có muốn tắt Đồng bộ dọc?
+Máy chủ hiện tại đang bảo trì. Trò chơi sẽ không thể chơi được trong giai đoạn này.\n\nLí do bảo trì: {0}\nThời gian kết thúc: {1}
 Hãy chờ đợi những thông báo chính thức tiếp theo.
-Phiên đăng nhập đã hết hạn. Có thể bạn đã đăng nhập ở thiết bị khác. \nVui lòng đăng nhập lại
-Máy chủ hiện tại đang bảo trì. Bạn có thể đăng nhập vào trò chơi trong giai đoạn này, nhưng dịch vụ trò chơi có thể không ổn định. \n\nLí do bảo trì: {0}\nThời gian kết thúc: {1}
+Phiên đăng nhập đã hết hạn. Có thể bạn đã đăng nhập ở thiết bị khác.\nVui lòng đăng nhập lại.
+Máy chủ hiện tại đang bảo trì. Bạn có thể đăng nhập vào trò chơi trong giai đoạn này, nhưng dịch vụ trò chơi có thể không ổn định.\n\nLí do bảo trì: {0}\nThời gian kết thúc: {1}
 Nhiệm Vụ
-Làm mới trong: {0}
+Làm mới sau: {0}
 Đăng nhập vào trò chơi
 Hoàn thành màn chơi bất kì {0} lần
 Tiêu {0} cube
@@ -554,7 +554,7 @@ Hồi sinh {0} lần trong bất kì màn chơi
 Nhận Sao
 Màn Chơi Có Tương Tác Đặc Biệt
 Màn chơi này có tính năng tương tác đặc biệt, có thể kích hoạt bằng cách chạm vào màn hình hoặc giữ phím.
-Hiện tại không thể truy cập mạng lưới Steam.
+Hiện tại không thể truy cập mạng lưới Steam
 Đám Mây Steam
 Màn Chơi Đã Bị Khóa
 Chức năng 1

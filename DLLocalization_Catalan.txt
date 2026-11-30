@@ -93,7 +93,7 @@ Reanimacions Gratuïtes: {0}/{1}
 Vols gastar {0} estrelles per desbloquejar temporalment la línia guia?
 No s'han pogut reclamar les estrelles diàries gratuïtes: ha fallat la verificació de l'hora.
 Configuració Avançada
-Aquesta opció només s'aplica al nivell actual i permet ajustar cada nivell individualment a partir del retard global de la música.\n\n<b>Retard real = Retard del nivell + Retard global</b>
+Aquesta opció només s'aplica al nivell actual i permet ajustar cada nivell individualment a partir del retard global de la música.\n\n<b>Retard Real = Retard del Nivell + Retard Global</b>
 Recompenses
 Recompenses: {0}
 Has recollit {0} diamants al nivell: {1}
@@ -542,7 +542,7 @@ Estigues pendent dels pròxims anuncis oficials.
 La sessió del compte ha caducat. És possible que hagis iniciat la sessió en un altre dispositiu.\nTorna a iniciar la sessió.
 El servidor està en manteniment. Pots iniciar la sessió durant el manteniment, però el servei de joc pot ser inestable.\n\nMotiu del manteniment: {0}\nHora de finalització: {1}
 Missions
-Es renoven d'aquí a: {0}
+Es renova d'aquí a: {0}
 Inicia la sessió al joc
 Completa qualsevol nivell {0} vegades
 Gasta {0} cubs

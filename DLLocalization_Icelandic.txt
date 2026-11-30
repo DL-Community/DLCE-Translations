@@ -93,7 +93,7 @@ Nota
 Viltu eyða {0} stjörnum til að opna leiðarlínuna tímabundið?
 Ekki tókst að sækja daglegar ókeypis stjörnur; tímastaðfesting mistókst.
 Ítarlegar Stillingar
-Þessi stilling á aðeins við um núverandi borð og gerir kleift að stilla hvert borð sérstaklega út frá almennri tónlistartöf.\n\n<b>Raunveruleg töf = Töf borðs + Almenn töf</b>
+Þessi stilling á aðeins við um núverandi borð og gerir kleift að stilla hvert borð sérstaklega út frá almennri tónlistartöf.\n\n<b>Raunveruleg Töf = Töf Borðs + Almenn Töf</b>
 Verðlaun
 Verðlaun: {0}
 Safnað {0} demöntum í borði: {1}
@@ -335,7 +335,7 @@ Teningar × {0}
 Reglur
 Ljúktu þessu borði fullkomlega til að fá nótur!
 Nótuáskoruninni er lokið, reyndu aftur síðar!
-• Í þessum viðburði er verkefnið þitt að safna hverjum einasta demanti og hverri einustu krónu, sigra borðið með aðeins einum teningi og—mundu—engar endurlífgarnir leyfðar! Ertu tilbúin(n) í áskorunina?\n\n• Leiðarlínur eru óvirkar meðan spilað er, svo þetta veltur allt á hæfileikum þínum!\n\n• Þegar þú hefur lokið borðinu fullkomlega skaltu ekki gleyma að fara aftur á viðburðarsíðuna og sækja verðlaunin þín!
+• Í þessum viðburði er verkefnið þitt að safna hverjum einasta demanti og hverri einustu krónu, sigra borðið með aðeins einum teningi og—mundu—engar endurlífganir leyfðar! Ertu tilbúin(n) í áskorunina?\n\n• Leiðarlínur eru óvirkar meðan spilað er, svo þetta veltur allt á hæfileikum þínum!\n\n• Þegar þú hefur lokið borðinu fullkomlega skaltu ekki gleyma að fara aftur á viðburðarsíðuna og sækja verðlaunin þín!
 Ekki tókst að tengjast internetinu. Gakktu úr skugga um að tengingin sé stöðug og reyndu aftur.
 Hlutur Innleystur
 #item# innleyst með góðum árangri

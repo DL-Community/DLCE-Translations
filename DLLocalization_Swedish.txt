@@ -15,7 +15,7 @@ Ny bana upplåst:
 Få {0} Gratis
 Köp {0} Kuber
 Obegränsat med Kuber
-Laddas om om: {0}
+Laddas om efter: {0}
 Kuberna har laddats om. Nu dansar vi igen.
 tryck för att börja
 OK
@@ -93,7 +93,7 @@ Gratis Återupplivningar: {0}/{1}
 Vill du använda {0} stjärnor för att låsa upp hjälplinjen tillfälligt?
 Kunde inte hämta dagliga gratisstjärnor. Tidsverifieringen misslyckades.
 Avancerade Inställningar
-Den här inställningen gäller endast den aktuella banan och låter dig justera varje bana individuellt utifrån den globala musikfördröjningen.\n\n<b>Faktisk fördröjning = Banans fördröjning + Global fördröjning</b>
+Den här inställningen gäller endast den aktuella banan och låter dig justera varje bana individuellt utifrån den globala musikfördröjningen.\n\n<b>Faktisk Fördröjning = Banans Fördröjning + Global Fördröjning</b>
 Belöningar
 Belöningar: {0}
 Samlade {0} diamanter på banan: {1}
