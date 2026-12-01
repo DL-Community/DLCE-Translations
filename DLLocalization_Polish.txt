@@ -5,16 +5,16 @@ Dancing Line
 Język
 POLUB NAS
 Ładowanie
-Zdobądź Kostki
+Zdobądź kostki
 dla najlepszych wrażeń\nużywaj słuchawek
 Film niedostępny
 Obejrzyj film, aby tymczasowo odblokować
-Darmowe Odblokowanie
+Darmowe odblokowanie
 Odblokuj
 Odblokowano nowy poziom:
-Zdobądź {0} za Darmo
-Kup {0} Kostek
-Nieskończone Kostki
+Zdobądź {0} za darmo
+Kup {0} kostek
+Nieskończone kostki
 Odnowienie za: {0}
 Kostki zostały odnowione. Zatańczmy ponownie.
 dotknij, aby rozpocząć
@@ -26,33 +26,33 @@ Wył.
 Anuluj
 Pauza
 Jakość
-Bardzo Niska
+Bardzo niska
 Niska
 Średnia
 Wysoka
 Ultra
 Maksymalna
-Wygładzanie Krawędzi
+Wygładzanie krawędzi
 Dźwięk
 VSync
 Synchronizacja
-Automatyczne Dostosowanie
-Opóźnienie Muzyki
-Informacja Zwrotna Dotyku
-Potwierdzenie Wyjścia
+Automatyczne dostosowanie
+Opóźnienie muzyki
+Informacja zwrotna dotyku
+Potwierdzenie wyjścia
 Czy chcesz wyjść z gry?
 Informacje
 Wersja
-Projektanci Poziomów
-Zespół Lokalizacyjny
+Projektanci poziomów
+Zespół lokalizacyjny
 Bilibili
 YouTube
-Umowa Licencyjna Użytkownika Końcowego
-Polityka Prywatności
+Umowa licencyjna użytkownika końcowego
+Polityka prywatności
 Discord
-Tryb Wyświetlania
-Tryb Pełnoekranowy na Wyłączność
-Okno bez Ramek
+Tryb wyświetlania
+Tryb pełnoekranowy na wyłączność
+Okno bez ramek
 Okno
 Pionowo
 Poziomo
@@ -64,7 +64,7 @@ Brakuje #X%# do #Ukończenia#
 Za darmo
 Kontynuuj
 Szukaj
-Usuń Dane
+Usuń dane
 Dane zostały zresetowane. Uruchom grę ponownie.
 Po zakończeniu tego procesu dane gry zostaną usunięte. Zachowaj ostrożność.
 Pamiętaj, że po zakończeniu tego procesu Twoje dane Dancing Line (w tym dane osobowe oraz wszelkie inne dane powstałe podczas korzystania z produktów Dancing Line) zostaną trwale usunięte i nie będzie można ich odzyskać. Przed kontynuowaniem dokładnie przemyśl swoją decyzję.
@@ -72,28 +72,28 @@ Usuń
 Usuwanie danych…\nZapisy w chmurze i na urządzeniu zostaną wyczyszczone
 Ułatwienia dostępu
 Pokonasz X% w Dancing Line? Zagraj ze mną!
-Wyświetl Dzienniki Debugowania
-Przywróć Domyślne
-Prawo i Prywatność
+Wyświetl dzienniki debugowania
+Przywróć domyślne
+Prawo i prywatność
 Przed rozpoczęciem korzystania z aplikacji musisz zaakceptować Umowę licencyjną użytkownika końcowego i Politykę prywatności.
 Zaakceptuj i kontynuuj
 Wyjdź z gry
-Rozmiar Bufora Wejścia/Wyjścia
-Opóźnienie Wyjścia Audio
-Opóźnienie Wejścia Dotykowego
+Rozmiar bufora wejścia/wyjścia
+Opóźnienie wyjścia audio
+Opóźnienie wejścia dotykowego
 WERSJA BETA ##UID# NIE UDOSTĘPNIAĆ
-Efekty Żyroskopowe
+Efekty żyroskopowe
 Game Center
 Odbierz
-Codzienne Darmowe Gwiazdki
+Codzienne darmowe gwiazdki
 Dostępne za {0}
 Wyposażono
 Załóż
-Darmowe Wskrzeszenia: {0}/{1}
+Darmowe wskrzeszenia: {0}/{1}
 Czy chcesz wydać {0} gwiazdek, aby tymczasowo odblokować linię pomocniczą?
 Nie udało się odebrać codziennych darmowych gwiazdek: weryfikacja czasu nie powiodła się.
-Ustawienia Zaawansowane
-To ustawienie dotyczy tylko bieżącego poziomu i umożliwia osobną regulację każdego poziomu względem globalnego opóźnienia muzyki.\n\n<b>Rzeczywiste Opóźnienie = Opóźnienie Poziomu + Opóźnienie Globalne</b>
+Ustawienia zaawansowane
+To ustawienie dotyczy tylko bieżącego poziomu i umożliwia osobną regulację każdego poziomu względem globalnego opóźnienia muzyki.\n\n<b>Rzeczywiste opóźnienie = Opóźnienie poziomu + Opóźnienie globalne</b>
 Nagrody
 Nagrody: {0}
 Zebrano {0} diamentów na poziomie: {1}
@@ -110,8 +110,8 @@ Osiągnięcia
 [Ukryte] 
 Ukończono: #x#
 #x# – Ukończono
-#x# – 10 Diamentów
-#x# – 3 Korony
+#x# – 10 diamentów
+#x# – 3 korony
 Ukończ #x#
 Zbierz wszystkie diamenty w #x#
 Zbierz wszystkie korony w #x#
@@ -123,18 +123,18 @@ L.A.B.I.R.Y.N.T.
 Znajdź ukrytą ścieżkę w Labiryncie
 Pacyfizm
 Wybierz pokojową fabułę w Wojnie
-Przyjęcie z Okazji 2. Rocznicy
+Przyjęcie z okazji 2. rocznicy
 Wesołych Świąt…\ni wszystkiego najlepszego z okazji 2. rocznicy
-Mistrz bez Klejnotów
+Mistrz bez klejnotów
 Spotkaj uciekiniera z lochu w Przygodzie
-Gwiaździste Niebo
+Gwiaździste niebo
 Gwiaździsty bezkres obiecuje miłe niespodzianki
-Przypisanie Klawiszy
+Przypisanie klawiszy
 Oczekiwanie na naciśnięcie klawisza…\nNaciśnij wybrany klawisz na klawiaturze lub przycisk kontrolera
 Wstecz
-Wstrzymaj Grę
-Sterowanie Postacią
-Linia Pomocnicza
+Wstrzymaj grę
+Sterowanie postacią
+Linia pomocnicza
 Ustawienia
 Wygląd
 Lewo
@@ -172,7 +172,7 @@ Dotknij
 Bez Ciebie nie byłoby to możliwe.\nJesteśmy jednością.
 Dlaczego…
 Wszystko idzie coraz gorzej…
-Koniec Świata
+Koniec świata
 Podążaj za własną gwiazdą! – Dante
 Gdy raz wzlecisz, będziesz chodzić z oczami zwróconymi ku niebu\n\t\t\t\t\t\t\t\t Leonardo da Vinci
 Nie jesteś sam.
@@ -183,8 +183,8 @@ Papier
 Zeus
 Chaos
 Góry
-Chiński Pędzel
-Magiczna Wiedźma
+Chiński pędzel
+Magiczna wiedźma
 Pełzanie
 Domino
 Moduł
@@ -192,25 +192,25 @@ Moduł
 Śnieżka
 Strzała
 Wieloryb
-Śnieżna Mgła
+Śnieżna mgła
 Stalagmit
 Klaun
-Latająca Chmura
+Latająca chmura
 Wąż
 Galaretka
-Magiczny Płaszcz
-Szkielet z Bombą
+Magiczny płaszcz
+Szkielet z bombą
 Balon
 Kula ognia
 Piramida
 Piłka
-Turkusowa Piłka
-Czarna Piłka
-Zwykła Piłka
+Turkusowa piłka
+Czarna piłka
+Zwykła piłka
 Piłka do koszykówki
-Gwiezdna Moc
+Gwiezdna moc
 Robot
-Poziom bez Nazwy
+Poziom bez nazwy
 Początek
 Czas
 Pianino
@@ -229,18 +229,18 @@ Równiny
 Równiny
 Labirynt
 Ziemia
-Raj Fajerwerków
+Raj fajerwerków
 Wigilia
 Jesień
 Kryształ
-Trzecia Rocznica
-Piąta Rocznica
+Trzecia rocznica
+Piąta rocznica
 Chaos
 Katedra
 Katedra
-Opowieść Żeglarza
-Legenda Zabójcy
-Chiński Ogród
+Opowieść żeglarza
+Legenda zabójcy
+Chiński ogród
 Wyścig
 Wkrótce
 Koniec – Theo5970
@@ -249,34 +249,34 @@ Wiosna
 Chiński Nowy Rok
 Samuraj
 Opowieści Dragonii
-Brzydkie Kaczątko
-Gra Wideo
+Brzydkie kaczątko
+Gra wideo
 Exodus
 Ocean
-Znak Zodiaku Byk
-Sen o Niebie
+Znak zodiaku Byk
+Sen o niebie
 Koszykówka
-Przyjęcie Bożonarodzeniowe
+Przyjęcie bożonarodzeniowe
 Podróż po Indiach
 Wojna
 Tajemnica
-Piłka Nożna
-Ewolucja Hip-hopu
+Piłka nożna
+Ewolucja hip-hopu
 Wielkanoc
-Wiosenna Kołysanka
-Halloweenowa Łamigłówka
-Park Rozrywki
+Wiosenna kołysanka
+Halloweenowa łamigłówka
+Park rozrywki
 Faded – Alan Walker
-Faded (Wersja Samouczkowa)
+Faded (Wersja samouczkowa)
 Despacito
 Alone – Alan Walker
-Ogród Zen
+Ogród zen
 Samuraj HD
 Ranczo
 Faded – Alan Walker
 All About Us
 Ewolucja (P13)
-Kraina Słodkości
+Kraina słodkości
 Kosmos
 Odkrycie – Chronos
 Przygoda
@@ -287,72 +287,72 @@ Mżawka
 Wędrówka
 Pustka
 Wspomnienie
-Burza Gniewu
+Burza gniewu
 Brak
-Czapka Świąteczna
-Bambusowy Helikopterek
-Kapelusz Czarodzieja
-Meksykański Kapelusz
+Czapka świąteczna
+Bambusowy helikopterek
+Kapelusz czarodzieja
+Meksykański kapelusz
 Melonik
-Czapka Słodkiego Pieska
+Czapka słodkiego pieska
 Duszek
 Szczur
 Pobieranie nowego poziomu
 Pozostań połączony z internetem
-Nakładka Sterowania
+Nakładka sterowania
 Nie udało się pobrać poziomu
-Wyczyść Pamięć Podręczną
+Wyczyść pamięć podręczną
 Czy wyczyścić pamięć podręczną, w tym pobrane dane poziomów i muzyki?
 Bieżąca wersja #Current# jest nieaktualna. Aby grać, musisz zaktualizować grę co najmniej do wersji #Latest#.
 Nie udało się wczytać konfiguracji reklam
 Spróbuj ponownie
-Sprawdzanie Aktualizacji…
-Aktualizowanie Konfiguracji
-Pobieranie Aktualizacji
+Sprawdzanie aktualizacji…
+Aktualizowanie konfiguracji
+Pobieranie aktualizacji
 Podróż jeszcze się nie skończyła…
 Wkrótce pojawi się więcej…
 Dziękujemy wszystkim graczom Dancing Line!
-Wymagana Aktualizacja
-Globalna Regulacja Synchronizacji
-Regulacja Synchronizacji Poziomu
-Automatyczna Korekcja
+Wymagana aktualizacja
+Globalna regulacja synchronizacji
+Regulacja synchronizacji poziomu
+Automatyczna korekcja
 Udostępnij
-Kopiuj Tekst
-Zapisz Obraz
-Kopiuj Obraz
+Kopiuj tekst
+Zapisz obraz
+Kopiuj obraz
 Wybierz dane do wyczyszczenia
-Wyczyść Postępy w Grze
-Nowy Rekord
+Wyczyść postępy w grze
+Nowy rekord
 Perfekcyjnie
 Nie na sprzedaż
-Wyzwanie Nut
-Sklep z Nutami
+Wyzwanie nut
+Sklep z nutami
 Wyprzedane
 Gwiazdki × {0}
 Kostki × {0}
 Wyzwanie
-Wtorek — Niedziela
+Wtorek — niedziela
 Zasady
 Ukończ ten poziom perfekcyjnie, aby zdobyć nuty!
 Wyzwanie nut dobiegło końca. Spróbuj następnym razem!
 • W tym wydarzeniu Twoim zadaniem jest zebranie wszystkich diamentów i koron oraz pokonanie poziomu przy użyciu tylko jednej kostki. Pamiętaj: wskrzeszenia są zabronione! Podejmiesz wyzwanie?\n\n• Linie pomocnicze są wyłączone podczas gry, więc wszystko zależy od Twoich umiejętności!\n\n• Po perfekcyjnym ukończeniu poziomu wróć na stronę wydarzenia, aby odebrać nagrody!
 Nie udało się połączyć z internetem. Sprawdź stabilność połączenia i spróbuj ponownie.
-Przedmiot Odebrany
+Przedmiot odebrany
 Pomyślnie odebrano #item#
 Czy chcesz odebrać #item#?
 Sklep odświeża się w każdy poniedziałek
 Sklep z nutami został odświeżony. Sprawdź nowości!
 Wyzwanie nut na ten tydzień jest już dostępne. Spróbuj swoich sił na kolejnych poziomach!
-Kula do Kręgli
-Piłka Tenisowa
-Wyzwanie Ukończone: #Level#
+Kula do kręgli
+Piłka tenisowa
+Wyzwanie ukończone: #Level#
 Kontynuować pobieranie przez sieć komórkową?
-Ostrzeżenie o Transmisji Danych Komórkowych
+Ostrzeżenie o transmisji danych komórkowych
 Błąd
 Wystąpił nieznany błąd!
-Ukryj Kursor
-W Bezruchu
-Podczas Gry
+Ukryj kursor
+Gdy kursor jest nieruchomy
+Podczas gry
 Nigdy
 Oficjalne
 Remiks
@@ -364,35 +364,35 @@ Stworzone przez fanów
 Max Studio
 WINDER Studio
 Zaloguj się do Game Center w ustawieniach systemu
-Pasek Stanu
+Pasek stanu
 DLRS GAS
 Profil
-Ustawienia Konta
-Nazwa Użytkownika: {0}\nID Użytkownika: {1}
-Liczba Klatek na Sekundę
-Wyświetlaj Liczbę Klatek na Sekundę
+Ustawienia konta
+Nazwa użytkownika: {0}\nID użytkownika: {1}
+Liczba klatek na sekundę
+Wyświetlaj liczbę klatek na sekundę
 Serwer
-Obsługa Wielodotyku
+Obsługa wielodotyku
 Come & Get It – Selena Gomez
 Utwór
 Skopiowano do schowka
-Ikona Aplikacji
-Eksportuj Postępy w Grze
-Importuj Postępy w Grze
+Ikona aplikacji
+Eksportuj postępy w grze
+Importuj postępy w grze
 Drzewo Pustki
 Wejdź na tajną ścieżkę w Pustce
 Automatyczne klikanie może być niedokładne do czasu pobrania poziomu.
-Aktualizowanie Bazy Danych Gry
+Aktualizowanie bazy danych gry
 Domyślne
 Zielony
 Duet
 Grupa QQ
 Kanał QQ
-Rozdzielczość Renderowania
+Rozdzielczość renderowania
 Automatycznie
-Nakrycia Głowy
+Nakrycia głowy
 Zdejmij
-Science Fiction
+Science fiction
 https://dl-community.github.io/Docs/#/en/legal/eula
 https://dl-community.github.io/Docs/#/en/legal/privacy
 https://dl-community.github.io/Docs/#/dlce/level_information
@@ -401,29 +401,29 @@ ukończono
 Niebieski
 Żółty
 Klasyczny
-Przerwana Sesja Audio
+Przerwana sesja audio
 Sesja audio została przerwana przez system, dlatego gra jest tymczasowo niedostępna. Zamknij aplikacje lub procesy, które mogą zakłócać dźwięk gry, i spróbuj ponownie.
-Ostatnia Synchronizacja: {0}\nWersja Danych w Chmurze: {1}
-Synchronizuj Teraz
+Ostatnia synchronizacja: {0}\nWersja danych w chmurze: {1}
+Synchronizuj teraz
 Zbyt częsta synchronizacja
 Synchronizacja zakończona pomyślnie
 Synchronizacja nie powiodła się
-Zapis w Chmurze
-Ostatnia Synchronizacja
-Wersja Danych w Chmurze
+Zapis w chmurze
+Ostatnia synchronizacja
+Wersja danych w chmurze
 Synchronizowanie…
-Używaj Języka Systemowego
+Używaj języka systemowego
 Kopiuj
-Otwórz Katalog Zewnętrzny
+Otwórz katalog zewnętrzny
 Bezpośrednie otwieranie katalogu nie jest obecnie obsługiwane. Kliknij przycisk, aby skopiować poniższą ścieżkę, a następnie otwórz ją ręcznie:\n\n#DIRECTORY#
-System Kont DL RS Games
+System kont DL RS Games
 E-mail…
 Hasło…
-Zapamiętaj Użytkownika
-Logowanie do Konta
+Zapamiętaj użytkownika
+Logowanie do konta
 Zaloguj się
 Zarejestruj się
-Nie Pamiętasz Hasła?
+Nie pamiętasz hasła?
 Logowanie…
 Przekroczono czas logowania
 Błąd
@@ -436,8 +436,8 @@ Logowanie zakończone pomyślnie
 Wprowadź adres e-mail
 Wprowadź hasło
 Logując się, akceptujesz <b><color=#3d6ec0>Warunki korzystania z DLRS GAS</color></b>
-Ostatnio Używane Konto
-Nowe Logowanie
+Ostatnio używane konto
+Nowe logowanie
 Czy na pewno chcesz usunąć konto #name#?
 Otwieranie w przeglądarce zewnętrznej…
 To konto zostało zablokowane
@@ -445,42 +445,42 @@ Pobieranie danych użytkownika…
 Nie udało się wczytać danych gracza
 Wyloguj się
 Czy na pewno chcesz wylogować się z konta #USERNAME#?
-Biblioteki Open Source
+Biblioteki open source
 https://dlce.fengyan.ip-ddns.com/#/en/legal/open-source
 Statystyki
 Ukończono
 Diamenty
 Korony
 Śmierci
-Próby Przejścia Poziomów
+Próby przejścia poziomów
 Wskrzeszenia
-Liczba Ukończeń
-Zebrane Diamenty
-Zebrane Korony
-Zdobyte Gwiazdki
-Wydane Gwiazdki
-Zdobyte Kostki Energii
-Zużyte Kostki Energii
-Zdobyte Nuty
-Wydane Nuty
-Posiadane Skórki
-Posiadane Nakrycia Głowy
-Wielopróbkowe Wygładzanie Krawędzi (#SHORT#)
-Szybkie Przybliżone Wygładzanie Krawędzi (#SHORT#)
-Czasowe Wygładzanie Krawędzi (#SHORT#)
-Morfologiczne Wygładzanie Krawędzi Subpikseli (#SHORT#)
+Liczba ukończeń
+Zebrane diamenty
+Zebrane korony
+Zdobyte gwiazdki
+Wydane gwiazdki
+Zdobyte kostki energii
+Zużyte kostki energii
+Zdobyte nuty
+Wydane nuty
+Posiadane skórki
+Posiadane nakrycia głowy
+Wielopróbkowe wygładzanie krawędzi (#SHORT#)
+Szybkie przybliżone wygładzanie krawędzi (#SHORT#)
+Czasowe wygładzanie krawędzi (#SHORT#)
+Morfologiczne wygładzanie krawędzi subpikseli (#SHORT#)
 AMD FidelityFX™ Super Resolution (#SHORT#)
 Planeta
 Gwiazda
 Przejdź do #LEVELNAME#
 Ta opcja może powodować zacinanie się gry lub nieprawidłowe wyświetlanie obrazu.
 Ostrzeżenie
-Urządzenie Audio
-Wbudowany Głośnik
+Urządzenie audio
+Wbudowany głośnik
 Głośniki
 Nie znaleziono poziomów pasujących do słów kluczowych.
-Dopasuj Wszystkie
-Dopasuj Dowolne
+Dopasuj wszystkie
+Dopasuj dowolne
 Dostępny do gry
 Logowanie przez e-mail i hasło
 Logowanie przez OAuth
@@ -489,7 +489,7 @@ Wyłącz
 Włącz
 Po wyłączeniu statystyki zostaną wyczyszczone, a gra przestanie zapisywać dane do czasu ponownego włączenia tej funkcji.
 Aplikacja jest nieaktualna. Sprawdź aktualizacje.
-Kod Promocyjny
+Kod promocyjny
 Wprowadź kod promocyjny…
 Zrealizuj
 Odczekaj przed ponowną realizacją kodu. Spróbuj później.
@@ -497,40 +497,40 @@ Kod promocyjny jest nieprawidłowy lub został już wykorzystany.
 Pomyślnie odebrano następujące przedmioty:
 Poziom: #NAME#
 Skórka: #NAME#
-Nakrycie Głowy: #NAME#
+Nakrycie głowy: #NAME#
 Nuty × {0}
-Z Głową w Chmurach
-Warunki Korzystania z Usługi
+Z głową w chmurach
+Warunki korzystania z usługi
 Weryfikacja integralności środowiska gry nie powiodła się.
 Nakładka Steam
 Monument Valley
 Miś Cheetah
 Czarnoksiężnik z Krainy Oz
-Chiński Smok
-Mikser Audio
+Chiński smok
+Mikser audio
 Mono
 Stereo
-Dźwięk Przestrzenny 4.0
-Dźwięk Przestrzenny 5.0
-Dźwięk Przestrzenny 5.1
-Dźwięk Przestrzenny 7.1
-Wybierz Poziom
-Kolekcja Poziomów
+Dźwięk przestrzenny 4.0
+Dźwięk przestrzenny 5.0
+Dźwięk przestrzenny 5.1
+Dźwięk przestrzenny 7.1
+Wybierz poziom
+Kolekcja poziomów
 Kup na Steam
 Kup i zainstaluj to DLC w sklepie Steam
-Klasyczne
-Przesyłanie Poziomu
+Dziedzictwo
+Przesyłanie poziomu
 {0}s
 {0}m {1}s
-{0}h {1}m {2}s
+{0}h {1}m {3}s
 {0}h {1}m
 Nie udało się pobrać aktualizacji. Spróbować ponownie?
 Dostępne są nowe aktualizacje. Wymagane pobranie {0}. Kontynuować?
-Zapomniana Przystań
+Zapomniana przystań
 Nie udało się sprawdzić aktualizacji. Spróbować ponownie?
 Nie udało się pobrać aktualizacji. Ponawianie próby…
 Współpraca
-Pomiń Poziom
+Pomiń poziom
 Użyć {0} nut, aby pominąć ten poziom wyzwania?
 Za mało nut. Aby pominąć poziom, potrzebujesz co najmniej {0}.
 {0}d {1}h
@@ -551,12 +551,12 @@ Zgiń {0} razy na dowolnym poziomie
 Zbierz {0} diamentów na dowolnym poziomie
 Zbierz {0} koron na dowolnym poziomie
 Wskrześ się {0} razy na dowolnym poziomie
-Zdobądź Gwiazdki
-Specjalna Interakcja na Poziomie
+Zdobądź gwiazdki
+Specjalna interakcja na poziomie
 Ten poziom zawiera specjalne interakcje, które można uruchomić przez dotknięcie ekranu lub przytrzymanie klawisza.
 Nie można połączyć się z siecią Steam
 Chmura Steam
-Zablokowany Poziom
+Zablokowany poziom
 Funkcja 1
 Funkcja 2
 Funkcja 3
@@ -565,26 +565,26 @@ Funkcja 5
 Wstecz
 Anuluj
 Kup
-Następny Poziom
-Menu Główne
-Rozpocznij Poziom
-Wyjdź z Gry
-Poprzedni Poziom
-Poprzednia Strona
-Następna Strona
+Następny poziom
+Menu główne
+Rozpocznij poziom
+Wyjdź z gry
+Poprzedni poziom
+Poprzednia strona
+Następna strona
 Dźwięk
-Głośność Główna
+Głośność główna
 Nie udało się zainicjować klienta Steam. Uruchom grę ponownie.
 Nie można połączyć się z klientem Steam. Upewnij się, że klient Steam jest uruchomiony, i ponownie uruchom grę.
 Klient Steam wydaje się nieaktualny. Upewnij się, że korzystasz z najnowszej wersji.
 Błąd Steam
 Zapis w chmurze Steam jest uszkodzony i nie można go odczytać.\nMożliwe, że gra została zamknięta podczas zapisywania, przez co dane zapisu są niekompletne.\nGra próbowała odczytać zapis z lokalnej pamięci podręcznej, ale bez powodzenia.\nMożesz rozpocząć grę z nowym zapisem. Czy chcesz kontynuować?
-Błąd Chmury Steam
+Błąd chmury Steam
 Tryb treningowy włącza linię pomocniczą.\n\nPodążaj za linią pomocniczą, aby poznać trasę i swobodnie cieszyć się wszystkim, co oferuje poziom.\n\nNie spiesz się ze znalezieniem drogi naprzód — rekord może poczekać. Postępy w trybie treningowym nie będą uwzględniane w wynikach, misjach ani osiągnięciach.\n\nWłączyć tryb treningowy?
-Tryb Treningowy
-Tryb Treningowy
+Tryb treningowy
+Tryb treningowy
 OSTRZEŻENIE: NADWRAŻLIWOŚĆ NA ŚWIATŁO / NAPADY PADACZKOWE
 <b>PRZECZYTAJ TO OSTRZEŻENIE PRZED ROZPOCZĘCIEM GRY</b>\n\nU niewielkiego odsetka osób mogą wystąpić napady padaczkowe lub utrata przytomności w wyniku ekspozycji na określone migające światła lub wzory świetlne. Takie objawy mogą pojawić się także u osób, które nigdy wcześniej nie miały napadów ani rozpoznanej padaczki, podczas grania w gry wideo.\n\nJeśli Ty lub ktoś z Twojej rodziny choruje na padaczkę albo miał jakiekolwiek napady, skonsultuj się z lekarzem przed rozpoczęciem gry.\n\nNATYCHMIAST PRZERWIJ GRĘ i skonsultuj się z lekarzem, jeśli u Ciebie lub Twojego dziecka wystąpi którykolwiek z następujących objawów: zawroty głowy, zaburzenia widzenia, drganie oczu lub mięśni, mimowolne ruchy, utrata świadomości, dezorientacja lub drgawki. Rodzice powinni obserwować swoje dzieci i pytać je o występowanie takich objawów.\n\nAby zmniejszyć ryzyko napadów padaczkowych wywołanych światłem, zachowaj następujące środki ostrożności: usiądź dalej od ekranu, używaj mniejszego ekranu, graj w dobrze oświetlonym pomieszczeniu i nie graj, gdy odczuwasz senność lub zmęczenie.
 Ranking Steam
-Linia Pomocnicza
-Odblokowanie Poziomu
+Linia pomocnicza
+Odblokowanie poziomu

@@ -4,27 +4,27 @@ vn
 Dancing Line
 Ngôn ngữ
 THÍCH CHÚNG TÔI
-Đang Tải
+ĐANG TẢI
 Thêm Cube
-để có trải nghiệm tốt nhất\nhãy sử dụng tai nghe
-Video hiện không có sẵn
-Xem quảng cáo để tạm mở khoá màn chơi
-Mở Khóa Miễn Phí
-Mở Khóa
+Hãy sử dụng tai nghe để có trải nghiệm tốt nhất!
+Quảng cáo hiện không có sẵn.
+Xem quảng cáo để tạm mở khoá màn chơi.
+Mở khoá
+Vĩnh viễn
 Đã mở khoá màn chơi:
-Lấy {0} Miễn Phí
+Lấy {0} miễn phí
 Mua {0} Cube
-Cube Không Giới Hạn
+Cube không giới hạn
 Nạp lại trong : {0}
 Cube đã nạp xong. Hãy tiếp tục tận hưởng giai điệu nào.
-chạm để bắt đầu
+Chạm để bắt đầu
 OK
 Có
 Không
 Bật
 Tắt
 Huỷ bỏ
-Đã Tạm Dừng
+ĐÃ DỪNG
 Chất Lượng
 Thấp Nhất
 Thấp
@@ -36,19 +36,19 @@ Khử Răng Cưa
 Âm Thanh
 Đồng Bộ Theo Chiều Dọc
 Đồng Bộ Hóa
-Tự Động Điều Chỉnh
-Độ Trễ Của Nhạc
-Phản Hồi Chạm
-Xác Nhận Thoát Ra
+Tự Dộng Điều Chỉnh
+Độ Trẽ Của Nhạc
+Hiển Thị Con Trỏ Chạm
+Xác nhận thoát ra
 Bạn có muốn thoát trò chơi?
 Thông tin
 Phiên bản
-Đơn Vị Thiết Kế Màn Chơi
-Nhóm Dịch Viên
+Đơn vị thiết kế màn chơi
+Nhóm dịch viên
 Bilibili
 YouTube
-Thỏa Thuận Người Dùng Cuối
-Chính Sách Bảo Mật
+Thỏa thuận người dùng cuối
+Chính sách bảo mật
 Máy chủ Discord
 Chế Độ Hiển Thị
 Toàn Màn Hình Độc Quyền
@@ -61,80 +61,80 @@ Bắt đầu lại từ điểm hồi sinh?
 Cần #X%# nữa để tới được #Kỷ lục mới#
 Cần #X%# nữa để tới được #Điểm hồi sinh mới#
 Cần #X%# nữa để #Hoàn thành#
-Miễn Phí
+MIỄN PHÍ
 Tiếp tục
 Tìm kiếm
-Xoá Dữ Liệu
+Xoá dữ liệu
 Hoàn tất xóa dữ liệu, vui lòng khởi động lại trò chơi.
-Dữ liệu trò chơi của bạn sẽ bị xóa sau khi hoàn tất thao tác này. Vui lòng cân nhắc kĩ trước khi tiếp tục.
-Xin hãy cẩn trọng, thao tác này sẽ xóa vĩnh viễn toàn bộ dữ liệu Dancing Line của bạn, bao gồm mọi thông tin cá nhân và các dữ liệu khác, và KHÔNG THỂ khôi phục. Vui lòng cân nhắc kĩ lưỡng.
+Toàn bộ dữ liệu sẽ bị xóa, vui lòng cân nhắc trước khi thao tác.
+Xin hãy cẩn trọng, thao tác này sẽ xóa toàn bộ dữ liệu trò chơi của bạn, bao gồm mọi thông tin cá nhân và thông tin khác, đồng thời KHÔNG THỂ hoàn tác, vui lòng cân nhắc kĩ lưỡng
 Xóa
-Đang xoá dữ liệu…\nLưu trữ đám mây và nội bộ sẽ bị xoá sạch
+Đang xoá dữ liệu...\nLưu trữ đám mây và nội bộ sẽ bị xoá sạch
 Tiếp cận
 Bạn có thể đạt được X% ở màn chơi này trong Dancing Line? Cùng nhau quẩy nhiệt tình nào!
-Xem Nhật Ký Gỡ Lỗi
-Khôi Phục Mặc Định
-Pháp Lý & Quyền Riêng Tư
+Xuất ra file nhật ký
+Khôi phục mặc định
+Pháp lý & Quyền riêng tư
 Trước khi dùng ứng dụng, bạn phải chấp thuận với Thỏa thuận cấp phép người dùng cuối và Chính sách quyền riêng tư của chúng tôi.
 Chấp nhận và tiếp tục
 Thoát game
-Kích Thước Bộ Đệm I/O
-Độ Trễ Âm Thanh Đầu Ra
-Độ Trễ Cảm Ứng Đầu Vào
+Kích thước bộ đệm I/O
+Độ trễ âm thanh đầu ra
+Độ trễ cảm ứng đầu vào
 BẢN DỰNG BETA ##UID# CẤM CÔNG KHAI
-Cảm Biến Con Quay
+Cảm biến con quay
 Game Center
-Nhận
-Sao Miễn Phí Hằng Ngày
+Thu nhập
+Đá quý hằng ngày
 Lấy sau {0}
 Đã trang bị
 Trang bị
-Hồi Sinh Miễn Phí: {0}/{1}
-Bạn có muốn dùng {0} sao để tạm thời mở khóa đường chỉ dẫn không?
-Không thể nhận sao miễn phí hằng ngày, xác minh thời gian thất bại.
-Cài Đặt Nâng Cao
-Cài đặt này chỉ áp dụng cho màn chơi hiện tại, cho phép điều chỉnh riêng từng màn chơi dựa trên độ trễ nhạc tổng.\n\n<b>Độ Trễ Thực = Độ Trễ Màn Chơi + Độ Trễ Tổng</b>
+Hồi sinh miễn phí: {0}/{1}
+Mở khóa đường chỉ dẫn trong màn chơi này với {0} đá quý?
+Không thể nhận đá quý, đã hết thời gian chờ.
+Cài đặt nâng cao
+Cài đặt này chỉ áp dụng DUY NHẤT cho màn chơi hiện tại.\n\n<b>Độ trễ thực = Độ trễ cấp độ + Độ trễ tổng thể</b>
 Phần thưởng
 Phần thưởng: {0}
 Đã thu được {0} kim cương trong màn chơi: {1}
-Đã thu được {0} vương miện trong màn chơi: {1}
+Đã thu được {0} vương miệng trong màn chơi: {1}
 Màn chơi đã hoàn thành: {0}
 Bấm theo nhịp điệu, nhấn một vị trí bất kì sẽ thay đổi hướng đi.
 Trò chơi này được thiết kế để chơi kèm âm nhạc.
 Đừng vuốt, nó không có ích gì cả.
 Không cần chạm khi đang ở trên không.
-Đừng chạm khi đi vào kim tự tháp ở góc 45°
+Đừng chạm khi đến điểm kết thúc.
 Bạn có thể thay đổi ngoại hình của nhân vật bằng cách chọn vào thứ này.
 Hoàn thành hoàn hảo cấp độ khi thu thập đủ kim cương và vương miện.
-Thành tích
+Thành tích
 [Đã ẩn] 
-Hoàn Thành: #x#
-#x# - Hoàn Thành
-#x# - 10 Kim Cương
-#x# - 3 Vương Miện
-Hoàn thành #x#
-Thu thập toàn bộ kim cương ở #x#
-Thu thập toàn bộ vương miện ở #x#
-Bí Ẩn Đất Rồng
-Tìm ít nhất một lối đi ẩn trong màn chơi  "Truyền Thuyết Đất Rồng"
+Hoàn thành: #x#
+#x# - Hoàn thành
+#x# - 10 Kim cương
+#x# - 3 Vương miện
+Hoàn thành #x# để nhận
+Thu thập toàn bộ kim cương ở #x# để nhận
+Thu thập toàn bộ vương miện ở #x# để nhận
+Bí ẩn Đất Rồng
+Tìm lối đi ẩn trong màn chơi  "Truyền Thuyết Đất Rồng"  để có được thành tích này 
 Nó là Paimon ư?
 Hay là lần sau chúng ta cùng nhau khám phá phía trước nhé?
-M.Ê.C.U.N.G.
-Tìm lối đi ẩn trong màn chơi  "Mê Cung"
+M. Ê.  C. U. N. G.
+Tìm lối đi ẩn trong màn chơi  "Mê Cung"  để có được thành tích này 
 Chủ nghĩa hoà bình
-Đi vào cái kết có hậu trong  Chiến Tranh 
+Đi vào cái kết có hậu trong  Chiến tranh 
 Tiệc ăn mừng kỉ niệm lần thứ 2
-Giáng sinh vui vẻ……\nvà Kỉ niệm lần thứ 2
+Giáng sinh vui vẻ......\nvà Kỉ niệm lần thứ 2
 Bậc Thầy Né Kim Cương
 Chạm trán kẻ thoát ngục trong màn chơi Phiêu Lưu 
-Bầu Trời Đầy Sao
+Bầu trời đầy sao
 Không gian đầy sao hứa hẹn những bất ngờ thú vị.
 Sơ Đồ Phím
 Chờ Bàn Phím Nhập Vào\nNhấn phím mà bạn muốn sử dụng hoặc nhấn bất kỳ nút chuột nào để khôi phục mặc định
 Trở lại
-Tạm Dừng Trò Chơi
-Điều Khiển Nhân Vật
-Đường Chỉ Dẫn
+Tạm dừng trò chơi
+Điểu khiển nhân vật
+Đường chỉ dẫn
 Cài đặt
 Ngoại hình
 Trái
@@ -147,44 +147,44 @@ Trở lại
 Trở lại
 ESC
 Dấu cách
-WIN Trái
-WIN Phải
-CMD Trái
-CMD Phải
+Win trái
+Win phải
+CMD trái
+CMD phải
 Mũi tên lên
 Mũi tên xuống
 Mũi tên trái
 Mũi tên phải
-Shift Trái
-Shift Phải
-Option Trái
-Option Phải
-CTRL Trái
-CTRL Phải
-Option Trái
-Option Phải
+Shift trái
+Shift phải
+Option trái
+Option phải
+Ctrl trái
+Ctrl phải
+Option trái
+Option phải
 Menu
 Đã hoàn thành
 Điểm hồi sinh
-Giáng Sinh Vui Vẻ
+Giáng sinh vui vẻ
 Thu thập
 Chạm
 Chúng ta đã đi được đến đây, tất cả là nhờ có bạn.\nHãy nhớ, chúng ta là một gia đình.
-Tại sao…
-Mọi thứ ngày càng tệ hơn…
-Tận Thế
+Tại sao...
+Mọi thứ ngày càng tệ hơn...
+Tận Thế
 "Hãy theo đuổi ngôi sao của bạn!" -Dante
 "Một khi bạn đã nếm trải cảm giác bay, bạn sẽ mãi bước đi trên mặt đất với ánh mắt hướng về bầu trời" \n\t\t\t\t\t\t\t\t -Leonardo Da Vinci
 Bạn không hề cô đơn.
-Không hối tiếc trong\ntình yêu và ẩm thực.
+Không hối tiếc trong \ntình yêu và ẩm thực.
 Mặc định
 Tai nghe
 Giấy
 Zeus
 Lộn xộn
 Ngọn núi
-Bút Lông
-Phù Thuỷ Ma Thuật
+Bút lông
+Phù thuỷ ma thuật
 Rắn Slither
 Domino
 Mô-đun
@@ -192,25 +192,25 @@ Mô-đun
 Quả cầu tuyết
 Mũi tên
 Cá voi
-Sương Tuyết
+Sương tuyết
 Thạch nhũ
 Chú hề
 Cân Đẩu Vân
 Rắn
 Thạch
-Áo Choàng Ma Thuật
-Tử Thần Nổ Chậm
+Áo choàng ma thuật
+Tử thần nổ chậm
 Bóng bay
 Bóng đá
 Kim tự tháp
 Bóng
-Bóng Xanh Lam
-Bóng Đen
-Bóng Trơn
+Bóng xanh lam
+Bóng đen
+Bóng trơn
 Bóng rổ
-Ngôi Sao Quyền Lực
+Ngôi sao quyền lực
 Rô-bốt
-Cấp Độ Không Tên
+Cấp độ không tên
 Khởi Đầu
 Thời Gian
 Piano
@@ -219,7 +219,7 @@ Mùa Đông
 Thảo Nguyên
 Miền Tây
 Lễ Tình Nhân
-Ngày Halloween
+Ngày Halloween
 Con Hẻm
 Sa Mạc
 Cơn Bão
@@ -234,15 +234,15 @@ Lễ Hội Pháo Hoa
 Mùa Thu
 Pha Lê
 Kỉ Niệm 3 Năm
-Kỉ Niệm 5 Năm
+Kỉ niệm 5 Năm
 Sự Hỗn Loạn
 Nhà Thờ
 Nhà Thờ
-Truyền Thuyết Các Thuỷ Thủ
+Truyền Thuyết Các Thuỷ Thủ
 Truyền Thuyết Về Sát Thủ
 Khu Vườn Trung Quốc
 Cuộc Đua
-Sớm Ra Mắt
+Sớm ra mắt
 
 Chuyện Tình Lãng Mạn
 Mùa Xuân
@@ -267,7 +267,7 @@ Khúc Hát Ru Mùa Xuân
 Ngày Halloween Bí Ẩn
 Công Viên Giải Trí
 Faded - Alan Walker
-Faded (Bản Hướng Dẫn)
+Faded (Bản Hướng Dẫn)
 Despacito
 Alone - Alan Walker
 Vườn Thiền
@@ -290,54 +290,54 @@ Ký Ức
 Cơn Bão Giận Dữ
 Không có
 Mũ Giáng Sinh
-Chong Chóng Tre
-Nón Phù Thủy
+Chong chóng tre
+Nón phù thủy
 Nón Mêxicô
-Mũ Quả Dưa
+Đầu quả dưa
 Nón SweetDog
-Tinh Linh
+Linh hồn
 Chuột
 Đang tải xuống cấp độ mới
 Hãy đảm bảo giữ kết nối với Internet
-Hiển Thị Đầu Vào
+Hiển thị đầu vào
 Không thể tải xuống cấp độ
-Xóa Bộ Nhớ Đệm
-Các bộ nhớ đệm như cấp độ, nhạc… sẽ bị xóa, tiếp tục?
-Phiên bản hiện tại #Current# đã lỗi thời. Bạn cần cập nhật lên ít nhất phiên bản #Latest# để chơi.
+Xóa bộ nhớ đệm
+Các bộ nhớ đệm như cấp độ, nhạc,... sẽ bị xóa, tiếp tục?
+Phiên bản hiện tại (#Current#) đã lỗi thời, vui lòng cập nhật lên phiên bản mới nhất (#Latest#).
 Không thể tải cấu hình quảng cáo
 Thử lại
-Đang Kiểm Tra Cập Nhật…
-Đang Cập Nhật Cấu Hình
-Đang Tải Xuống Bản Cập Nhật
-Cuộc hành trình chưa kết thúc…
-Còn nhiều thứ vẫn đang ở phía trước…
+Đang kiểm tra tài nguyên tải xuống
+Đang cập nhật cấu hình
+Đang tải tài nguyên bắt buộc
+Cuộc hành trình chưa kết thúc...
+Còn nhiều thứ vẫn đang ở phía trước...
 Cảm ơn vì tất cả, những người chơi Dancing Line!
-Vui Lòng Cập Nhật
-Điều Chỉnh Độ Trễ Tổng
-Điều Chỉnh Độ Trễ Của Cấp Độ
-Điều Chỉnh Tự Động
+Vui lòng cập nhật
+Điều chỉnh độ trễ tổng
+Điều chỉnh độ trễ của cấp độ
+Điều chỉnh tự động
 Chia sẻ
-Sao Chép Văn Bản
-Lưu Thành Hình Ảnh
-Sao Chép Hình Ảnh
+Sao chép văn bản
+Lưu thành hình ảnh
+Sao chép hình ảnh
 Chọn để xóa
-Xóa Tiến Trình Trò Chơi
-Kỷ Lục Mới
+Xóa tiến trình trò chơi
+Kỷ lục mới
 Hoàn Hảo
 Không bán
 Thử Thách Nốt Nhạc
-Cửa Hàng Nốt Nhạc
+Cửa hàng Nốt Nhạc
 Bán hết
-Sao × {0}
+Đá quý × {0}
 Cube × {0}
 Thử thách
-Thứ Ba - Chủ Nhật
+Thứ ba - Chủ nhật
 Luật chơi
 Hoàn thành màn chơi một cách hoàn hảo để nhận nốt nhạc!
 Thử thách đã kết thúc, hãy quay lại sau!
-• Trong sự kiện này, nhiệm vụ của bạn là thu thập toàn bộ kim cương và vương miện, vượt qua màn chơi chỉ với một cube và—hãy nhớ—không được hồi sinh! Bạn đã sẵn sàng nhận thử thách chưa?\n\n• Đường Chỉ Dẫn sẽ bị tắt trong lúc chơi, vì vậy mọi thứ đều phụ thuộc vào kĩ năng của bạn!\n\n• Sau khi hoàn thành hoàn hảo màn chơi, đừng quên quay lại trang sự kiện để nhận phần thưởng!
-Kết nối thất bại, hãy chắc chắn rằng mạng của bạn ổn định và thử lại.
-Đã Đổi Vật Phẩm
+• Trong sự kiện này, nhiệm vụ của bạn là thu thập toàn bộ kim cương, vương miện và hoàn thành màn chơi. Hãy nhớ: Bạn không thể hồi sinh! Bạn đã sẵn sàng chưa?\n\n• Đường chỉ dẫn sẽ không thể được sử dụng trong sự kiện này, vì vậy màn chơi sẽ phụ thuộc vào kĩ năng của bạn!\n\n• Khi bạn đã hoàn thành thử thách, đừng quên quay về trang sự kiện để nhận phần thưởng!
+Kết nối thất bại, hãy chắc chắn rằng mạng của bạn ổn định và thử lại
+Đã đổi
 Đã đổi #item# thành công
 Bạn muốn đổi #item#?
 Cửa hàng sẽ làm mới vào thứ Hai hàng tuần!
@@ -345,14 +345,14 @@ Cửa hàng nốt nhạc đã được làm mới, cùng xem có gì nóng hổi
 Thử thách nốt nhạc tuần này đã mở, hãy tiếp chiêu nào!
 Bóng Bowling
 Bóng Tennis
-Thử Thách Đã Hoàn Thành: #Level#
+Thử thách đã hoàn thành: #Level#
 Tiếp tục tải bằng dữ liệu di động?
-Cảnh Báo Bạn Đang Sử Dụng Dữ Liệu Di Động
+Cảnh báo bạn đang sử dụng Dữ Liệu Di Động
 Lỗi
 Lỗi không xác định đã xảy ra!
-Ẩn Con Trỏ
-Khi Không Di Chuyển
-Khi Đang Chơi
+Ẩn con trỏ
+Khi không di chuyển
+Khi bắt đầu
 Không bao giờ
 Chính thức
 Remix
@@ -364,199 +364,199 @@ Tạo bởi người hâm mộ
 Max Studio
 WINDER Studio
 Vui lòng đăng nhập vào Game Center trong ứng dụng Cài Đặt
-Thanh Trạng Thái
-DLRS GAS
-Hồ sơ
-Cài Đặt Tài Khoản
-Tên Người Dùng: {0}\nID Người Dùng: {1}
-Tốc Độ Khung Hình
-Hiển Thị Tốc Độ Khung Hình
+Thanh trạng thái
+Hệ thống tài khoản trò chơi DLRS
+Cấu hình
+Cài đặt tài khoản
+Tên người dùng: {0}\nID người dùng: {1}
+Khung hình
+Hiển thị khung hình
 Máy chủ
-Hỗ Trợ Đa Chạm
+Hỗ trợ đa chạm
 Come & Get It - Selena Gomez
 Nhạc
 Đã sao chép vào bảng nhớ tạm
-Biểu Tượng Trò Chơi
-Xuất Tiến Trình Trò Chơi
-Nhập Tiến Trình Trò Chơi
+Biểu tượng trò chơi
+Xuất tiến trình trò chơi
+Nhập tiến trình trò chơi
 Cây Hư Không
 Đi vào lối đi bí ẩn trong màn chơi "Sự Trống Rỗng"
-Tự động chơi có thể không chính xác cho đến khi cấp độ được tải xuống.
-Đang Nâng Cấp Cơ Sở Dữ Liệu Trò Chơi
+Tự động chơi có thể không chính xác trừ khi cấp độ được tải
+Đang nâng cấp cơ sở dữ liệu trò chơi
 Mặc định
 Xanh lá
 Bản Song Ca
 Nhóm QQ
 Kênh QQ
-Độ Phân Giải Kết Xuất
+Độ phân giải kết xuất
 Tự động
 Mũ
 Tháo trang bị
-Khoa Học Viễn Tưởng
+Khoa học
 https://dl-community.github.io/Docs/#/en/legal/eula
 https://dl-community.github.io/Docs/#/en/legal/privacy
 https://dl-community.github.io/Docs/#/dlce/level_information
 https://dl-community.github.io/Docs/#/en/dlce/localization
-đã hoàn thành
+Đã hoàn thành
 Xanh lam
 Vàng
 Cổ điển
-Phiên Âm Thanh Đã Bị Gián Đoạn
-Do phiên âm thanh hiện tại bị hệ thống gián đoạn nên trò chơi tạm thời không thể tiếp tục. Hãy tránh các ứng dụng hoặc tiến trình có thể làm gián đoạn âm thanh của trò chơi và thử lại.
-Đồng Bộ Lần Cuối: {0}\nPhiên Bản Dữ Liệu Đám Mây: {1}
-Đồng Bộ Ngay
+Phiên âm thanh đã bị gián đoạn
+Do phiên âm thanh hiện tại đang bị gián đoạn bởi hệ thống khiến cho trò chơi không thể tiếp tục, Hãy tránh các ứng dụng hoặc tiến trình khiến âm thanh bị gián đoạn và thử lại.
+Đồng bộ lần cuối: {0}\nPhiên bản dữ liệu đám mây: {1}
+Đồng bộ ngay
 Đồng bộ quá nhanh
 Đồng bộ dữ liệu thành công
 Đồng bộ dữ liệu thất bại
-Lưu Trữ Đám Mây
-Đồng Bộ Lần Cuối
-Phiên Bản Dữ Liệu Đám Mây
-Đang đồng bộ…
-Theo Ngôn Ngữ Hệ Thống
+Lưu trữ đám mây
+Đồng bộ lần cuối
+Phiên bản dữ liệu đám mây
+Đang đồng bộ...
+Theo ngôn ngữ hệ thống
 Sao chép
-Mở Thư Mục Bên Ngoài
+Mở thư mục bên ngoài
 Hiện tại không hỗ trợ mở trực tiếp thư mục. Vui lòng bấm để sao chép thư mục sau và mở thủ công:\n\n#DIRECTORY#
-Hệ Thống Tài Khoản DL RS Games
-Email…
-Mật Khẩu…
-Lưu Thông Tin Đăng Nhập
-Đăng Nhập Tài Khoản
+Hệ thống tài khoản chung của DL RS Group
+Email...
+Mật Khẩu...
+Lưu thông tin đăng nhập
+Đăng nhập tài khoản
 Đăng Nhập
 Đăng Kí
-Quên Mật Khẩu
+Quên mật khẩu
 Đang đăng nhập
 Hết thời gian đăng nhập
 Lỗi
 Email hoặc mật khẩu không đúng
 Tài khoản không có trong danh sách trắng
 Tài khoản cần được kích hoạt
-Ứng dụng đã lỗi thời, vui lòng kiểm tra cập nhật.
+Ứng dụng đã lỗi thời, vui lòng kiểm tra cập nhật
 Chào mừng {0}!
 Đăng nhập thành công
 Vui lòng nhập email
 Vui lòng nhập mật khẩu
 Bằng cách đăng nhập, bạn đồng ý với <b><color=#3d6ec0>Điều khoản dịch vụ của Hệ Thống Tài Khoản Trò Chơi DLRS</color></b>
-Tài Khoản Gần Đây
-Đăng Nhập Bằng Tài Khoản Khác
+Tài khoản gần đây
+Đăng nhập bằng tài khoản khác
 Bạn có muốn loại bỏ tài khoản #name#?
-Đang mở trong trình duyệt bên ngoài…
+Đang mở trong trình duyệt bên ngoài...
 Tài khoản đã bị cấm
-Đang tải dữ liệu người dùng…
-Tải dữ liệu người chơi thất bại
+Đang tải dữ liệu đám mây...
+Tải dữ liệu đám mây thất bại
 Đăng xuất
 Bạn có muốn đăng xuất khỏi #USERNAME#?
-Thư Viện Nguồn Mở
+Thư viện nguồn mở
 https://dlce.fengyan.ip-ddns.com/#/en/legal/open-source
 Thống kê
 Đã hoàn thành
 Số kim cương
 Số vương miện
 Số lần thất bại
-Số Lần Chơi
+Số lần chơi
 Số lần hồi sinh
-Số Lần Đã Hoàn Thành
-Số Kim Cương Đã Nhận
-Số Vương Miện Đã Nhận
-Số Sao Đã Nhận
-Số Sao Đã Sử Dụng
-Số Cube Đã Nhận
-Số Cube Đã Sử Dụng
-Số Nốt Nhạc Đã Nhận
-Số Nốt Nhạc Đã Sử Dụng
-Số Ngoại Hình Đã Nhận
-Số Mũ Đã Nhận
-Khử Răng Cưa Đa Mẫu (#SHORT#)
-Khử Răng Cưa Xấp Xỉ Nhanh (#SHORT#)
-Khử Răng Cưa Tạm Thời (#SHORT#)
-Khử Răng Cưa Hình Thái Dưới Điểm Ảnh (#SHORT#)
-Độ Phân Giải Siêu Cao AMD FidelityFX™ (#SHORT#)
+Số lần đã hoàn thành
+Số kim cương đã nhận
+Số vương miện đã nhận
+Số Sao đã nhận
+Số Sao đã sử dụng
+Số Cube đã nhận
+Số Cube đã sử dụng
+Số Nốt Nhạc đã nhận
+Số Nốt Nhạc đã sử dụng
+Số Ngoại hình đã nhận
+Số Mũ đã nhận
+Khử răng cưa đa mẫu (#SHORT#)
+Khử răng cưa xấp xỉ nhanh (#SHORT#)
+Khử răng cưa tạm thời (#SHORT#)
+Khử răng cưa hình thái dưới điểm ảnh (#SHORT#)
+Độ phân giải siêu cao AMD FidelityFX™ (#SHORT#)
 Hành tinh
 Ngôi sao
 Đến #LEVELNAME#
-Sử dụng tùy chọn này có thể gây giật hình hoặc hiển thị hình ảnh không chính xác trong khi chơi.
+Sử dụng tính năng này có thể gây ra màn hình trập hoặc hình ảnh hiển thị không chính xác trong khi chơi. 
 Cảnh báo
-Thiết Bị Âm Thanh
-Loa Tích Hợp Sẵn
+Âm thanh thiết bị
+Loa tích hợp sẵn
 Loa
 Không thể tìm thấy màn chơi khớp với từ khóa này.
-Khớp Toàn Bộ
-Khớp Bất Kì
+Khớp toàn bộ
+Khớp bất kì
 Có thể chơi được
 Đăng nhập bằng email và mật khẩu
 Đăng nhập qua OAuth
-Ủy quyền thất bại. Vui lòng thử lại sau.
+Ủy quyền thất bại. Vui lòng thử lại sau. 
 Tắt
 Bật
-Khi tắt đi, các số liệu thống kê của bạn sẽ bị xóa và trò chơi sẽ không còn ghi dữ liệu trừ khi được bật lại.
-Ứng dụng đã lỗi thời, vui lòng kiểm tra cập nhật.
-Mã Quy Đổi
-Nhập mã quy đổi…
+Khi tắt đi, các số liệu thống kê của bạn sẽ bị xóa và trò chơi sẽ không còn ghi dữ liệu trừ khi được bật lại. 
+Trò chơi đã lỗi thời, vui lòng kiểm tra các bản cập nhật. 
+Mã quy đổi
+Nhập mã quy đổi... 
 Đổi
-Quy đổi đang trong thời gian hồi, vui lòng thử lại sau.
-Mã quy đổi không hợp lệ hoặc đã được dùng.
+Quy đổi đang trong thời gian hồi, vui lòng thử lại sau. 
+Mã quy đổi không hợp lệ hoặc đã được dùng. 
 Đổi thành công với vật phẩm sau:
-Màn Chơi: #NAME#
-Ngoại Hình: #NAME#
+Màn chơi: #NAME#
+Ngoại hình: #NAME#
 Mũ: #NAME#
-Nốt Nhạc × {0}
+Sao x {0}
 Đầu Óc Trên Mây
-Điều Khoản Dịch Vụ
-Quá trình xác minh tính toàn vẹn môi trường trò chơi thất bại.
-Lớp Phủ Steam
+Điều khoản dịch vụ
+Quá trình xác minh tính toàn vẹn môi trường trò chơi  thất bại.
+Lớp phủ Steam
 Thung Lũng Tượng Đài
-Gấu Bông Cheetah
-Phù Thủy Xứ Oz
+Gấu bông Cheetah
+Xứ Sở Của Oz
 Rồng Trung Quốc
-Bàn Trộn Âm Thanh
+Bàn trộn âm thanh
 Âm thanh đơn
 Âm thanh nổi
 Âm thanh vòm 4.0
-Âm thanh vòm 5.0
+Âm thanh vòm 5.0 
 Âm thanh vòm 5.1
 Âm thanh vòm 7.1
-Chọn Màn Chơi
-Bộ Sưu Tầm Các Màn Chơi
-Mua Trên Steam
+Chọn màn chơi
+Bộ sưu tầm các màn chơi
+Mua trên Steam
 Hãy mua và tải nội dung bổ sung này tại cửa hàng Steam
 Di sản
-Nộp Màn Chơi
+Nộp màn chơi
 
 
 
 
 Tải xuống các bản cập nhật thất bại. Thử lại?
-Có bản cập nhật mới, cần tải xuống {0}. Tiếp tục?
+Có bản cập nhật mới, cần {0} để tải xuống. Tiếp tục?
 Bến Cảng Bị Lãng Quên
 Kiểm tra cập nhật thất bại. Thử lại?
-Tải xuống các bản cập nhật thất bại. Đang thử lại…
+Tải xuống các bản cập nhật thất bại. Đang thử lại...
 Hợp tác
-Bỏ Qua Màn Chơi
+Bỏ qua màn chơi
 Sử dụng {0} Nốt Nhạc để bỏ qua thử thách này?
 Không đủ Nốt Nhạc. Cần ít nhất {0} Nốt Nhạc để bỏ qua.
 
-Làm mới sau: {0}
+Làm mới lúc: {0}
 Trang trí
-Đồng bộ dọc đang được bật. Các cài đặt khung hình chỉ có hiệu nghiệm khi Đồng bộ dọc được tắt.\nBạn có muốn tắt Đồng bộ dọc?
-Máy chủ hiện tại đang bảo trì. Trò chơi sẽ không thể chơi được trong giai đoạn này.\n\nLí do bảo trì: {0}\nThời gian kết thúc: {1}
+Đồng bộ dọc đang được bật. Các cài đặt khung hình chỉ có hiệu nghiệm khi Đồng bộ dọc được tắt. \nBạn có muốn tắt Đồng bộ dọc?
+Máy chủ hiện tại đang bảo trì. Trò chơi sẽ không thể chơi được trong giai đoạn này. \n\nLí do bảo trì: {0}\nThời gian kết thúc: {1}
 Hãy chờ đợi những thông báo chính thức tiếp theo.
-Phiên đăng nhập đã hết hạn. Có thể bạn đã đăng nhập ở thiết bị khác.\nVui lòng đăng nhập lại.
-Máy chủ hiện tại đang bảo trì. Bạn có thể đăng nhập vào trò chơi trong giai đoạn này, nhưng dịch vụ trò chơi có thể không ổn định.\n\nLí do bảo trì: {0}\nThời gian kết thúc: {1}
+Phiên đăng nhập đã hết hạn. Có thể bạn đã đăng nhập ở thiết bị khác. \nVui lòng đăng nhập lại
+Máy chủ hiện tại đang bảo trì. Bạn có thể đăng nhập vào trò chơi trong giai đoạn này, nhưng dịch vụ trò chơi có thể không ổn định. \n\nLí do bảo trì: {0}\nThời gian kết thúc: {1}
 Nhiệm Vụ
-Làm mới sau: {0}
+Làm mới trong: {0}
 Đăng nhập vào trò chơi
 Hoàn thành màn chơi bất kì {0} lần
-Tiêu {0} cube
-Tiêu {0} sao
+Tiêu {0} Lượt Chơi
+Tiêu {0} Đá Quý
 Thua {0} lần trong bất kì màn chơi
 Lấy {0} Kim Cương trong bất kì màn chơi
 Lấy {0} Vương Miện trong bất kì màn chơi
 Hồi sinh {0} lần trong bất kì màn chơi
-Nhận Sao
-Màn Chơi Có Tương Tác Đặc Biệt
-Màn chơi này có tính năng tương tác đặc biệt, có thể kích hoạt bằng cách chạm vào màn hình hoặc giữ phím.
-Hiện tại không thể truy cập mạng lưới Steam
-Đám Mây Steam
-Màn Chơi Đã Bị Khóa
+Nhận Đá Quý
+Màn chơi có tương tác đặc biệt
+Màn chơi này có tính năng tương tác đặc biệt, có thể kích hoạt bằng cách chạm vào màn hình hoặc giữ phím.
+Hiện tại không thể truy cập mạng lưới Steam.
+Mạng lưới Steam
+Màn chơi đã bị khóa
 Chức năng 1
 Chức năng 2
 Chức năng 3
@@ -565,26 +565,26 @@ Chức năng 5
 Trở lại
 Huỷ bỏ
 Mua
-Màn Chơi Tiếp Theo
-Màn Hình Chính
-Bắt Đầu Màn Chơi
-Thoát Trò Chơi
-Màn Chơi Trước
-Trang Trước
-Trang Sau
+Màn chơi tiếp theo
+Màn hình chính
+Bắt đầu màn chơi
+Thoát trò chơi
+Màn chơi trước
+Trang trước
+Trang sau
 Âm thanh
-Âm Lượng Tổng
+Âm lượng tổng
 Khởi động Steam thất bại, vui lòng khởi động lại trò chơi.
 Không thể kết nối đến Steam. Vui lòng đảm bảo rằng Steam đang chạy và khởi động lại trò chơi.
 Steam có vẻ đã lỗi thời, vui lòng đảm bảo rằng Steam đã được cập nhật ở phiên bản mới nhất.
 Lỗi Steam
 Không thể đọc dữ liệu trên Steam Cloud vì đã bị hỏng.\nCó thể do bạn đã thoát trò chơi trong khi đang lưu, khiến dữ liệu không được ghi đầy đủ vào bản lưu.\nTrò chơi đã thử đọc bản lưu từ bộ nhớ đệm cục bộ nhưng vẫn thất bại.\nBạn có thể chọn tạo bản lưu mới và vào trò chơi. Bạn có muốn tiếp tục không?
 Lỗi Steam Cloud
-Chế Độ Luyện Tập sẽ bật Đường Chỉ Dẫn.\n\nHãy đi theo Đường Chỉ Dẫn để học lộ trình và thoải mái tận hưởng mọi thứ mà màn chơi mang lại.\n\nCứ thong thả tìm đường đi tiếp —— kỷ lục của bạn có thể chờ. Tiến trình trong Chế Độ Luyện Tập sẽ không được tính vào điểm số, nhiệm vụ hay thành tựu.\n\nBật Chế Độ Luyện Tập?
-Chế Độ Luyện Tập
-Chế Độ Luyện Tập
+Bật đường chỉ dẫn trong màn chơi này sẽ đưa bạn vào Chế độ luyện tập: Mọi điểm số sẽ không được tính vào tiến trình màn chơi và Nhiệm Vụ, bạn sẽ không thể nhận bất kỳ phần thưởng nào, và sẽ không thể nhận thành tựu. Bật chứ?
+Chế độ luyện tập
+Chế độ luyện tập
 CẢNH BÁO: NHẠY CẢM VỚI ÁNH SÁNG/ĐỘNG KINH
 <b>HÃY ĐỌC CẢNH BÁO NÀY TRƯỚC KHI CHƠI</b>\n\nMột tỉ lệ rất nhỏ người chơi có thể bị động kinh hoặc bị ngất xỉu tạm thời/hoa mắt khi tiếp xúc đến ánh sáng nhấp nháy hoặc kiểu ánh sáng. Kể cả người không có tiền sử bệnh về động kinh cũng có thể bị triệu chứng động kinh hoặc co giật khi chơi trò chơi.\n\nNếu bạn hoặc người quen của bạn có tiền sử bệnh về động kinh hoặc đã bị co giật dưới bất kỳ hình thức nào, hãy tham khảo ý kiến bác sĩ trước khi chơi bất kì trò chơi điện tử nào.\n\nNGỪNG CHƠI NGAY LẬP TỨC và liên hệ với bác sĩ nếu bạn hay con bạn có những triệu chứng sau: Chóng mặt, tầm nhìn thay đổi, mắt hoặc cơ co giật, tăng động, mất ý thức, mất phương hướng hoặc bị rối loạn. Các bậc phụ huynh nên theo dõi hoặc nhắc nhở con mình về những triệu chứng trên.\n\nBạn có thể giảm rủi ro về những triệu chứng động kinh nhạy cảm với ánh sáng bằng cách sau: Giữ khoảng cách khi tiếp xúc với màn hình, chơi bằng màn hình nhỏ hơn, chơi ở phòng có đủ ánh sáng và đừng chơi trò chơi khi bạn đang uể oải hoặc đuối sức
-Bảng Xếp Hạng Steam
-Đường Chỉ Dẫn
-Mở Khóa Màn Chơi
+Bảng xếp hạng Steam
+Đường chỉ dẫn
+Mở khóa màn chơi

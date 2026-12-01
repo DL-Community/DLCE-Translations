@@ -6,7 +6,7 @@ Sprache
 FOLGE UNS
 Wird geladen
 Würfel Erhalten
-für das beste Spielerlebnis\nKopfhörer verwenden
+für das beste spielerlebnis\nkopfhörer verwenden
 Video nicht verfügbar
 Sieh dir ein Video an, um es vorübergehend freizuschalten
 Kostenlos Freischalten
@@ -17,7 +17,7 @@ Neues Level freigeschaltet:
 Unbegrenzte Würfel
 Aufladung in: {0}
 Würfel aufgeladen. Lass uns wieder tanzen!
-zum Starten tippen
+zum starten tippen
 OK
 Ja
 Nein
@@ -74,7 +74,7 @@ Barrierefreiheit
 Schaffst du X% in Dancing Line? Spiel mit mir!
 Debug-Protokolle Anzeigen
 Standardeinstellungen Wiederherstellen
-Rechtliches und Datenschutz
+Rechtliches Und Datenschutz
 Bevor du die App nutzt, musst du unserer Endbenutzer-Lizenzvereinbarung und Datenschutzerklärung zustimmen.
 Akzeptieren und fortfahren
 Spiel beenden
@@ -93,7 +93,7 @@ Kostenlose Wiederbelebungen: {0}/{1}
 Möchtest du {0} Sterne ausgeben, um die Hilfslinie vorübergehend freizuschalten?
 Tägliche Gratissterne konnten nicht abgeholt werden: Zeitüberprüfung fehlgeschlagen.
 Erweiterte Einstellungen
-Diese Einstellung gilt nur für das aktuelle Level und ermöglicht eine individuelle Anpassung auf Grundlage der globalen Musikverzögerung.\n\n<b>Tatsächliche Verzögerung = Levelverzögerung + Globale Verzögerung</b>
+Diese Einstellung gilt nur für das aktuelle Level und ermöglicht eine individuelle Anpassung auf Grundlage der globalen Musikverzögerung.\n\n<b>Tatsächliche Verzögerung = Levelverzögerung + globale Verzögerung</b>
 Belohnungen
 Belohnungen: {0}
 {0} Diamanten gesammelt in Level: {1}
@@ -125,7 +125,7 @@ Pazifismus
 Erreiche den friedlichen Handlungsverlauf in Der Krieg
 Party zum 2. Jubiläum
 Frohe Weihnachten …\nund alles Gute zum 2. Jubiläum
-Meister ohne Edelsteine
+Meister Ohne Edelsteine
 Begegne einem aus dem Kerker Geflohenen in Das Abenteuer
 Sternenhimmel
 Der Sternenhimmel verspricht wunderbare Überraschungen
@@ -238,7 +238,7 @@ Das Fünfte Jubiläum
 Das Chaos
 Die Kathedrale
 Die Kathedrale
-Die Geschichte des Seemanns
+Die Geschichte Des Seemanns
 Die Legende des Assassinen
 Der Chinesische Garten
 Das Rennen
@@ -261,7 +261,7 @@ Die Reise Durch Indien
 Der Krieg
 Das Geheimnis
 Der Fußball
-Die Entwicklung des Hip-Hop
+Die Entwicklung Des Hip-Hop
 Ostern
 Das Frühlingswiegenlied
 Das Halloween-Rätsel
@@ -331,7 +331,7 @@ Ausverkauft
 Sterne × {0}
 Würfel × {0}
 Herausforderung
-Dienstag bis Sonntag
+Dienstag Bis Sonntag
 Regeln
 Schließe dieses Level perfekt ab, um Noten zu erhalten!
 Die Noten-Herausforderung ist beendet. Versuche es später erneut!
@@ -347,12 +347,12 @@ Bowlingkugel
 Tennisball
 Herausforderung Abgeschlossen: #Level#
 Download über mobile Daten fortsetzen?
-Warnung zu Mobilen Daten
+Warnung Zu Mobilen Daten
 Fehler
 Ein unbekannter Fehler ist aufgetreten!
 Mauszeiger Ausblenden
 Bei Inaktivität
-Während des Spielens
+Während Des Spielens
 Nie
 Offiziell
 Remix
@@ -409,7 +409,7 @@ Synchronisierung erfolgt zu häufig
 Synchronisierung erfolgreich
 Synchronisierung fehlgeschlagen
 Cloud-Speicherstand
-Letzte Synchronisierung
+Zuletzt Synchronisiert
 Cloud-Datenversion
 Wird synchronisiert …
 Systemsprache Verwenden
@@ -516,13 +516,13 @@ Stereo
 7.1-Surround
 Level Auswählen
 Levelsammlung
-Auf Steam Kaufen
+Auf Steam kaufen
 Kaufe und installiere diesen DLC im Steam-Shop
 Klassiker
 Level Einreichen
 {0}s
 {0}m {1}s
-{0}h {1}m {2}s
+{0}h {1}m {3}s
 {0}h {1}m
 Update-Download fehlgeschlagen. Erneut versuchen?
 Neue Updates verfügbar. Download von {0} erforderlich. Fortfahren?
@@ -576,7 +576,7 @@ Audio
 Gesamtlautstärke
 Steam-Client konnte nicht initialisiert werden. Bitte starte das Spiel neu.
 Verbindung zum Steam-Client nicht möglich. Stelle sicher, dass Steam läuft, und starte das Spiel neu.
-Der Steam-Client scheint veraltet zu sein. Bitte aktualisiere Steam.
+der Steam-client scheint veraltet zu sein. bitte aktualisiere Steam.
 Steam-Fehler
 Der Steam-Cloud-Spielstand ist beschädigt und kann nicht gelesen werden.\nMöglicherweise hast du das Spiel während des Speicherns beendet, sodass unvollständige Daten gespeichert wurden.\nDas Spiel hat versucht, den Spielstand aus dem lokalen Cache zu lesen, aber auch das ist fehlgeschlagen.\nDu kannst das Spiel mit einem neuen Spielstand starten. Möchtest du fortfahren?
 Steam-Cloud-Fehler

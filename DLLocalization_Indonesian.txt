@@ -15,14 +15,14 @@ Level baru terbuka:
 Dapatkan {0} Gratis
 Beli {0} Kubus
 Kubus Tak Terbatas
-Isi ulang dalam: {0}
+Isi ulang dalam: {0}s
 Kubus terisi ulang. Mari menari lagi.
 ketuk untuk bermain
 OKE
 Ya
 Tidak
 Aktif
-Nonaktif
+Tidak Aktif
 Batal
 Jeda
 Kualitas
@@ -37,7 +37,7 @@ Suara
 
 Sinkronisasi
 Penyesuaian Otomatis
-Penundaan Musik
+Offset Musik
 Umpan Balik Sentuhan
 Konfirmasi Keluar
 Apakah kamu ingin keluar dari permainan?
@@ -49,7 +49,7 @@ Tim Lokalisasi
 
 Perjanjian Lisensi Pengguna Akhir
 Kebijakan Privasi
-Discord
+Server Discord Resmi
 Mode Tampilan
 Layar Penuh Eksklusif
 Layar Penuh Tanpa Bingkai
@@ -60,7 +60,7 @@ Resolusi
 Melanjutkan dari checkpoint terakhir?
 Membutuhkan #X%# lagi untuk #Rekor Baru#
 Membutuhkan #X%# lagi untuk #Checkpoint Berikutnya#
-Membutuhkan #X%# lagi untuk #Selesai#
+Membutuhkan #X%# lagi ke  #Selesai#
 Gratis
 Lanjut
 Cari
@@ -93,7 +93,7 @@ Kebangkitan Gratis: {0}/{1}
 Apakah kamu ingin menghabiskan {0} bintang untuk membuka garis panduan sementara?
 Tidak dapat mengklaim bintang gratis setiap hari, verifikasi waktu gagal.
 Pengaturan Lanjutan
-Pengaturan ini hanya berlaku untuk level saat ini, yang memungkinkan penyesuaian individual untuk setiap level berdasarkan penundaan musik global.\n\n<b>Penundaan Aktual = Penundaan Level + Penundaan Global</b>
+Pengaturan ini hanya berlaku untuk level saat ini, yang memungkinkan penyesuaian individual untuk setiap level berdasarkan offset musik global.\n\n<b>Offset Aktual = Offset Level + Offset Global</b> 
 Hadiah
 Hadiah: {0}
 {0} Berlian dikumpulkan di level: {1}
@@ -112,7 +112,7 @@ Selesai: #x#
 #x# - Selesai
 #x# - 10 Berlian
 #x# - 3 Mahkota
-Selesaikan #x#
+Menyelesaikan #x#
 Kumpulkan semua berlian di #x#
 Kumpulkan semua mahkota di #x#
 Rahasia Dragonia
@@ -124,13 +124,13 @@ Temukan jalur tersembunyi di level  Labirin
 Pasifisme
 Masuki alur cerita perdamaian di level  Perang 
 Pesta Ulang Tahun ke-2
-Selamat Natal……\ndan Ulang Tahun ke-2
+Selamat Natal...... \ndan Ulang Tahun ke-2
 Master Tanpa Permata
 Bertemu dengan pelarian penjara bawah tanah di level  Petualangan 
-Langit Berbintang
+Langit Berbintang 
 Hamparan bintang menjanjikan kejutan yang menyenangkan
 Pemetaan Tombol
-Menunggu input…\nTekan tombol yang ingin kamu gunakan pada keyboard atau kontroler
+Menunggu input...\nTekan tombol yang ingin kamu gunakan pada keyboard atau kontroler
 Kembali
 Jeda Permainan
 Kontrol Karakter
@@ -140,7 +140,7 @@ Pengaturan
 Kiri
 Kanan
 Konfirmasi
-Mulai Ulang
+Mulai ulang
 Pencapaian
 
 
@@ -167,11 +167,11 @@ Menu
 Selesai
 
 Selamat Natal
-Kumpulkan
+Dapatkan
 Ketuk
 Ini tidak akan bisa terjadi tanpamu.\nKita adalah satu.
-Kenapa…
-Semuanya menjadi lebih buruk…
+Kenapa...
+Semuanya menjadi lebih buruk...
 Akhir Dunia
 Ikuti bintangmu sendiri! -Dante
 Begitu kamu terbang, kamu akan berjalan dengan mata menatap ke langit \n\t\t\t\t\t\t\t\t Leonardo Da Vinci
@@ -216,7 +216,7 @@ Waktu
 Piano
 Pantai
 Musim Dingin
-Savana
+Savana 
 Barat
 Hari Valentine
 Hari Halloween
@@ -242,7 +242,7 @@ Kisah Pelaut
 Legenda Pembunuh
 Taman Tiongkok
 Balapan
-Segera Hadir
+Segera hadir
 Akhir - Theo5970
 Romantis
 Musim Semi
@@ -277,7 +277,7 @@ Peternakan
 
 Evolusi (P13)
 Dunia Manisan
-Ruang Angkasa
+Ruang
 Penemuan - Chronos
 Petualangan
 Apokalips
@@ -288,7 +288,7 @@ Pengembaraan
 Kehampaan
 Memori
 Badai Kemarahan
-Tidak Ada
+Tidak ada
 Topi Natal
 Baling-Baling Bambu
 Topi Penyihir
@@ -303,16 +303,16 @@ HUD Input
 Gagal mengunduh level
 Hapus Cache
 Cache seperti data level & musik yang telah diunduh akan dihapus, tetap lanjutkan?
-Versi saat ini #Current# sudah usang, kamu wajib memperbarui ke versi #Latest# atau lebih baru untuk bermain.
+Versi saat ini #Current# sudah usang, kamu wajib memperbarui ke versi #Latest# untuk bermain
 Gagal memuat konfigurasi iklan
 Coba Lagi
-Memeriksa Pembaruan…
+Memeriksa Pembaruan...
 Memperbarui Konfigurasi
 Mengunduh Pembaruan
-Perjalanan belum berakhir…
-Masih banyak lagi yang akan datang…
+Perjalanan belum berakhir...
+Masih banyak lagi yang akan datang...
 Terima kasih atas segalanya, pemain Dancing Line!
-Pembaruan Diperlukan
+Pembaruan diperlukan
 Penyesuaian Sinkronisasi Global
 Penyesuaian Sinkronisasi Level
 Koreksi Otomatis
@@ -411,26 +411,26 @@ Sinkronisasi gagal
 Penyimpanan Cloud
 Terakhir Disinkronkan
 Versi Data Cloud
-Menyinkronkan…
+Menyinkronkan...
 Ikuti Bahasa Sistem
 Salin
 Buka Direktori Eksternal
 Membuka direktori secara langsung saat ini tidak didukung. Silakan klik tombol untuk menyalin direktori berikut dan membukanya secara manual:\n\n#DIRECTORY#
 
-Email…
-Kata Sandi…
+Email...
+Kata Sandi...
 Ingat Pengguna
 Login Akun
 
 Daftar
 Lupa Kata Sandi
-Sedang login…
+Sedang login...
 Waktu login habis
 Kesalahan
 Email atau kata sandi salah
 Akun ini tidak terdaftar dalam daftar putih
 Akun ini perlu diaktivasi
-Aplikasi sudah usang, silakan periksa pembaruan.
+Aplikasi sudah usang, silakan periksa pembaruan
 Selamat Datang, {0}!
 Login berhasil
 Silakan masukkan email
@@ -439,10 +439,10 @@ Dengan masuk, kamu menyetujui <b><color=#3d6ec0>Ketentuan Layanan DLRS GAS</colo
 Akun Sebelumnya
 Login Baru
 Apakah kamu yakin ingin menghapus akun #name#?
-Membuka di browser eksternal…
+Membuka di browser eksternal...
 Akun ini telah diblokir
-Mengunduh data pengguna…
-Gagal memuat data pemain
+Mengunduh data pengguna...
+Gagal mengunduh data pengguna
 
 Apakah kamu yakin ingin logout dari  #USERNAME#?
 Perpustakaan Sumber Terbuka
@@ -522,11 +522,11 @@ Lawas
 Pengajuan Level
 {0} detik
 {0} menit {1} detik
-{0} jam {1} menit {2} detik
+{0} jam {1} menit {3} detik
 {0} jam {1} menit
 Gagal mengunduh pembaruan. Coba lagi?
 Pembaruan baru tersedia, diperlukan unduhan sebesar {0}. Lanjutkan?
-Tempat Perlindungan yang Terlupakan
+Surga yang Terlupakan
 Gagal memeriksa pembaruan, mau coba lagi?
 Gagal mengunduh pembaruan. Mencoba lagi…
 Kolaborasi

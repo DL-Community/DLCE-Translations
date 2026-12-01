@@ -125,7 +125,7 @@ Pacifisme
 Suivre le scénario pacifique dans La Guerre
 Fête du 2e Anniversaire
 Joyeux Noël……\net bon 2e anniversaire
-Maître sans Gemmes
+Maître Sans Gemmes
 Rencontrer un évadé du donjon dans L'Aventure
 Ciel Étoilé
 L'immensité étoilée promet de belles surprises
@@ -210,7 +210,7 @@ Balle Unie
 Ballon de Basket
 Pouvoir Stellaire
 Robot
-Niveau sans Nom
+Niveau Sans Nom
 Le Commencement
 Le Temps
 Le Piano
@@ -368,7 +368,7 @@ Barre d'État
 DLRS GAS
 Profil
 Paramètres du Compte
-Nom d'Utilisateur : {0}\nID Utilisateur : {1}
+Nom d'utilisateur : {0}\nID utilisateur : {1}
 Fréquence d'Images
 Afficher la Fréquence d'Images
 Serveur
@@ -522,7 +522,7 @@ Classique
 Soumission de Niveau
 {0}s
 {0}m {1}s
-{0}h {1}m {2}s
+{0}h {1}m {3}s
 {0}h {1}m
 Échec du téléchargement des mises à jour. Réessayer ?
 De nouvelles mises à jour sont disponibles. Téléchargement de {0} requis. Continuer ?
@@ -554,7 +554,7 @@ Ressusciter {0} fois dans n'importe quel niveau
 Obtenir des Étoiles
 Interaction Spéciale du Niveau
 Ce niveau comporte des interactions spéciales, activables en touchant l'écran ou en maintenant la touche enfoncée.
-Impossible de se connecter au réseau Steam
+Connexion au Réseau Steam Impossible
 Steam Cloud
 Niveau Verrouillé
 Fonction 1

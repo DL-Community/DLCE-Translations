@@ -32,34 +32,34 @@ Media
 Alta
 Ultra
 Máxima
-Suavizado de Bordes
+Suavizado de bordes
 Sonido
 Sincronización vertical
 Sincronización
 Ajuste Automático
-Retraso de la Música
+Retraso De La Música
 Respuesta Táctil
 Confirmar Salida
 ¿Quieres salir del juego?
 Acerca de
 Versión
-Diseñadores de Niveles
-Equipo de Localización
+Diseñadores De Niveles
+Equipo De Localización
 Bilibili
 YouTube
-Acuerdo de Licencia de Usuario Final
-Política de Privacidad
+Acuerdo De Licencia De Usuario Final
+Política De Privacidad
 Discord
-Modo de Pantalla
+Modo De Pantalla
 Pantalla Completa Exclusiva
-Ventana a Pantalla Completa
+Ventana A Pantalla Completa
 Modo ventana
 Vertical
 Horizontal
 Resolución
 ¿Continuar desde el último punto de control?
-Falta un #X%# para lograr un #Nuevo Récord#
-Falta un #X%# para llegar al #Siguiente Punto de Control#
+Falta un #X%# para lograr un #Nuevo récord#
+Falta un #X%# para llegar al #Siguiente punto de control#
 Falta un #X%# para #Completar# el nivel
 Gratis
 Continuar
@@ -72,17 +72,17 @@ Eliminar
 Eliminando datos…\nSe borrarán tus partidas guardadas locales y en la nube
 Accesibilidad
 ¿Puedes superar el X% en Dancing Line? ¡Ven a jugar conmigo!
-Ver Registros de Depuración
+Ver Registros De Depuración
 Restaurar Valores Predeterminados
-Avisos Legales y Privacidad
+Avisos Legales Y Privacidad
 Antes de usar la aplicación, debes aceptar nuestro Acuerdo de licencia de usuario final y nuestra Política de privacidad.
 Aceptar y continuar
 Salir del juego
-Tamaño del Búfer de E/S
-Latencia de Salida de Audio
-Latencia de Entrada Táctil
+Tamaño Del Búfer De E/S
+Latencia De Salida De Audio
+Latencia De Entrada Táctil
 VERSIÓN BETA ##UID# NO DIVULGAR
-Efectos del Giroscopio
+Efectos Del Giroscopio
 Game Center
 Reclamar
 Estrellas Gratis Diarias
@@ -93,7 +93,7 @@ Reanimaciones Gratuitas: {0}/{1}
 ¿Quieres gastar {0} estrellas para desbloquear temporalmente la línea guía?
 No se han podido reclamar las estrellas gratis diarias: ha fallado la verificación de la hora.
 Ajustes Avanzados
-Este ajuste solo se aplica al nivel actual y permite modificar cada nivel por separado según el retraso global de la música.\n\n<b>Retraso Real = Retraso del Nivel + Retraso Global</b>
+Este ajuste solo se aplica al nivel actual y permite modificar cada nivel por separado según el retraso global de la música.\n\n<b>Retraso real = Retraso del nivel + Retraso global</b>
 Recompensas
 Recompensas: {0}
 Diamantes recogidos en el nivel {1}: {0}
@@ -110,30 +110,30 @@ Logros
 [Oculto] 
 Completados: #x#
 #x# - Completado
-#x# - 10 Diamantes
-#x# - 3 Coronas
+#x# - 10 diamantes
+#x# - 3 coronas
 Completa #x#
 Recoge todos los diamantes de #x#
 Recoge todas las coronas de #x#
-El Secreto de Dragonia
-Encuentra al menos un camino oculto en Los Relatos de Dragonia
+El secreto de Dragonia
+Encuentra al menos un camino oculto en Los relatos de Dragonia
 ¿Es Paimon?
 ¿Qué tal si exploramos la zona que tenemos delante más tarde?
 L.A.B.E.R.I.N.T.O.
-Encuentra el camino oculto en El Laberinto
+Encuentra el camino oculto en El laberinto
 Pacifismo
-Accede a la historia de paz en La Guerra
-Fiesta del Segundo Aniversario
+Accede a la historia de paz en La guerra
+Fiesta del segundo aniversario
 Feliz Navidad……\ny feliz segundo aniversario
-Maestro sin Gemas
-Encuentra a alguien que haya escapado de una mazmorra en La Aventura
+Maestro Sin Gemas
+Encuentra a alguien que haya escapado de una mazmorra en La aventura
 Cielo Estrellado
 La inmensidad estrellada promete sorpresas maravillosas
-Asignación de Teclas
+Asignación De Teclas
 Esperando entrada…\nPulsa la tecla que quieras utilizar en el teclado o mando
 Atrás
 Pausar Partida
-Control del Personaje
+Control Del Personaje
 Línea Guía
 Ajustes
 Aspecto
@@ -172,7 +172,7 @@ Tocar
 Esto no sería posible sin ti.\nSomos uno.
 ¿Por qué…?
 Todo va de mal en peor…
-El Fin del Mundo
+El Fin Del Mundo
 ¡Sigue tu propia estrella! — Dante
 Una vez que hayas volado, caminarás con la mirada puesta en el cielo. \n\t\t\t\t\t\t\t\t Leonardo da Vinci
 No estás solo.
@@ -210,7 +210,7 @@ Bola Lisa
 Balón de baloncesto
 Poder Estelar
 Robot
-Nivel sin Nombre
+Nivel Sin Nombre
 El Comienzo
 El Tiempo
 El Piano
@@ -229,7 +229,7 @@ Las Llanuras
 Las Llanuras
 El Laberinto
 La Tierra
-El Paraíso de los Fuegos Artificiales
+El Paraíso De Los Fuegos Artificiales
 Nochebuena
 El Otoño
 El Cristal
@@ -238,8 +238,8 @@ El Quinto Aniversario
 El Caos
 La Catedral
 La Catedral
-El Relato del Marinero
-La Leyenda del Asesino
+El Relato Del Marinero
+La leyenda del asesino
 El Jardín Chino
 La Carrera
 Próximamente
@@ -248,24 +248,24 @@ El Romance
 La Primavera
 El Año Nuevo Chino
 El Samurái
-Los Relatos de Dragonia
+Los relatos de Dragonia
 El Patito Feo
 El Videojuego
 El Éxodo
 El Océano
 El Signo de Tauro
-Sueño del Cielo
+Sueño del cielo
 El Baloncesto
-La Fiesta de Navidad
-El Viaje por la India
+La Fiesta De Navidad
+El Viaje Por La India
 La Guerra
 El Misterio
 El Fútbol
-La Evolución del Hiphop
+La Evolución Del Hiphop
 La Pascua
-La Nana de Primavera
-El Puzle de Halloween
-El Parque de Atracciones
+La Nana De Primavera
+El Puzle De Halloween
+El Parque De Atracciones
 Faded - Alan Walker
 Faded (Versión Tutorial)
 Despacito
@@ -276,7 +276,7 @@ El Rancho
 Faded - Alan Walker
 All About Us
 La Evolución (P13)
-El País de las Maravillas de los Postres
+El País De Las Maravillas De Los Postres
 El Espacio
 El Descubrimiento - Chronos
 La Aventura
@@ -287,46 +287,46 @@ La Llovizna
 El Vagabundeo
 El Vacío
 El Recuerdo
-Tormenta de Ira
+Tormenta de ira
 Ninguno
-Gorro de Navidad
-Libélula de Bambú
-Sombrero de Mago
+Gorro De Navidad
+Libélula De Bambú
+Sombrero De Mago
 Sombrero Mexicano
 Bombín
-Gorro de Perrito Adorable
+Gorro De Perrito Adorable
 Duende
 Rata
 Descargando nuevo nivel
 Mantén la conexión a Internet
-Indicador de Entrada
+Indicador De Entrada
 No se ha podido descargar el nivel
 Borrar Caché
 Se borrarán los datos descargados de niveles y música almacenados en caché. ¿Quieres continuar?
 La versión actual #Current# está desactualizada. Para jugar, debes actualizar al menos a la versión #Latest#.
 No se ha podido cargar la configuración de anuncios
 Reintentar
-Buscando Actualizaciones…
+Buscando actualizaciones…
 Actualizando Configuración
 Descargando Actualizaciones
 El viaje aún no ha terminado…
 Pronto habrá más…
 ¡Gracias por todo, jugadores de Dancing Line!
 Actualización Obligatoria
-Ajuste de Sincronización Global
-Ajuste de Sincronización del Nivel
+Ajuste De Sincronización Global
+Ajuste De Sincronización Del Nivel
 Corrección Automática
 Compartir
 Copiar Texto
 Guardar Imagen
 Copiar Imagen
 Elige qué borrar
-Borrar Progreso del Juego
+Borrar Progreso Del Juego
 Nuevo Récord
 Perfecto
 No está a la venta
-Desafío de Notas
-Tienda de Notas
+Desafío De Notas
+Tienda De Notas
 Agotado
 Estrellas × {0}
 Cubos × {0}
@@ -343,16 +343,16 @@ Has canjeado #item# correctamente
 La tienda se renueva todos los lunes
 La tienda de notas se ha renovado. ¡Descubre las novedades!
 ¡Ya está disponible el desafío de notas de esta semana! ¡Ven a superar los niveles!
-Bola de Bolos
-Pelota de Tenis
+Bola De Bolos
+Pelota De Tenis
 Desafío Completado: #Level#
 ¿Continuar la descarga usando datos móviles?
-Aviso sobre Datos Móviles
+Aviso Sobre Datos Móviles
 Error
 ¡Se ha producido un error desconocido!
 Ocultar Cursor
 Cuando Esté Inactivo
-Durante la Partida
+Durante La Partida
 Nunca
 Oficial
 Remezcla
@@ -364,35 +364,35 @@ Creado por fans
 Max Studio
 WINDER Studio
 Inicia sesión en Game Center desde los ajustes del sistema
-Barra de Estado
+Barra De Estado
 DLRS GAS
 Perfil
-Ajustes de Cuenta
-Nombre de Usuario: {0}\nID de Usuario: {1}
-Frecuencia de Fotogramas
-Mostrar Frecuencia de Fotogramas
+Ajustes De Cuenta
+Nombre De Usuario: {0}\nID De Usuario: {1}
+Frecuencia De Fotogramas
+Mostrar Frecuencia De Fotogramas
 Servidor
 Compatibilidad Multitáctil
 Come & Get It - Selena Gomez
 Canción
 Copiado al portapapeles
-Icono de la Aplicación
-Exportar Progreso del Juego
-Importar Progreso del Juego
-El Árbol del Vacío
-Entra en el camino secreto de El Vacío
+Icono De La Aplicación
+Exportar Progreso Del Juego
+Importar Progreso Del Juego
+El árbol del vacío
+Entra en el camino secreto de El vacío
 Es posible que los clics automáticos no sean precisos hasta que se descargue el nivel.
-Actualizando la Base de Datos del Juego
+Actualizando La Base De Datos Del Juego
 Predeterminado
 Verde
 El Dúo
 Grupo de QQ
 Canal de QQ
-Resolución de Renderizado
+Resolución De Renderizado
 Automático
 Sombreros
 Desequipar
-Ciencia Ficción
+Ciencia ficción
 https://dl-community.github.io/Docs/#/en/legal/eula
 https://dl-community.github.io/Docs/#/en/legal/privacy
 https://dl-community.github.io/Docs/#/dlce/level_information
@@ -401,29 +401,29 @@ completado
 Azul
 Amarillo
 Clásico
-Sesión de Audio Interrumpida
+Sesión De Audio Interrumpida
 El sistema ha interrumpido la sesión de audio actual, por lo que el juego no puede continuar temporalmente. Cierra las aplicaciones o procesos que puedan estar interfiriendo con el audio e inténtalo de nuevo.
-Última Sincronización: {0}\nVersión de los Datos en la Nube: {1}
+Última Sincronización: {0}\nVersión De Los Datos En La Nube: {1}
 Sincronizar Ahora
 Sincronización demasiado frecuente
 Sincronización completada
 Error de sincronización
-Guardado en la Nube
+Guardado En La Nube
 Última Sincronización
-Versión de los Datos en la Nube
+Versión De Los Datos En La Nube
 Sincronizando…
-Seguir el Idioma del Sistema
+Seguir El Idioma Del Sistema
 Copiar
 Abrir Directorio Externo
 Actualmente no se puede abrir un directorio directamente. Pulsa el botón para copiar la siguiente ruta y ábrela manualmente:\n\n#DIRECTORY#
-Sistema de Cuentas de DL RS Games
+Sistema De Cuentas De DL RS Games
 Correo electrónico…
 Contraseña…
 Recordar Usuario
-Inicio de Sesión de la Cuenta
+Inicio De Sesión De La Cuenta
 Iniciar sesión
 Registrarse
-¿Has Olvidado tu Contraseña?
+¿Has Olvidado Tu Contraseña?
 Iniciando sesión…
 Se ha agotado el tiempo de inicio de sesión
 Error
@@ -437,7 +437,7 @@ Introduce tu correo electrónico
 Introduce tu contraseña
 Al iniciar sesión, aceptas los <b><color=#3d6ec0>Términos del servicio de DLRS GAS</color></b>
 Cuenta Reciente
-Nuevo Inicio de Sesión
+Nuevo Inicio De Sesión
 ¿Seguro que quieres eliminar la cuenta #name#?
 Abriendo en un navegador externo…
 Esta cuenta ha sido suspendida
@@ -445,42 +445,42 @@ Descargando datos del usuario…
 No se han podido cargar los datos del jugador
 Cerrar sesión
 ¿Seguro que quieres cerrar la sesión de #USERNAME#?
-Bibliotecas de Código Abierto
+Bibliotecas De Código Abierto
 https://dlce.fengyan.ip-ddns.com/#/en/legal/open-source
 Estadísticas
 Completados
 Diamantes
 Coronas
 Muertes
-Intentos de Nivel
+Intentos De Nivel
 Reanimaciones
 Veces Completado
 Diamantes Recogidos
 Coronas Recogidas
 Estrellas Ganadas
 Estrellas Gastadas
-Cubos de Energía Ganados
-Cubos de Energía Utilizados
+Cubos De Energía Ganados
+Cubos De Energía Utilizados
 Notas Ganadas
 Notas Gastadas
-Aspectos en Propiedad
-Sombreros en Propiedad
-Antialiasing de Muestreo Múltiple (#SHORT#)
+Aspectos En Propiedad
+Sombreros En Propiedad
+Antialiasing De Muestreo Múltiple (#SHORT#)
 Antialiasing Aproximado Rápido (#SHORT#)
 Antialiasing Temporal (#SHORT#)
-Antialiasing Morfológico de Subpíxeles (#SHORT#)
+Antialiasing Morfológico De Subpíxeles (#SHORT#)
 AMD FidelityFX™ Super Resolution (#SHORT#)
 Planeta
 Estrella
 Ir a #LEVELNAME#
 Esta opción puede provocar tirones o errores de visualización durante la partida.
 Advertencia
-Dispositivo de Audio
+Dispositivo De Audio
 Altavoz Integrado
 Altavoces
 No se han encontrado niveles que coincidan con las palabras clave.
-Coincidir con Todas
-Coincidir con Cualquiera
+Coincidir Con Todas
+Coincidir Con Cualquiera
 Jugable
 Iniciar sesión con correo electrónico y contraseña
 Iniciar sesión con OAuth
@@ -489,7 +489,7 @@ Desactivar
 Activar
 Si desactivas esta opción, se borrarán tus estadísticas y el juego dejará de registrar datos hasta que vuelvas a activarla.
 La aplicación está desactualizada. Busca actualizaciones.
-Código de Canje
+Código De Canje
 Introduce el código de canje…
 Canjear
 Debes esperar antes de volver a canjear. Inténtalo más tarde.
@@ -499,30 +499,30 @@ Nivel: #NAME#
 Aspecto: #NAME#
 Sombrero: #NAME#
 Notas × {0}
-Con la Cabeza en las Nubes
-Términos del Servicio
+Con la cabeza en las nubes
+Términos del servicio
 Ha fallado la verificación de integridad del entorno del juego.
 Superposición de Steam
 Monument Valley
 Osito Cheetah
-El Mago de Oz
+El mago de Oz
 El Dragón Chino
-Mezclador de Audio
+Mezclador De Audio
 Mono
 Estéreo
-Sonido Envolvente 4.0
-Sonido Envolvente 5.0
-Sonido Envolvente 5.1
-Sonido Envolvente 7.1
+Sonido envolvente 4.0
+Sonido envolvente 5.0
+Sonido envolvente 5.1
+Sonido envolvente 7.1
 Seleccionar Nivel
-Colección de Niveles
+Colección De Niveles
 Comprar en Steam
 Compra e instala este DLC en la tienda de Steam
 Clásico
-Envío de Niveles
+Envío De Niveles
 {0}s
 {0}m {1}s
-{0}h {1}m {2}s
+{0}h {1}m {3}s
 {0}h {1}m
 No se han podido descargar las actualizaciones. ¿Reintentar?
 Hay nuevas actualizaciones disponibles. Se deben descargar {0}. ¿Continuar?
@@ -552,7 +552,7 @@ Recoge {0} diamantes en cualquier nivel
 Recoge {0} coronas en cualquier nivel
 Reanímate {0} veces en cualquier nivel
 Conseguir Estrellas
-Interacción Especial del Nivel
+Interacción Especial Del Nivel
 Este nivel incluye interacciones especiales que puedes activar tocando la pantalla o manteniendo pulsada la tecla.
 No se puede conectar a la red de Steam
 Steam Cloud
@@ -568,7 +568,7 @@ Comprar
 Siguiente Nivel
 Menú Principal
 Iniciar Nivel
-Salir del Juego
+Salir Del Juego
 Nivel Anterior
 Página Anterior
 Página Siguiente
@@ -576,15 +576,15 @@ Audio
 Volumen General
 No se ha podido iniciar el cliente de Steam. Reinicia el juego.
 No se puede conectar al cliente de Steam. Comprueba que Steam esté abierto y reinicia el juego.
-Parece que el cliente de Steam está desactualizado. Asegúrate de tener la última versión.
+parece que el cliente de Steam está desactualizado. asegúrate de tener la última versión.
 Error de Steam
 La partida guardada en Steam Cloud está dañada y no se puede leer.\nEs posible que hayas salido del juego mientras se guardaba, dejando datos incompletos.\nEl juego ha intentado leer la partida desde la caché local, pero tampoco ha podido.\nPuedes iniciar el juego con una partida nueva. ¿Quieres continuar?
-Error de Steam Cloud
+Error De Steam Cloud
 El modo Práctica activará la línea guía.\n\nSigue la línea guía para aprender el recorrido y disfrutar de todo lo que ofrece el nivel sin restricciones.\n\nTómate tu tiempo para encontrar el camino: tu récord puede esperar. El progreso del modo Práctica no contará para las puntuaciones, misiones ni logros.\n\n¿Activar el modo Práctica?
 Modo Práctica
 Modo Práctica
 ADVERTENCIA: FOTOSENSIBILIDAD Y CRISIS EPILÉPTICAS
-<b>LEE ESTE AVISO ANTES DE JUGAR</b>\n\nUn porcentaje muy pequeño de personas puede sufrir crisis epilépticas o pérdidas de conocimiento al exponerse a determinados destellos o patrones luminosos. Incluso quienes no tienen antecedentes de epilepsia pueden experimentar síntomas epilépticos o convulsiones al jugar a videojuegos.\n\nSi tienes epilepsia o algún familiar la padece, o si has sufrido convulsiones de cualquier tipo, consulta a un médico antes de jugar a cualquier videojuego.\n\nDEJA DE JUGAR INMEDIATAMENTE y consulta a un médico si tú o tu hijo presentáis alguno de estos síntomas: mareos, alteraciones de la visión, espasmos oculares o musculares, movimientos involuntarios, pérdida de conciencia, desorientación o convulsiones. Los padres deben estar atentos a estos síntomas y preguntar a sus hijos si los han experimentado.\n\nPara reducir el riesgo de crisis epilépticas fotosensibles, toma estas precauciones: siéntate más lejos de la pantalla, utiliza una pantalla más pequeña, juega en una habitación bien iluminada y evita jugar si tienes sueño o estás cansado.
+<b>LEE ESTE AVISO ANTES DE JUGAR</b>\n\nUn porcentaje muy pequeño de personas puede sufrir crisis epilépticas o pérdidas de conocimiento al exponerse a determinados destellos o patrones luminosos. Incluso quienes no tienen antecedentes de epilepsia pueden experimentar síntomas epilépticos o convulsiones al jugar a videojuegos.\n\nSi tú o algún familiar tenéis epilepsia o habéis sufrido convulsiones de cualquier tipo, consultad a un médico antes de jugar a cualquier videojuego.\n\nDEJA DE JUGAR INMEDIATAMENTE y consulta a un médico si tú o tu hijo experimentáis alguno de estos síntomas: mareos, alteraciones de la visión, espasmos oculares o musculares, movimientos involuntarios, pérdida de conciencia, desorientación o convulsiones. Los padres deben estar atentos a estos síntomas y preguntar a sus hijos si los han experimentado.\n\nPara reducir el riesgo de crisis epilépticas fotosensibles, toma estas precauciones: siéntate más lejos de la pantalla, utiliza una pantalla más pequeña, juega en una habitación bien iluminada y evita jugar si tienes sueño o estás cansado.
 Clasificación de Steam
 Línea Guía
-Desbloqueo de Nivel
+Desbloqueo De Nivel

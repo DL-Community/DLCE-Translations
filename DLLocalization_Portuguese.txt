@@ -1,9 +1,9 @@
-Português (Brasil)
+﻿Português (Brasil)
 English
 
 Dancing Line
 Idioma
-CURTA-NOS
+CURTA NOSSA PÁGINA
 Carregando
 Obter Cubos
 para uma experiência melhor\nuse fones de ouvido
@@ -89,11 +89,11 @@ Estrelas Grátis Diárias
 Disponível para resgate após {0}
 Equipado
 Equipar
-Ressurreições Grátis: {0}/{1}
+Ressurreições grátis: {0}/{1}
 Deseja gastar {0} estrelas para desbloquear temporariamente a linha-guia?
 Não foi possível resgatar as estrelas grátis diárias: falha na verificação do horário.
 Configurações Avançadas
-Esta configuração se aplica apenas ao nível atual, permitindo ajustes individuais para cada nível com base no atraso global da música.\n\n<b>Atraso Real = Atraso do Nível + Atraso Global</b>
+Esta configuração se aplica apenas ao nível atual, permitindo ajustes individuais para cada nível com base no atraso global da música.\n\n<b>Atraso real = Atraso do nível + Atraso global</b>
 Recompensas
 Recompensas: {0}
 Coletou {0} diamantes no nível: {1}
@@ -134,7 +134,7 @@ Aguardando entrada…\nPressione a tecla que deseja usar no teclado ou controle
 Voltar
 Pausar Jogo
 Controlar Personagem
-Linha-Guia
+Linha-guia
 Configurações
 Aparência
 Esquerda
@@ -178,7 +178,7 @@ Depois de voar, você caminhará com os olhos voltados para o céu. \n\t\t\t\t\t
 Você não está sozinho.
 Não se arrependa de nada quando se trata\nde amor e comida.
 Normal
-Fones de Ouvido
+Fones de ouvido
 Papel
 Zeus
 Caos
@@ -306,7 +306,7 @@ Os dados em cache, como níveis e músicas baixados, serão apagados. Deseja con
 A versão atual #Current# está desatualizada. É necessário atualizar pelo menos para a versão #Latest# para jogar.
 Falha ao carregar as configurações de anúncios
 Tentar novamente
-Verificando Atualizações…
+Verificando atualizações…
 Atualizando Configurações
 Baixando Atualizações
 A jornada ainda não acabou…
@@ -331,7 +331,7 @@ Esgotado
 Estrelas × {0}
 Cubos × {0}
 Desafio
-Terça-Feira a Domingo
+Terça-feira a Domingo
 Regras
 Conclua este nível perfeitamente para ganhar notas!
 O Desafio de Notas terminou. Tente novamente mais tarde!
@@ -345,9 +345,9 @@ A Loja de Notas foi atualizada. Confira as novidades!
 O Desafio de Notas desta semana já está disponível. Venha superar os níveis!
 Bola de Boliche
 Bola de Tênis
-Desafio Concluído: #Level#
+Desafio concluído: #Level#
 Continuar o download usando dados móveis?
-Aviso sobre Dados Móveis
+Aviso Sobre Dados Móveis
 Erro
 Ocorreu um erro desconhecido!
 Ocultar Cursor
@@ -368,11 +368,11 @@ Barra de Status
 DLRS GAS
 Perfil
 Configurações da Conta
-Nome de Usuário: {0}\nID do Usuário: {1}
+Nome de usuário: {0}\nID do usuário: {1}
 Taxa de Quadros
 Exibir Taxa de Quadros
 Servidor
-Suporte a Multitoque
+Suporte a multitoque
 Come & Get It - Selena Gomez
 Música
 Copiado para a área de transferência
@@ -403,7 +403,7 @@ Amarelo
 Clássico
 Sessão de Áudio Interrompida
 Como a sessão de áudio atual foi interrompida pelo sistema, o jogo está temporariamente impossibilitado de continuar. Evite aplicativos ou processos que possam interromper o áudio do jogo e tente novamente.
-Última Sincronização: {0}\nVersão dos Dados na Nuvem: {1}
+Última sincronização: {0}\nVersão dos dados na nuvem: {1}
 Sincronizar Agora
 Sincronização muito frequente
 Sincronização concluída
@@ -480,10 +480,10 @@ Alto-falante Integrado
 Alto-falantes
 Não foi possível encontrar níveis correspondentes às palavras-chave.
 Corresponder a Todos
-Corresponder a Qualquer Um
+Corresponder a Qualquer um
 Jogável
 Entrar com e-mail e senha
-Entrar via OAuth
+Entrar Via OAuth
 Falha na autorização. Tente novamente.
 Desativar
 Ativar
@@ -522,7 +522,7 @@ Clássico
 Envio de Níveis
 {0}s
 {0}min {1}s
-{0}h {1}min {2}s
+{0}h {1}min {3}s
 {0}h {1}min
 Falha ao baixar as atualizações. Tentar novamente?
 Novas atualizações disponíveis. É necessário baixar {0}. Continuar?
@@ -586,5 +586,5 @@ Modo de Prática
 AVISO: FOTOSSENSIBILIDADE/CRISES EPILÉPTICAS
 <b>LEIA ESTE AVISO ANTES DE JOGAR</b>\n\nUma porcentagem muito pequena de pessoas pode sofrer crises epilépticas ou desmaios quando exposta a determinados tipos de luzes piscantes ou padrões luminosos. Essas pessoas, e até mesmo aquelas sem histórico de convulsões ou epilepsia, podem apresentar sintomas epilépticos ou crises ao jogar videogames.\n\nSe você ou algum familiar tem epilepsia ou já sofreu qualquer tipo de convulsão, consulte um médico antes de jogar videogames.\n\nPARE IMEDIATAMENTE de jogar e procure um médico se você ou seu filho apresentar algum dos seguintes sintomas: tontura, alterações na visão, contrações nos olhos ou músculos, movimentos involuntários, perda de consciência, desorientação ou convulsões. Pais e responsáveis devem observar ou perguntar às crianças sobre esses sintomas.\n\nVocê pode reduzir o risco de crises epilépticas fotossensíveis tomando estas precauções: sente-se mais longe da tela, use uma tela menor, jogue em um ambiente bem iluminado e não jogue quando estiver com sono ou cansado.
 Classificação da Steam
-Linha-Guia
-Desbloqueio de Nível
+Linha-guia
+Desbloquear Nível
