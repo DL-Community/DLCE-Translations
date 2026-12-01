@@ -32,7 +32,7 @@ Orta
 Yüksək
 Ultra
 Maksimum
-Kənar hamarlama
+Kənar Hamarlama
 Səs
 Şaquli sinxronizasiya
 Sinxronizasiya
@@ -56,7 +56,7 @@ Pəncərəli Tam Ekran
 Pəncərəli
 Şaquli
 Üfüqi
-Ekran təsvir ölçüsü
+Təsvir Ölçüsü
 Son nəzarət nöqtəsindən davam edilsin?
 #Yeni Rekord# üçün daha #X%# lazımdır
 #Növbəti Yoxlama Nöqtəsi# üçün daha #X%# lazımdır
@@ -74,7 +74,7 @@ Məlumatlar silinir…\nBulud və yerli yaddaşdakı oyun qeydləriniz təmizlə
 Dancing Line oyununda X%-i keçə bilərsiniz? Gəlin birlikdə oynayaq!
 Sazlama Jurnallarına Bax
 Standart Ayarları Bərpa Et
-Hüquqi Məlumatlar Və Məxfilik
+Hüquqi Məlumatlar və Məxfilik
 Tətbiqdən istifadə etməzdən əvvəl Son İstifadəçi Lisenziya Müqaviləsini və Məxfilik Siyasətini qəbul etməlisiniz.
 Qəbul et və davam et
 Oyundan çıx
@@ -93,7 +93,7 @@ Pulsuz Dirilmələr: {0}/{1}
 İstiqamət xəttini müvəqqəti açmaq üçün {0} ulduz xərcləmək istəyirsiniz?
 Gündəlik pulsuz ulduzları götürmək mümkün olmadı: vaxt yoxlaması uğursuz oldu.
 Qabaqcıl Ayarlar
-Bu ayar yalnız cari səviyyəyə tətbiq olunur və qlobal musiqi gecikməsinə əsasən hər səviyyə üçün ayrıca tənzimləmə aparmağa imkan verir.\n\n<b>Faktiki gecikmə = Səviyyə gecikməsi + Qlobal gecikmə</b>
+Bu ayar yalnız cari səviyyəyə tətbiq olunur və qlobal musiqi gecikməsinə əsasən hər səviyyə üçün ayrıca tənzimləmə aparmağa imkan verir.\n\n<b>Faktiki Gecikmə = Səviyyə Gecikməsi + Qlobal Gecikmə</b>
 Mükafatlar
 Mükafatlar: {0}
 {1} səviyyəsində {0} almaz toplandı
@@ -110,20 +110,20 @@ Nailiyyətlər
 [Gizli]
 Tamamlandı: #x#
 #x# - Tamamlandı
-#x# - 10 almaz
-#x# - 3 tac
+#x# - 10 Almaz
+#x# - 3 Tac
 #x# səviyyəsini tamamla
 #x# səviyyəsində bütün almazları topla
 #x# səviyyəsində bütün tacları topla
-Draqoniyanın sirri
-Draqoniya nağıllarında ən azı bir gizli yol tap
+Draqoniyanın Sirri
+Draqoniya Nağıllarında ən azı bir gizli yol tap
 Bu, Paymondur?
 Qarşımızdakı ərazini sonra araşdırsaq, necə olar?
 L.A.B.İ.R.İ.N.T.
 Labirintdə gizli yolu tap
 Pasifizm
 Müharibədə sülh süjet xəttinə daxil ol
-2-ci ildönümü şənliyi
+2-ci İldönümü Şənliyi
 Miladınız mübarək……\nvə 2-ci ildönümümüz mübarək!
 Daşsız Usta
 Macərada zindandan qaçan biri ilə qarşılaş
@@ -133,7 +133,7 @@ Düymə Təyinatları
 Daxiletmə gözlənilir…\nKlaviaturada və ya kontrollerdə istifadə etmək istədiyiniz düyməni basın
 Geri
 Oyuna Fasilə Ver
-Personajın Idarə Edilməsi
+Personajın İdarə Edilməsi
 İstiqamət Xətti
 Ayarlar
 Görünüş
@@ -166,7 +166,7 @@ Sağ Option
 Menyu
 Tamamlandı
 Nəzarət nöqtəsi
-Miladınız Mübarək!
+Miladınız Mübarək
 Topla
 Toxun
 Bu, sənsiz mümkün olmazdı.\nBiz birik.
@@ -220,7 +220,7 @@ Savanna
 Qərb
 Sevgililər Günü
 Hellouin
-Dalana Gedən Küçə
+Döngə
 Səhra
 Fırtına
 Fırtına
@@ -233,28 +233,28 @@ Atəşfəşanlıq Cənnəti
 Milad Ərəfəsi
 Payız
 Kristal
-Üçüncü Ildönümü
-Beşinci Ildönümü
+Üçüncü İldönümü
+Beşinci İldönümü
 Xaos
 Kafedral
 Kafedral
 Dənizçinin Hekayəsi
-Qatilin əfsanəsi
+Qatilin Əfsanəsi
 Çin Bağı
 Yarış
 Tezliklə
 Son — Theo5970
 Romantika
 Bahar
-Çin Yeni Ili
+Çin Yeni İli
 Samuray
-Draqoniya nağılları
+Draqoniya Nağılları
 Çirkin Ördək Balası
 Videooyun
 Köç
 Okean
 Buğa Bürcü
-Səma arzusu
+Səma Arzusu
 Basketbol
 Milad Şənliyi
 Hindistan Səyahəti
@@ -287,14 +287,14 @@ Riyaziyyat
 Sərgərdanlıq
 Boşluq
 Xatirə
-Qəzəb fırtınası
+Qəzəb Fırtınası
 Yoxdur
 Milad Papağı
 Bambuk Pərvanə
 Sehrbaz Papağı
 Meksika Papağı
-Kotelyon
-Şirin It Papağı
+Kotelok Papaq
+Şirin İt Papağı
 Pəri
 Siçovul
 Yeni səviyyə endirilir
@@ -306,7 +306,7 @@ Səviyyə və musiqi kimi endirilmiş keş məlumatları silinəcək. Davam edil
 Cari #Current# versiyası köhnəlib. Oynamaq üçün ən azı #Latest# versiyasına yeniləməlisiniz.
 Reklam konfiqurasiyalarını yükləmək mümkün olmadı
 Yenidən cəhd et
-Yeniləmələr yoxlanılır…
+Yeniləmələr Yoxlanılır…
 Konfiqurasiyalar Yenilənir
 Yeniləmələr Endirilir
 Səyahət hələ bitməyib…
@@ -321,7 +321,7 @@ Mətni Kopyala
 Şəkli Saxla
 Şəkli Kopyala
 Nəyin silinəcəyini seçin
-Oyun Irəliləyişini Sil
+Oyun İrəliləyişini Sil
 Yeni Rekord
 Mükəmməl
 Satışda deyil
@@ -347,7 +347,7 @@ Boulinq Topu
 Tennis Topu
 Çağırış Tamamlandı: #Level#
 Mobil internet vasitəsilə endirməyə davam edilsin?
-Mobil Internet Xəbərdarlığı
+Mobil İnternet Xəbərdarlığı
 Xəta
 Naməlum xəta baş verdi!
 Kursoru Gizlət
@@ -373,26 +373,26 @@ Kadr Tezliyi
 Kadr Tezliyini Göstər
 Server
 Çoxnöqtəli Toxunma Dəstəyi
-Come & Get It — Selena Gomez
+Come & Get İt — Selena Gomez
 Mahnı
 Mübadilə buferinə kopyalandı
 Tətbiq Nişanı
-Oyun Irəliləyişini Ixrac Et
-Oyun Irəliləyişini Idxal Et
-Boşluq ağacı
+Oyun İrəliləyişini İxrac Et
+Oyun İrəliləyişini İdxal Et
+Boşluq Ağacı
 Boşluq səviyyəsində gizli yola daxil ol
 Səviyyə endirilənədək avtomatik toxunmalar dəqiq olmaya bilər.
 Oyun Verilənlər Bazası Yenilənir
 Standart
 Yaşıl
 Duet
-QQ qrupu
-QQ kanalı
+QQ Qrupu
+QQ Kanalı
 Render Təsvir Ölçüsü
 Avtomatik
 Papaqlar
 Çıxar
-Elmi fantastika
+Elmi Fantastika
 https://dl-community.github.io/Docs/#/en/legal/eula
 https://dl-community.github.io/Docs/#/en/legal/privacy
 https://dl-community.github.io/Docs/#/dlce/level_information
@@ -412,7 +412,7 @@ Bulud Yaddaşı
 Son Sinxronizasiya
 Bulud Məlumatlarının Versiyası
 Sinxronizasiya edilir…
-Sistem Dilini Izlə
+Sistem Dilini İzlə
 Kopyala
 Xarici Qovluğu Aç
 Hazırda qovluğu birbaşa açmaq dəstəklənmir. Aşağıdakı qovluq yolunu kopyalamaq üçün düyməyə basın və onu əl ilə açın:\n\n#DIRECTORY#
@@ -436,7 +436,7 @@ Giriş uğurlu oldu
 E-poçt ünvanını daxil edin
 Şifrəni daxil edin
 Daxil olmaqla <b><color=#3d6ec0>DLRS GAS Xidmət Şərtləri</color></b> ilə razılaşırsınız
-Son Istifadə Olunan Hesab
+Son İstifadə Olunan Hesab
 Yeni Giriş
 #name# hesabını silmək istədiyinizə əminsiniz?
 Xarici brauzerdə açılır…
@@ -499,30 +499,30 @@ Səviyyə: #NAME#
 Görünüş: #NAME#
 Papaq: #NAME#
 Notlar × {0}
-Buludların üstündə
-Xidmət şərtləri
+Buludların Üstündə
+Xidmət Şərtləri
 Oyun mühitinin bütövlüyünün yoxlanması uğursuz oldu.
-Steam örtüyü
+Steam Örtüyü
 Monument Valley
-Cheetah ayıcığı
-Oz ölkəsinin sehrbazı
+Cheetah Ayıcığı
+Oz Ölkəsinin Sehrbazı
 Çin Əjdahası
 Səs Mikşeri
 Mono
 Stereo
-4.0 ətraf səs
-5.0 ətraf səs
-5.1 ətraf səs
-7.1 ətraf səs
+4.0 Ətraf Səs
+5.0 Ətraf Səs
+5.1 Ətraf Səs
+7.1 Ətraf Səs
 Səviyyə Seç
 Səviyyə Kolleksiyası
-Steam-də satın al
+Steam-də Satın Al
 Bu əlavə məzmunu Steam mağazasından alıb quraşdırın
 Köhnə versiya
 Səviyyə Təqdimatı
 {0}san
 {0}dəq {1}san
-{0}saat {1}dəq {3}san
+{0}saat {1}dəq {2}san
 {0}saat {1}dəq
 Yeniləmələri endirmək mümkün olmadı. Yenidən cəhd edilsin?
 Yeni yeniləmələr mövcuddur. {0} endirilməlidir. Davam edilsin?
@@ -577,7 +577,7 @@ Səs
 Steam müştərisini başlatmaq mümkün olmadı. Oyunu yenidən başladın.
 Steam müştərisinə qoşulmaq mümkün deyil. Steam-in işlədiyinə əmin olun və oyunu yenidən başladın.
 Steam müştərisi köhnəlib. Steam-i ən son versiyaya yeniləyin.
-Steam xətası
+Steam Xətası
 Steam bulud yaddaşındakı oyun qeydi zədələnib və oxuna bilmir.\nBuna oyundan yadda saxlanma zamanı çıxmağınız və məlumatların natamam yazılması səbəb ola bilər.\nOyun yerli keşdən qeydi oxumağa çalışdı, lakin bu da uğursuz oldu.\nYeni oyun qeydi ilə başlaya bilərsiniz. Davam etmək istəyirsiniz?
 Steam Cloud Xətası
 Məşq rejimi istiqamət xəttini aktivləşdirəcək.\n\nMarşrutu öyrənmək və səviyyənin bütün imkanlarından sərbəst yararlanmaq üçün istiqamət xəttini izləyin.\n\nTələsmədən irəliləyin — rekord gözləyə bilər. Məşq rejimində əldə edilən irəliləyiş xallara, tapşırıqlara və nailiyyətlərə hesablanmır.\n\nMəşq rejimi aktiv edilsin?
@@ -585,6 +585,6 @@ Məşq Rejimi
 Məşq Rejimi
 XƏBƏRDARLIQ: İŞIĞA HƏSSASLIQ / EPİLEPTİK TUTMALAR
 <b>OYNAMAZDAN ƏVVƏL BU BİLDİRİŞİ OXUYUN</b>\n\nİnsanların çox kiçik bir hissəsi müəyyən yanıb-sönən işıqlara və ya işıq naxışlarına məruz qaldıqda epileptik tutmalar və ya huş itirmə halları yaşaya bilər. Hətta əvvəllər epileptik tutma keçirməmiş şəxslərdə də videooyun zamanı belə əlamətlər və ya tutmalar yarana bilər.\n\nSizdə və ya qohumlarınızda epilepsiya varsa, yaxud hər hansı tutma baş veribsə, videooyun oynamazdan əvvəl həkimlə məsləhətləşin.\n\nSizdə və ya uşağınızda aşağıdakı əlamətlərdən hər hansı biri yaranarsa, oyunu DƏRHAL DAYANDIRIN və həkimə müraciət edin: başgicəllənmə, görmədə dəyişiklik, göz və ya əzələ səyriməsi, qeyri-iradi hərəkətlər, şüurun itməsi, istiqaməti müəyyənləşdirə bilməmə və ya qıcolmalar. Valideynlər uşaqlarında bu əlamətləri müşahidə etməli və onlardan bu barədə soruşmalıdırlar.\n\nİşığa həssaslıqla bağlı epileptik tutma riskini azaltmaq üçün ekrandan uzaqda oturun, daha kiçik ekrandan istifadə edin, yaxşı işıqlandırılmış otaqda oynayın və yuxulu və ya yorğun olduğunuz zaman oynamayın.
-Steam liderlər cədvəli
+Steam Liderlər Cədvəli
 İstiqamət Xətti
 Səviyyənin Kilidini Aç

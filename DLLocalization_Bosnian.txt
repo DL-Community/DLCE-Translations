@@ -32,22 +32,22 @@ Srednji
 Visok
 Ultra
 Maksimalan
-Zaglađivanje ivica
+Zaglađivanje Ivica
 Zvuk
 Vertikalna sinhronizacija
 Sinhronizacija
 Automatsko Podešavanje
 Kašnjenje Muzike
-Povratna Informacija Na Dodir
+Povratna Informacija na Dodir
 Potvrda Izlaska
 Želite li izaći iz igre?
 O igri
 Verzija
 Dizajneri Nivoa
-Tim Za Lokalizaciju
+Tim za Lokalizaciju
 Bilibili
 YouTube
-Ugovor O Licenci Za Krajnjeg Korisnika
+Ugovor o Licenci za Krajnjeg Korisnika
 Pravila Privatnosti
 Discord
 Način Prikaza
@@ -58,8 +58,8 @@ Uspravno
 Položeno
 Rezolucija
 Nastaviti od posljednje kontrolne tačke?
-Još #X%# do #Novog rekorda#
-Još #X%# do #Sljedeće kontrolne tačke#
+Još #X%# do #Novog Rekorda#
+Još #X%# do #Sljedeće Kontrolne Tačke#
 Još #X%# do #Završetka#
 Besplatno
 Nastavi
@@ -72,9 +72,9 @@ Izbriši
 Brisanje podataka…\nSačuvani podaci u oblaku i na uređaju bit će izbrisani
 Pristupačnost
 Možete li nadmašiti X% u igri Dancing Line? Igrajte sa mnom!
-Prikaži Zapisnike Za Otklanjanje Grešaka
+Prikaži Zapisnike za Otklanjanje Grešaka
 Vrati Zadane Postavke
-Pravni Dokumenti I Privatnost
+Pravni Dokumenti i Privatnost
 Prije korištenja aplikacije morate prihvatiti naš Ugovor o licenci za krajnjeg korisnika i Pravila privatnosti.
 Prihvati i nastavi
 Izađi iz igre
@@ -93,7 +93,7 @@ Besplatna Oživljavanja: {0}/{1}
 Želite li potrošiti {0} zvjezdica da privremeno otključate liniju vodilju?
 Nije moguće preuzeti besplatne dnevne zvjezdice jer provjera vremena nije uspjela.
 Napredne Postavke
-Ova postavka važi samo za trenutni nivo i omogućava pojedinačno podešavanje svakog nivoa na osnovu globalnog kašnjenja muzike.\n\n<b>Stvarno kašnjenje = Kašnjenje nivoa + Globalno kašnjenje</b>
+Ova postavka važi samo za trenutni nivo i omogućava pojedinačno podešavanje svakog nivoa na osnovu globalnog kašnjenja muzike.\n\n<b>Stvarno Kašnjenje = Kašnjenje Nivoa + Globalno Kašnjenje</b>
 Nagrade
 Nagrade: {0}
 Sakupljeno {0} dijamanata na nivou: {1}
@@ -110,8 +110,8 @@ Postignuća
 [Skriveno] 
 Završeno: #x#
 #x# – Završeno
-#x# – 10 dijamanata
-#x# – 3 krune
+#x# – 10 Dijamanata
+#x# – 3 Krune
 Završite #x#
 Sakupite sve dijamante u nivou #x#
 Sakupite sve krune u nivou #x#
@@ -123,9 +123,9 @@ L.A.V.I.R.I.N.T.
 Pronađite skriveni put u Labirintu
 Pacifizam
 Odaberite miroljubivi tok priče u Ratu
-Proslava druge godišnjice
+Proslava Druge Godišnjice
 Sretan Božić……\ni druga godišnjica
-Majstor Bez Dragulja
+Majstor bez Dragulja
 Susretnite bjegunca iz tamnice u Avanturi
 Zvjezdano Nebo
 Zvjezdano prostranstvo obećava divna iznenađenja
@@ -199,7 +199,7 @@ Leteći Oblak
 Zmija
 Žele
 Čarobni Plašt
-Kostur S Bombom
+Kostur s Bombom
 Balon
 Vatrena kugla
 Piramida
@@ -239,7 +239,7 @@ Haos
 Katedrala
 Katedrala
 Mornareva Priča
-Legenda o ubici
+Legenda o Ubici
 Kineski Vrt
 Utrka
 Uskoro
@@ -254,7 +254,7 @@ Videoigra
 Egzodus
 Okean
 Horoskopski Znak Bik
-San o nebu
+San o Nebu
 Košarka
 Božićna Zabava
 Putovanje Indijom
@@ -264,10 +264,10 @@ Nogomet
 Evolucija Hip-hopa
 Uskrs
 Proljetna Uspavanka
-Slagalica Za Noć Vještica
+Slagalica za Noć Vještica
 Zabavni Park
 Faded – Alan Walker
-Faded (Verzija Za Učenje)
+Faded (Verzija za Učenje)
 Despacito
 Alone – Alan Walker
 Zen Vrt
@@ -276,7 +276,7 @@ Ranč
 Faded – Alan Walker
 All About Us
 Evolucija (P13)
-Zemlja Čuda Od Slastica
+Zemlja Čuda od Slastica
 Svemir
 Otkriće – Chronos
 Avantura
@@ -287,7 +287,7 @@ Rosulja
 Lutanje
 Praznina
 Sjećanje
-Oluja bijesa
+Oluja Bijesa
 Ništa
 Božićna Kapa
 Bambusov Propeler
@@ -306,13 +306,13 @@ Preuzeti podaci, poput nivoa i muzike, bit će izbrisani. Želite li nastaviti?
 Trenutna verzija #Current# je zastarjela. Za igranje je potrebno ažurirati igru barem na verziju #Latest#.
 Učitavanje konfiguracije oglasa nije uspjelo
 Pokušaj ponovo
-Provjera ažuriranja…
+Provjera Ažuriranja…
 Ažuriranje Konfiguracija
 Preuzimanje Ažuriranja
 Putovanje još nije završeno…
 Još mnogo toga dolazi…
 Hvala svim igračima Dancing Line!
-Potrebno Je Ažuriranje
+Potrebno je Ažuriranje
 Globalno Podešavanje Sinhronizacije
 Podešavanje Sinhronizacije Nivoa
 Automatska Korekcija
@@ -321,7 +321,7 @@ Kopiraj Tekst
 Sačuvaj Sliku
 Kopiraj Sliku
 Odaberite šta želite očistiti
-Izbriši Napredak U Igri
+Izbriši Napredak u Igri
 Novi Rekord
 Savršeno
 Nije na prodaju
@@ -343,11 +343,11 @@ Uspješno preuzet predmet #item#
 Prodavnica se osvježava svakog ponedjeljka
 Prodavnica nota je osvježena. Pogledajte novosti!
 Ovosedmični Izazov nota je dostupan. Dođite i savladajte nivoe!
-Kugla Za Kuglanje
+Kugla za Kuglanje
 Teniska Loptica
 Izazov Završen: #Level#
 Nastaviti preuzimanje putem mobilnih podataka?
-Upozorenje O Mobilnim Podacima
+Upozorenje o Mobilnim Podacima
 Greška
 Došlo je do nepoznate greške!
 Sakrij Pokazivač
@@ -369,30 +369,30 @@ DLRS GAS
 Profil
 Postavke Računa
 Korisničko Ime: {0}\nID Korisnika: {1}
-Broj Kadrova U Sekundi
-Prikaži Broj Kadrova U Sekundi
+Broj Kadrova u Sekundi
+Prikaži Broj Kadrova u Sekundi
 Server
-Podrška Za Višestruki Dodir
+Podrška za Višestruki Dodir
 Come & Get It – Selena Gomez
 Pjesma
 Kopirano u međuspremnik
 Ikona Aplikacije
-Izvezi Napredak U Igri
-Uvezi Napredak U Igri
-Drvo praznine
+Izvezi Napredak u Igri
+Uvezi Napredak u Igri
+Drvo Praznine
 Uđite na tajni put u Praznini
 Automatsko dodirivanje možda neće biti precizno dok se nivo ne preuzme.
 Nadogradnja Baze Podataka Igre
 Zadano
 Zelena
 Duet
-QQ grupa
-QQ kanal
+QQ Grupa
+QQ Kanal
 Rezolucija Prikaza
 Automatski
 Šeširi
 Skini
-Naučna fantastika
+Naučna Fantastika
 https://dl-community.github.io/Docs/#/en/legal/eula
 https://dl-community.github.io/Docs/#/en/legal/privacy
 https://dl-community.github.io/Docs/#/dlce/level_information
@@ -401,16 +401,16 @@ završeno
 Plava
 Žuta
 Klasično
-Audio Sesija Je Prekinuta
+Audio Sesija je Prekinuta
 Sistem je prekinuo trenutnu audio sesiju, pa se igra privremeno ne može nastaviti. Zatvorite aplikacije ili procese koji mogu ometati zvuk igre i pokušajte ponovo.
-Posljednja Sinhronizacija: {0}\nVerzija Podataka U Oblaku: {1}
+Posljednja Sinhronizacija: {0}\nVerzija Podataka u Oblaku: {1}
 Sinhroniziraj Sada
 Prečesta sinhronizacija
 Sinhronizacija uspješna
 Sinhronizacija nije uspjela
-Sačuvani Podaci U Oblaku
+Sačuvani Podaci u Oblaku
 Posljednja Sinhronizacija
-Verzija Podataka U Oblaku
+Verzija Podataka u Oblaku
 Sinhronizacija…
 Prati Jezik Sistema
 Kopiraj
@@ -420,7 +420,7 @@ Sistem Računa DL RS Games
 E-pošta…
 Lozinka…
 Zapamti Korisnika
-Prijava Na Račun
+Prijava na Račun
 Prijavi se
 Registruj se
 Zaboravljena Lozinka
@@ -465,10 +465,10 @@ Osvojene Note
 Potrošene Note
 Posjedovani Izgledi
 Posjedovani Šeširi
-Višestruko Uzorkovanje Za Zaglađivanje Ivica (#SHORT#)
+Višestruko Uzorkovanje za Zaglađivanje Ivica (#SHORT#)
 Brzo Približno Zaglađivanje Ivica (#SHORT#)
 Vremensko Zaglađivanje Ivica (#SHORT#)
-Morfološko Zaglađivanje Ivica Na Nivou Podpiksela (#SHORT#)
+Morfološko Zaglađivanje Ivica na Nivou Podpiksela (#SHORT#)
 AMD FidelityFX™ Super Resolution (#SHORT#)
 Planeta
 Zvijezda
@@ -479,8 +479,8 @@ Audio Uređaj
 Ugrađeni Zvučnik
 Zvučnici
 Nisu pronađeni nivoi koji odgovaraju ključnim riječima.
-Podudaranje Sa Svim
-Podudaranje S Bilo Kojom
+Podudaranje sa Svim
+Podudaranje s Bilo Kojom
 Moguće igrati
 Prijava e-poštom i lozinkom
 Prijava putem OAuth-a
@@ -489,7 +489,7 @@ Onemogući
 Omogući
 Ako onemogućite ovu opciju, statistika će biti izbrisana i igra više neće bilježiti podatke dok je ponovo ne omogućite.
 Aplikacija je zastarjela. Provjerite ažuriranja.
-Kod Za Preuzimanje Nagrade
+Kod za Preuzimanje Nagrade
 Unesite kod za preuzimanje…
 Preuzmi nagradu
 Preuzimanje nagrade je privremeno nedostupno. Pokušajte kasnije.
@@ -499,10 +499,10 @@ Nivo: #NAME#
 Izgled: #NAME#
 Šešir: #NAME#
 Note × {0}
-Glava u oblacima
-Uslovi korištenja
+Glava u Oblacima
+Uslovi Korištenja
 Provjera integriteta okruženja igre nije uspjela.
-Steam preklapanje
+Steam Preklapanje
 Dolina Spomenika
 Medvjedić Cheetah
 Čarobnjak iz Oza
@@ -510,10 +510,10 @@ Kineski Zmaj
 Audio Mikser
 Mono
 Stereo
-4.0 surround
-5.0 surround
-5.1 surround
-7.1 surround
+4.0 Surround
+5.0 Surround
+5.1 Surround
+7.1 Surround
 Odaberi Nivo
 Zbirka Nivoa
 Kupi na Steamu
@@ -522,7 +522,7 @@ Naslijeđeno
 Slanje Nivoa
 {0}s
 {0}m {1}s
-{0}h {1}m {3}s
+{0}h {1}m {2}s
 {0}h {1}m
 Preuzimanje ažuriranja nije uspjelo. Pokušati ponovo?
 Dostupna su nova ažuriranja. Potrebno je preuzeti {0}. Nastaviti?
@@ -568,7 +568,7 @@ Kupi
 Sljedeći Nivo
 Glavni Meni
 Pokreni Nivo
-Izađi Iz Igre
+Izađi iz Igre
 Prethodni Nivo
 Prethodna Stranica
 Sljedeća Stranica
@@ -576,8 +576,8 @@ Zvuk
 Glavna Jačina Zvuka
 Pokretanje Steam klijenta nije uspjelo. Ponovo pokrenite igru.
 Povezivanje sa Steam klijentom nije moguće. Provjerite je li Steam pokrenut, pa ponovo pokrenite igru.
-izgleda da je Steam klijent zastario. ažurirajte ga na najnoviju verziju.
-Steam greška
+Izgleda da je Steam klijent zastario. Ažurirajte ga na najnoviju verziju.
+Steam Greška
 Sačuvani podaci u Steam Cloudu su oštećeni i ne mogu se pročitati.\nMoguće je da ste izašli iz igre tokom spremanja, zbog čega podaci nisu u potpunosti zapisani.\nIgra je pokušala učitati podatke iz lokalne predmemorije, ali bez uspjeha.\nMožete pokrenuti igru s novim sačuvanim podacima. Želite li nastaviti?
 Greška Steam Clouda
 Način vježbanja uključuje liniju vodilju.\n\nPratite liniju vodilju da naučite putanju i bez žurbe uživate u svemu što nivo nudi.\n\nOdvojite vrijeme da pronađete put naprijed — vaš rekord može sačekati. Napredak ostvaren u načinu vježbanja ne računa se za rezultate, misije ni postignuća.\n\nUključiti način vježbanja?
@@ -585,6 +585,6 @@ Način Vježbanja
 Način Vježbanja
 UPOZORENJE: FOTOOSJETLJIVOST / EPILEPTIČNI NAPADI
 <b>PROČITAJTE OVO OBAVJEŠTENJE PRIJE IGRANJA</b>\n\nVrlo mali postotak ljudi može doživjeti epileptični napad ili gubitak svijesti pri izlaganju određenim vrstama trepćućeg svjetla ili svjetlosnih obrazaca. Takvi simptomi ili napadi mogu se pojaviti tokom igranja videoigara čak i kod osoba koje ranije nisu imale epileptične napade ili dijagnozu epilepsije.\n\nAko vi ili neko od vaših srodnika imate epilepsiju ili ste ikada imali napade, posavjetujte se s ljekarom prije igranja bilo koje videoigre.\n\nODMAH PRESTANITE IGRATI i obratite se ljekaru ako vi ili vaše dijete osjetite neki od sljedećih simptoma: vrtoglavicu, promjene vida, trzanje očiju ili mišića, nevoljne pokrete, gubitak svijesti, dezorijentaciju ili grčeve. Roditelji trebaju pratiti ove simptome kod djece ili ih pitati jesu li ih osjetila.\n\nRizik od fotosenzitivnih epileptičnih napada možete smanjiti sljedećim mjerama: sjedite dalje od ekrana, koristite manji ekran, igrajte u dobro osvijetljenoj prostoriji i nemojte igrati kada ste pospani ili umorni.
-Steam rang-lista
+Steam Rang-lista
 Linija Vodilja
 Otključavanje Nivoa

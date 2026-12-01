@@ -5,16 +5,16 @@ Dancing Line
 Taal
 VOLG ONS
 Laden
-Kubussen krijgen
+Kubussen Krijgen
 voor de beste ervaring\ngebruik een koptelefoon
 Video niet beschikbaar
 Bekijk een video om dit tijdelijk te ontgrendelen
-Gratis ontgrendelen
+Gratis Ontgrendelen
 Ontgrendelen
 Nieuw level ontgrendeld:
-Ontvang {0} gratis
-Koop {0} kubussen
-Oneindig veel kubussen
+Ontvang {0} Gratis
+Koop {0} Kubussen
+Oneindig Veel Kubussen
 Opnieuw beschikbaar over: {0}
 Kubussen zijn aangevuld. Laten we weer dansen.
 tik om te beginnen
@@ -26,7 +26,7 @@ Uit
 Annuleren
 Gepauzeerd
 Kwaliteit
-Zeer laag
+Zeer Laag
 Laag
 Gemiddeld
 Hoog
@@ -36,10 +36,10 @@ Anti-aliasing
 Geluid
 VSync
 Synchronisatie
-Automatische aanpassing
+Automatische Aanpassing
 Muziekvertraging
 Aanraakfeedback
-Afsluiten bevestigen
+Afsluiten Bevestigen
 Wil je het spel afsluiten?
 Over
 Versie
@@ -47,24 +47,24 @@ Levelontwerpers
 Lokalisatieteam
 Bilibili
 YouTube
-Licentieovereenkomst voor eindgebruikers
+Licentieovereenkomst voor Eindgebruikers
 Privacybeleid
 Discord
 Weergavemodus
-Exclusief volledig scherm
-Randloos venster
+Exclusief Volledig Scherm
+Randloos Venster
 Venstermodus
 Staand
 Liggend
 Resolutie
 Doorgaan vanaf het laatste controlepunt?
-Nog #X%# nodig voor #Nieuw record#
-Nog #X%# nodig voor #Volgend controlepunt#
+Nog #X%# nodig voor #Nieuw Record#
+Nog #X%# nodig voor #Volgend Controlepunt#
 Nog #X%# nodig om te #Voltooien#
 Gratis
 Doorgaan
 Zoeken
-Gegevens verwijderen
+Gegevens Verwijderen
 Gegevens gereset. Start het spel opnieuw.
 Je spelgegevens worden verwijderd zodra dit proces is voltooid. Ga voorzichtig verder.
 Houd er rekening mee dat je Dancing Line-gegevens (waaronder persoonsgegevens en andere gegevens die worden gegenereerd tijdens het gebruik van Dancing Line-producten) na dit proces definitief worden verwijderd en niet kunnen worden hersteld. Maak je keuze zorgvuldig.
@@ -72,28 +72,28 @@ Verwijderen
 Gegevens verwijderen…\nJe cloudopslag en lokale opslag worden gewist
 Toegankelijkheid
 Kun jij X% halen in Dancing Line? Speel met me mee!
-Debuglogboeken bekijken
-Standaardinstellingen herstellen
-Juridisch en privacy
+Debuglogboeken Bekijken
+Standaardinstellingen Herstellen
+Juridisch en Privacy
 Voordat je de app gebruikt, moet je akkoord gaan met onze licentieovereenkomst voor eindgebruikers en ons privacybeleid.
 Accepteren en doorgaan
 Spel afsluiten
 I/O-buffergrootte
-Latentie van audio-uitvoer
-Latentie van aanraakinvoer
+Latentie van Audio-uitvoer
+Latentie van Aanraakinvoer
 BÈTAVERSIE ##UID# NIET VERSPREIDEN
 Gyroscoopeffecten
 Game Center
 Opeisen
-Dagelijkse gratis sterren
+Dagelijkse Gratis Sterren
 Beschikbaar over {0}
 Uitgerust
 Uitrusten
-Gratis herlevingen: {0}/{1}
+Gratis Herlevingen: {0}/{1}
 Wil je {0} sterren uitgeven om de hulplijn tijdelijk te ontgrendelen?
 Dagelijkse gratis sterren konden niet worden opgeëist: tijdverificatie mislukt.
-Geavanceerde instellingen
-Deze instelling geldt alleen voor het huidige level, zodat je de vertraging per level kunt aanpassen op basis van de algemene muziekvertraging.\n\n<b>Werkelijke vertraging = Levelvertraging + Algemene vertraging</b>
+Geavanceerde Instellingen
+Deze instelling geldt alleen voor het huidige level, zodat je de vertraging per level kunt aanpassen op basis van de algemene muziekvertraging.\n\n<b>Werkelijke Vertraging = Levelvertraging + Algemene Vertraging</b>
 Beloningen
 Beloningen: {0}
 {0} diamanten verzameld in level: {1}
@@ -110,8 +110,8 @@ Prestaties
 [Verborgen] 
 Voltooid: #x#
 #x# - Voltooid
-#x# - 10 diamanten
-#x# - 3 kronen
+#x# - 10 Diamanten
+#x# - 3 Kronen
 Voltooi #x#
 Verzamel alle diamanten in #x#
 Verzamel alle kronen in #x#
@@ -123,16 +123,16 @@ D.O.O.L.H.O.F.
 Vind het verborgen pad in Het Doolhof
 Pacifisme
 Kies het vreedzame verhaalpad in De Oorlog
-Feest voor het tweede jubileum
+Feest voor het Tweede Jubileum
 Vrolijk kerstfeest……\nen een gelukkig tweede jubileum
-Meester zonder edelstenen
+Meester zonder Edelstenen
 Ontmoet een ontsnapte gevangene in Het Avontuur
 Sterrenhemel
 De uitgestrekte sterrenhemel belooft aangename verrassingen
 Toetstoewijzingen
 Wachten op invoer…\nDruk op de gewenste toets op je toetsenbord of controller
 Terug
-Spel pauzeren
+Spel Pauzeren
 Personagebesturing
 Hulplijn
 Instellingen
@@ -166,7 +166,7 @@ Rechter Option
 Menu
 Voltooid
 Controlepunt
-Vrolijk kerstfeest
+Vrolijk Kerstfeest
 Verzamelen
 Tikken
 Zonder jou was dit niet mogelijk.\nWe zijn één.
@@ -183,8 +183,8 @@ Papier
 Zeus
 Chaos
 Bergen
-Chinese penseelstreek
-Magische heks
+Chinese Penseelstreek
+Magische Heks
 Kronkelen
 Domino's
 Module
@@ -195,22 +195,22 @@ Walvis
 Sneeuwmist
 Druipsteen
 Clown
-Vliegende wolk
+Vliegende Wolk
 Slang
 Gelei
-Magische mantel
+Magische Mantel
 Bomskelet
 Ballon
 Vuurbal
 Piramide
 Bal
-Cyaanblauwe bal
-Zwarte bal
-Eenvoudige bal
+Cyaanblauwe Bal
+Zwarte Bal
+Eenvoudige Bal
 Basketbal
 Sterrenkracht
 Robot
-Naamloos level
+Naamloos Level
 Het Begin
 De Tijd
 De Piano
@@ -242,7 +242,7 @@ Het Verhaal van de Zeeman
 De Legende van de Huurmoordenaar
 De Chinese Tuin
 De Race
-Binnenkort beschikbaar
+Binnenkort Beschikbaar
 Het Einde - Theo5970
 De Romantiek
 De Lente
@@ -292,36 +292,36 @@ Geen
 Kerstmuts
 Bamboehelikopter
 Tovenaarshoed
-Mexicaanse hoed
+Mexicaanse Hoed
 Bolhoed
-Lieve hondenhoed
+Lieve Hondenhoed
 Elfje
 Rat
 Nieuw level wordt gedownload
 Blijf verbonden met internet
 Invoer-HUD
 Downloaden van level mislukt
-Cache wissen
+Cache Wissen
 Gedownloade gegevens, zoals levels en muziek, worden uit de cache verwijderd. Doorgaan?
 De huidige versie #Current# is verouderd. Je moet bijwerken naar minimaal #Latest# om te kunnen spelen.
 Advertentieconfiguraties laden mislukt
 Opnieuw proberen
-Controleren op updates…
-Configuraties bijwerken
-Updates downloaden
+Controleren op Updates…
+Configuraties Bijwerken
+Updates Downloaden
 De reis is nog niet voorbij…
 Er komt nog meer…
 Bedankt voor alles, Dancing Line-spelers!
-Update vereist
-Algemene synchronisatieaanpassing
-Synchronisatieaanpassing per level
-Automatische correctie
+Update Vereist
+Algemene Synchronisatieaanpassing
+Synchronisatieaanpassing per Level
+Automatische Correctie
 Delen
-Tekst kopiëren
-Afbeelding opslaan
-Afbeelding kopiëren
+Tekst Kopiëren
+Afbeelding Opslaan
+Afbeelding Kopiëren
 Kies wat je wilt wissen
-Spelvoortgang wissen
+Spelvoortgang Wissen
 Nieuw Record
 Perfect
 Niet te koop
@@ -331,13 +331,13 @@ Uitverkocht
 Sterren × {0}
 Kubussen × {0}
 Uitdaging
-Dinsdag — zondag
+Dinsdag — Zondag
 Regels
 Voltooi dit level perfect om noten te verdienen!
 De notenuitdaging is afgelopen. Probeer het later opnieuw!
 • Tijdens dit evenement moet je elke diamant en kroon verzamelen en het level met slechts één kubus voltooien. En vergeet niet: herleven is niet toegestaan! Durf jij de uitdaging aan?\n\n• Hulplijnen zijn tijdens het spelen uitgeschakeld, dus alles hangt af van jouw vaardigheden!\n\n• Heb je het level perfect voltooid? Ga dan terug naar de evenementpagina om je beloningen op te eisen!
 Kan geen verbinding maken met internet. Controleer je netwerkverbinding en probeer het opnieuw.
-Voorwerp ingewisseld
+Voorwerp Ingewisseld
 #item# succesvol ingewisseld
 Wil je #item# inwisselen?
 De winkel wordt elke maandag vernieuwd
@@ -345,14 +345,14 @@ De notenwinkel is vernieuwd. Bekijk wat er nieuw is!
 De notenuitdaging van deze week is beschikbaar. Kom de levels verslaan!
 Bowlingbal
 Tennisbal
-Uitdaging voltooid: #Level#
+Uitdaging Voltooid: #Level#
 Doorgaan met downloaden via mobiele data?
-Waarschuwing voor mobiele data
+Waarschuwing voor Mobiele Data
 Fout
 Er is een onbekende fout opgetreden!
-Cursor verbergen
-Bij stilstand
-Tijdens het spelen
+Cursor Verbergen
+Bij Stilstand
+Tijdens het Spelen
 Nooit
 Officieel
 Remix
@@ -370,19 +370,19 @@ Profiel
 Accountinstellingen
 Gebruikersnaam: {0}\nGebruikers-ID: {1}
 Framesnelheid
-Framesnelheid weergeven
+Framesnelheid Weergeven
 Server
-Ondersteuning voor multitouch
+Ondersteuning voor Multitouch
 Come & Get It - Selena Gomez
 Nummer
 Gekopieerd naar klembord
 App-pictogram
-Spelvoortgang exporteren
-Spelvoortgang importeren
+Spelvoortgang Exporteren
+Spelvoortgang Importeren
 De Boom van de Leegte
 Betreed het geheime pad in De Leegte
 Automatisch klikken is mogelijk niet nauwkeurig totdat het level is gedownload.
-Speldatabase bijwerken
+Speldatabase Bijwerken
 Standaard
 Groen
 Het Duet
@@ -401,29 +401,29 @@ voltooid
 Blauw
 Geel
 Klassiek
-Audiosessie onderbroken
+Audiosessie Onderbroken
 De audiosessie is door het systeem onderbroken, waardoor het spel tijdelijk niet kan doorgaan. Sluit apps of processen die het spelgeluid kunnen verstoren en probeer het opnieuw.
-Laatst gesynchroniseerd: {0}\nVersie van cloudgegevens: {1}
-Nu synchroniseren
+Laatst Gesynchroniseerd: {0}\nVersie van Cloudgegevens: {1}
+Nu Synchroniseren
 Te vaak gesynchroniseerd
 Synchronisatie geslaagd
 Synchronisatie mislukt
 Cloudopslag
-Laatst gesynchroniseerd
-Versie van cloudgegevens
+Laatst Gesynchroniseerd
+Versie van Cloudgegevens
 Synchroniseren…
-Systeemtaal volgen
+Systeemtaal Volgen
 Kopiëren
-Externe map openen
+Externe Map Openen
 Een map rechtstreeks openen wordt momenteel niet ondersteund. Klik op de knop om het volgende pad te kopiëren en open de map handmatig:\n\n#DIRECTORY#
 DL RS Games-accountsysteem
 E-mail…
 Wachtwoord…
-Gebruiker onthouden
-Inloggen op account
+Gebruiker Onthouden
+Inloggen op Account
 Inloggen
 Registreren
-Wachtwoord vergeten
+Wachtwoord Vergeten
 Inloggen…
 Time-out bij inloggen
 Fout
@@ -436,8 +436,8 @@ Inloggen geslaagd
 Voer je e-mailadres in
 Voer je wachtwoord in
 Door in te loggen ga je akkoord met de <b><color=#3d6ec0>servicevoorwaarden van DLRS GAS</color></b>
-Recent account
-Nieuwe aanmelding
+Recent Account
+Nieuwe Aanmelding
 Weet je zeker dat je account #name# wilt verwijderen?
 Openen in externe browser…
 Dit account is geblokkeerd
@@ -454,19 +454,19 @@ Kronen
 Sterfgevallen
 Levelpogingen
 Herlevingen
-Aantal keren voltooid
-Verzamelde diamanten
-Verzamelde kronen
-Verdiende sterren
-Uitgegeven sterren
-Verdiende energiekubussen
-Gebruikte energiekubussen
-Verdiende noten
-Uitgegeven noten
-Verkregen skins
-Verkregen hoeden
+Aantal Keren Voltooid
+Verzamelde Diamanten
+Verzamelde Kronen
+Verdiende Sterren
+Uitgegeven Sterren
+Verdiende Energiekubussen
+Gebruikte Energiekubussen
+Verdiende Noten
+Uitgegeven Noten
+Verkregen Skins
+Verkregen Hoeden
 Multisample-AA (#SHORT#)
-Snelle benaderende AA (#SHORT#)
+Snelle Benaderende AA (#SHORT#)
 Temporele AA (#SHORT#)
 Subpixel-morfologische AA (#SHORT#)
 AMD FidelityFX™ Super Resolution (#SHORT#)
@@ -476,11 +476,11 @@ Ga naar #LEVELNAME#
 Deze optie kan tijdens het spelen haperingen of een onjuiste beeldweergave veroorzaken.
 Waarschuwing
 Audioapparaat
-Ingebouwde luidspreker
+Ingebouwde Luidspreker
 Luidsprekers
 Geen levels gevonden die overeenkomen met de zoekwoorden.
-Alle overeenkomsten
-Een willekeurige overeenkomst
+Alle Overeenkomsten
+Een Willekeurige Overeenkomst
 Speelbaar
 Inloggen met e-mail en wachtwoord
 Inloggen via OAuth
@@ -514,7 +514,7 @@ Stereo
 5.0-surround
 5.1-surround
 7.1-surround
-Level selecteren
+Level Selecteren
 Levelverzameling
 Kopen op Steam
 Koop en installeer deze DLC in de Steam-winkel
@@ -522,7 +522,7 @@ Klassiek
 Levelinzending
 {0}s
 {0}m {1}s
-{0}h {1}m {3}s
+{0}h {1}m {2}s
 {0}h {1}m
 Updates downloaden mislukt. Opnieuw proberen?
 Nieuwe updates beschikbaar. Download van {0} vereist. Doorgaan?
@@ -530,7 +530,7 @@ De Vergeten Toevlucht
 Controleren op updates mislukt. Opnieuw proberen?
 Updates downloaden mislukt. Opnieuw proberen…
 Samenwerking
-Level overslaan
+Level Overslaan
 Wil je {0} noten gebruiken om dit uitdagingslevel over te slaan?
 Niet genoeg noten. Je hebt minstens {0} nodig om over te slaan.
 {0}d {1}u
@@ -551,12 +551,12 @@ Sterf {0} keer in een willekeurig level
 Verzamel {0} diamanten in een willekeurig level
 Verzamel {0} kronen in een willekeurig level
 Herleef {0} keer in een willekeurig level
-Sterren krijgen
-Speciale levelinteractie
+Sterren Krijgen
+Speciale Levelinteractie
 Dit level bevat speciale interacties die je kunt activeren via het aanraakscherm of door een toets ingedrukt te houden.
 Kan geen verbinding maken met het Steam-netwerk
 Steam Cloud
-Vergrendeld level
+Vergrendeld Level
 Functie 1
 Functie 2
 Functie 3
@@ -565,13 +565,13 @@ Functie 5
 Terug
 Annuleren
 Kopen
-Volgend level
+Volgend Level
 Hoofdmenu
-Level starten
-Spel afsluiten
-Vorig level
-Vorige pagina
-Volgende pagina
+Level Starten
+Spel Afsluiten
+Vorig Level
+Vorige Pagina
+Volgende Pagina
 Audio
 Hoofdvolume
 Steam-client initialiseren mislukt. Start het spel opnieuw.
@@ -587,4 +587,4 @@ WAARSCHUWING: LICHTGEVOELIGHEID/EPILEPTISCHE AANVALLEN
 <b>LEES DEZE MEDEDELING VOORDAT JE GAAT SPELEN</b>\n\nEen zeer klein percentage mensen kan epileptische aanvallen krijgen of het bewustzijn verliezen bij blootstelling aan bepaalde soorten flitsende lichten of lichtpatronen. Deze mensen, maar ook mensen zonder voorgeschiedenis van aanvallen of epilepsie, kunnen tijdens het spelen van videogames epileptische symptomen of aanvallen ervaren.\n\nAls jij of een familielid epilepsie heeft of ooit een aanval heeft gehad, raadpleeg dan een arts voordat je een videogame speelt.\n\nSTOP ONMIDDELLIJK met spelen en raadpleeg een arts als jij of je kind een van de volgende symptomen ervaart: duizeligheid, veranderd gezichtsvermogen, trekkingen van ogen of spieren, onwillekeurige bewegingen, bewustzijnsverlies, desoriëntatie of stuiptrekkingen. Ouders moeten op deze symptomen letten of hun kinderen ernaar vragen.\n\nJe kunt het risico op lichtgevoelige epileptische aanvallen verkleinen door de volgende voorzorgsmaatregelen te nemen: ga verder van het scherm zitten, gebruik een kleiner scherm, speel in een goed verlichte kamer en speel niet wanneer je slaperig of vermoeid bent.
 Steam-klassement
 Hulplijn
-Level ontgrendelen
+Level Ontgrendelen

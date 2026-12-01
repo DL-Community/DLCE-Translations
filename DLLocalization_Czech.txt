@@ -32,13 +32,13 @@ Střední
 Vysoká
 Ultra
 Maximální
-Vyhlazování hran
+Vyhlazování Hran
 Zvuk
 Vertikální synchronizace
 Synchronizace
 Automatické Nastavení
 Zpoždění Hudby
-Odezva Na Dotyk
+Odezva na Dotyk
 Potvrdit Ukončení
 Opravdu chcete ukončit hru?
 O hře
@@ -47,19 +47,19 @@ Tvůrci Úrovní
 Lokalizační Tým
 Bilibili
 YouTube
-Licenční Smlouva S Koncovým Uživatelem
+Licenční Smlouva s Koncovým Uživatelem
 Zásady Ochrany Osobních Údajů
 Discord
 Režim Zobrazení
 Exkluzivní Celá Obrazovka
-Okno Na Celou Obrazovku
+Okno na Celou Obrazovku
 V okně
 Na výšku
 Na šířku
 Rozlišení
 Pokračovat od posledního kontrolního bodu?
-Do #Nového rekordu# zbývá #X%#
-Do #Dalšího kontrolního bodu# zbývá #X%#
+Do #Nového Rekordu# zbývá #X%#
+Do #Dalšího Kontrolního Bodu# zbývá #X%#
 Do #Dokončení# zbývá #X%#
 Zdarma
 Pokračovat
@@ -74,11 +74,11 @@ Přístupnost
 Dokážete v Dancing Line překonat X%? Pojďte si zahrát se mnou!
 Zobrazit Ladicí Protokoly
 Obnovit Výchozí Nastavení
-Právní Informace A Soukromí
+Právní Informace a Soukromí
 Před použitím aplikace musíte souhlasit s licenční smlouvou s koncovým uživatelem a zásadami ochrany osobních údajů.
 Přijmout a pokračovat
 Ukončit hru
-Velikost Vstupně-výstupní Vyrovnávací Paměti
+Velikost Vyrovnávací Paměti V/V
 Latence Zvukového Výstupu
 Latence Dotykového Vstupu
 BETA VERZE ##UID# NEŠÍŘIT
@@ -93,7 +93,7 @@ Bezplatná Oživení: {0}/{1}
 Chcete utratit {0} hvězd za dočasné odemčení vodicí čáry?
 Denní hvězdy zdarma nelze vyzvednout: ověření času selhalo.
 Pokročilá Nastavení
-Toto nastavení platí pouze pro aktuální úroveň a umožňuje upravit každou úroveň samostatně podle globálního zpoždění hudby.\n\n<b>Skutečné zpoždění = Zpoždění úrovně + Globální zpoždění</b>
+Toto nastavení platí pouze pro aktuální úroveň a umožňuje upravit každou úroveň samostatně podle globálního zpoždění hudby.\n\n<b>Skutečné Zpoždění = Zpoždění Úrovně + Globální Zpoždění</b>
 Odměny
 Odměny: {0}
 Sebráno {0} diamantů v úrovni: {1}
@@ -110,8 +110,8 @@ Sesbírejte všechny diamanty a koruny, abyste úrovně dokončili dokonale.
 [Skryté]
 Dokončeno: #x#
 #x# – Dokončeno
-#x# – 10 diamantů
-#x# – 3 koruny
+#x# – 10 Diamantů
+#x# – 3 Koruny
 Dokončete #x#
 Sesbírejte všechny diamanty v #x#
 Sesbírejte všechny koruny v #x#
@@ -123,9 +123,9 @@ B.L.U.D.I.Š.T.Ě.
 Najděte skrytou cestu v úrovni Bludiště
 Pacifismus
 Vydejte se mírovou dějovou linií v úrovni Válka
-Oslava 2. výročí
+Oslava 2. Výročí
 Veselé Vánoce…\na šťastné 2. výročí
-Mistr Bez Drahokamů
+Mistr bez Drahokamů
 Potkejte uprchlíka z podzemí v úrovni Dobrodružství
 Hvězdná Obloha
 Hvězdné dálavy slibují příjemná překvapení
@@ -239,7 +239,7 @@ Chaos
 Katedrála
 Katedrála
 Námořníkův Příběh
-Legenda o asasínovi
+Legenda o Asasínovi
 Čínská Zahrada
 Závod
 Již Brzy
@@ -254,7 +254,7 @@ Videohra
 Exodus
 Oceán
 Znamení Býka
-Sen o obloze
+Sen o Obloze
 Basketbal
 Vánoční Večírek
 Indická Cesta
@@ -287,7 +287,7 @@ Mrholení
 Putování
 Prázdnota
 Vzpomínka
-Bouře hněvu
+Bouře Hněvu
 Žádný
 Vánoční Čepice
 Bambusová Vrtulka
@@ -306,7 +306,7 @@ Stažená data, například úrovně a hudba, budou vymazána. Pokračovat?
 Aktuální verze #Current# je zastaralá. Pro hraní je nutné aktualizovat alespoň na verzi #Latest#.
 Načtení konfigurace reklam se nezdařilo
 Zkusit znovu
-Kontrola aktualizací…
+Kontrola Aktualizací…
 Aktualizace Nastavení
 Stahování Aktualizací
 Cesta ještě nekončí…
@@ -321,12 +321,12 @@ Kopírovat Text
 Uložit Obrázek
 Kopírovat Obrázek
 Vyberte, co chcete vymazat
-Vymazat Postup Ve Hře
+Vymazat Postup ve Hře
 Nový Rekord
 Perfektní
 Není na prodej
 Notová Výzva
-Obchod S Notami
+Obchod s Notami
 Vyprodáno
 Hvězdy × {0}
 Kostky × {0}
@@ -347,7 +347,7 @@ Bowlingová Koule
 Tenisový Míček
 Výzva Dokončena: #Level#
 Pokračovat ve stahování přes mobilní data?
-Upozornění Na Mobilní Data
+Upozornění na Mobilní Data
 Chyba
 Došlo k neznámé chybě!
 Skrýt Kurzor
@@ -377,9 +377,9 @@ Come & Get It – Selena Gomez
 Skladba
 Zkopírováno do schránky
 Ikona Aplikace
-Exportovat Postup Ve Hře
-Importovat Postup Ve Hře
-Strom prázdnoty
+Exportovat Postup ve Hře
+Importovat Postup ve Hře
+Strom Prázdnoty
 Vstupte na tajnou cestu v úrovni Prázdnota
 Automatické klepání nemusí být přesné, dokud se úroveň nestáhne.
 Aktualizace Herní Databáze
@@ -420,7 +420,7 @@ Systém Účtů DL RS Games
 E-mail…
 Heslo…
 Zapamatovat Uživatele
-Přihlášení K Účtu
+Přihlášení k Účtu
 Přihlásit se
 Registrovat se
 Zapomenuté Heslo
@@ -445,14 +445,14 @@ Stahování uživatelských dat…
 Načtení dat hráče se nezdařilo
 Odhlásit se
 Opravdu chcete odhlásit uživatele #USERNAME#?
-Knihovny S Otevřeným Zdrojovým Kódem
+Knihovny s Otevřeným Zdrojovým Kódem
 https://dlce.fengyan.ip-ddns.com/#/en/legal/open-source
 Statistiky
 Dokončené úrovně
 Diamanty
 Koruny
 Úmrtí
-Pokusy O Úrovně
+Pokusy o Úrovně
 Oživení
 Počet Dokončení
 Sebrané Diamanty
@@ -499,21 +499,21 @@ Uplatňovací kód je neplatný nebo již byl použit.
 Vzhled: #NAME#
 Klobouk: #NAME#
 Noty × {0}
-S hlavou v oblacích
-Podmínky služby
+S Hlavou v Oblacích
+Podmínky Služby
 Ověření integrity herního prostředí se nezdařilo.
-Překryvná vrstva Steamu
+Překryvná Vrstva Steamu
 Monument Valley
 Medvídek Cheetah
-Čaroděj ze země Oz
+Čaroděj ze Země Oz
 Čínský Drak
 Zvukový Mixér
 Mono
 Stereo
-Prostorový zvuk 4.0
-Prostorový zvuk 5.0
-Prostorový zvuk 5.1
-Prostorový zvuk 7.1
+Prostorový Zvuk 4.0
+Prostorový Zvuk 5.0
+Prostorový Zvuk 5.1
+Prostorový Zvuk 7.1
 Vybrat Úroveň
 Sbírka Úrovní
 Koupit na Steamu
@@ -522,7 +522,7 @@ Původní
 Odeslání Úrovně
 {0} s
 {0} min {1} s
-{0} h {1} min {3} s
+{0} h {1} min {2} s
 {0} h {1} min
 Stahování aktualizací se nezdařilo. Zkusit znovu?
 Jsou dostupné nové aktualizace. Je nutné stáhnout {0}. Pokračovat?
@@ -552,7 +552,7 @@ Sesbírejte {0} diamantů v libovolné úrovni
 Sesbírejte {0} korun v libovolné úrovni
 Oživte se {0}krát v libovolné úrovni
 Získat Hvězdy
-Speciální Interakce V Úrovni
+Speciální Interakce v Úrovni
 Tato úroveň obsahuje speciální interakce, které lze aktivovat dotykem obrazovky nebo podržením klávesy.
 Nelze se připojit k síti Steam
 Steam Cloud
@@ -576,7 +576,7 @@ Zvuk
 Hlavní Hlasitost
 Nepodařilo se inicializovat klienta Steam. Spusťte hru znovu.
 Nelze se připojit ke klientovi Steam. Zkontrolujte, zda je spuštěný, a spusťte hru znovu.
-klient Steam je pravděpodobně zastaralý. ujistěte se, že používáte jeho nejnovější verzi.
+Klient Steam je pravděpodobně zastaralý. Ujistěte se, že používáte jeho nejnovější verzi.
 Chyba Steamu
 Cloudová uložená pozice Steamu je poškozená a nelze ji načíst.\nMohlo k tomu dojít, pokud jste hru ukončili během ukládání a data se nezapsala úplně.\nHra se pokusila načíst uloženou pozici z místní mezipaměti, ale neúspěšně.\nMůžete spustit hru s novou uloženou pozicí. Chcete pokračovat?
 Chyba Služby Steam Cloud
