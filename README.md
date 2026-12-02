@@ -1,3 +1,6 @@
+> [!Important]
+> Go to Discussions for latest announcements.
+
 ## This repo is for DLCE translation contributions. You are welcomed to contribute via Pull Request.
 DLCE Discord: https://discord.gg/t2zJz68naA
 # Instructions
