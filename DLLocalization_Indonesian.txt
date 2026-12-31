@@ -31,8 +31,8 @@ Rendah
 Menengah
 Tinggi
 
-Maksimal
-Anti Aliasing
+Ekstrem
+
 Suara
 
 Sinkronisasi
@@ -60,7 +60,7 @@ Resolusi
 Melanjutkan dari checkpoint terakhir?
 Membutuhkan #X%# lagi untuk #Rekor Baru#
 Membutuhkan #X%# lagi untuk #Checkpoint Berikutnya#
-Membutuhkan #X%# lagi ke  #Selesai#
+Membutuhkan #X%# lagi ke #Selesai#
 Gratis
 Lanjut
 Cari
@@ -71,9 +71,9 @@ Harap diingat bahwa setelah kamu menyelesaikan proses ini, data Dancing Line kam
 Hapus
 Menghapus Data…\nPenyimpanan cloud dan lokal kamu akan dihapus
 Aksesibilitas
-Bisakah kamu mengalahkan X% di DancingLine? Ayo Bermain Bersama Saya!
+Bisakah kamu mengalahkan X% di Dancing Line? Ayo Main Bersamaku!
 Lihat Log Debug
-Kembalikan ke Default
+Kembalikan ke Bawaan
 Hukum & Privasi
 Sebelum menggunakan aplikasi, kamu harus menyetujui Perjanjian Lisensi Pengguna Akhir dan Kebijakan Privasi kami.
 Terima dan lanjutkan
@@ -93,7 +93,7 @@ Kebangkitan Gratis: {0}/{1}
 Apakah kamu ingin menghabiskan {0} #Coin-Icon# untuk membuka garis panduan sementara?
 Tidak dapat mengklaim bintang gratis setiap hari, verifikasi waktu gagal.
 Pengaturan Lanjutan
-Pengaturan ini hanya berlaku untuk level saat ini, yang memungkinkan penyesuaian individual untuk setiap level berdasarkan offset musik global.\n\n<b>Offset Aktual = Offset Level + Offset Global</b> 
+Pengaturan ini hanya berlaku untuk level saat ini, yang memungkinkan penyesuaian individual untuk setiap level berdasarkan offset musik global.\n\n<b>Offset Aktual = Offset Level + Offset Global</b>
 Hadiah
 Hadiah: {0}
 {0} Berlian dikumpulkan di level: {1}
@@ -127,7 +127,7 @@ Pesta Ulang Tahun ke-2
 Selamat Natal...... \ndan Ulang Tahun ke-2
 Master Tanpa Permata
 Bertemu dengan pelarian penjara bawah tanah di level  Petualangan 
-Langit Berbintang 
+Langit Berbintang
 Hamparan bintang menjanjikan kejutan yang menyenangkan
 Pemetaan Tombol
 Menunggu input...\nTekan tombol yang ingin kamu gunakan pada keyboard atau kontroler
@@ -136,7 +136,7 @@ Jeda Permainan
 Kontrol Karakter
 Garis Panduan
 Pengaturan
-Tampilan
+
 Kiri
 Kanan
 Pilih
@@ -163,9 +163,9 @@ CTRL Kiri
 CTRL Kanan
 Option Kiri
 Option Kanan
-Menu
+
 Selesai
-Titik Pemeriksaan
+
 Selamat Natal
 Dapatkan
 Ketuk
@@ -173,8 +173,8 @@ Ini tidak akan bisa terjadi tanpamu.\nKita adalah satu.
 Kenapa...
 Semuanya menjadi lebih buruk...
 Akhir Dunia
-Ikuti bintangmu sendiri! -Dante
-Begitu kamu terbang, kamu akan berjalan dengan mata menatap ke langit \n\t\t\t\t\t\t\t\t Leonardo Da Vinci
+Ikutilah bintangmu sendiri! -Dante
+Sekali kamu merasakan terbang, kamu akan berjalan sambil menatap langit \n\t\t\t\t\t\t\t\t Leonardo Da Vinci
 Kamu tidak sendirian.
 Jangan sesali apa pun dalam urusan\ncinta dan makanan.
 
@@ -185,7 +185,7 @@ Kekacauan
 Pegunungan
 Kuas Tiongkok
 Penyihir Ajaib
-Melata
+
 Domino
 Modul
 Cahaya
@@ -216,7 +216,7 @@ Waktu
 Piano
 Pantai
 Musim Dingin
-Savana 
+Savana
 Barat
 Hari Valentine
 Hari Halloween
@@ -299,11 +299,11 @@ Peri
 Tikus
 Level baru sedang diunduh
 Harap tetap terhubung ke internet
-Petunjuk tombol papan ketik
+Petunjuk Tombol Keyboard
 Gagal mengunduh level
 Hapus Cache
-Cache seperti data level & musik yang telah diunduh akan dihapus, tetap lanjutkan?
-Versi saat ini #Current# sudah usang, kamu wajib memperbarui ke versi #Latest# untuk bermain
+Cache seperti data level & musik yang telah diunduh akan dihapus, tetap lanjut?
+Versi saat ini #Current# sudah usang, kamu wajib memperbarui ke versi #Latest# untuk bermain.
 Gagal memuat konfigurasi iklan
 Coba Lagi
 Memeriksa Pembaruan...
@@ -312,7 +312,7 @@ Mengunduh Pembaruan
 Perjalanan belum berakhir...
 Masih banyak lagi yang akan datang...
 Terima kasih atas segalanya, pemain Dancing Line!
-Pembaruan diperlukan
+Diperlukan Pembaruan.
 Penyesuaian Sinkronisasi Global
 Penyesuaian Sinkronisasi Level
 Koreksi Otomatis
@@ -321,7 +321,7 @@ Salin Teks
 Simpan Gambar
 Salin Gambar
 Pilih apa yang ingin dihapus
-Hapus Progress Game
+Hapus Progres Game
 Rekor Baru
 Sempurna
 Tidak dijual
@@ -335,7 +335,7 @@ Selasa — Minggu
 Aturan
 Selesaikan level ini dengan sempurna untuk mendapatkan not!
 Tantangan Not berakhir, coba lagi nanti!
-• Dalam event ini, misimu adalah mengumpulkan setiap berlian dan mahkota, menaklukkan level hanya dengan satu kubus, dan—ingat—tidak ada kebangkitan! Apakah kamu siap menerima tantangan ini?\n\n• Garis Panduan dimatikan selama permainan, jadi semuanya bergantung pada keahlianmu!\n\n• Setelah kamu menyelesaikan level dengan sempurna, jangan lupa kembali ke halaman event untuk mengklaim hadiahmu!
+• Dalam acara ini, misimu adalah mengumpulkan setiap berlian dan mahkota, menaklukkan level hanya dengan satu kubus, dan—ingat—tidak ada kebangkitan! Apakah kamu siap menerima tantangan ini?\n\n• Garis Panduan dimatikan selama permainan, jadi semuanya bergantung pada keahlianmu!\n\n• Setelah kamu menyelesaikan level dengan sempurna, jangan lupa kembali ke halaman acara untuk mengklaim hadiahmu!
 Gagal terhubung ke internet, pastikan jaringan kamu stabil dan coba lagi.
 Item Berhasil Ditukarkan
 #item# berhasil ditukarkan
@@ -361,24 +361,24 @@ Musim
 Orisinal
 Lawas
 Buatan Penggemar
-Max Studio
-WINDER Studio
+
+
 Silakan masuk ke Game Center di Pengaturan Sistem
 Bilah Status
 
 Profil
 Pengaturan Akun
 Nama Pengguna: {0}\nID Pengguna: {1}
-Laju Bingkai
+
 Tampilkan Frame Rate
-Server
+
 Dukungan Multi-sentuh
 
 Lagu
 Disalin ke clipboard
 Ikon Aplikasi
-Ekspor Progress Game
-Impor Progress Game
+Ekspor Progres Game
+Impor Progres Game
 Pohon Void
 Masuk ke jalur rahasia di level Kehampaan
 Klik otomatis mungkin tidak akurat sebelum level selesai diunduh.
@@ -428,9 +428,9 @@ Sedang login...
 Waktu login habis
 Kesalahan
 Email atau kata sandi salah
-Akun ini tidak terdaftar dalam daftar putih
+Akun ini tidak terdaftar dalam whitelist
 Akun ini perlu diaktivasi
-Aplikasi sudah usang, silakan periksa pembaruan
+Aplikasi sudah usang, silakan periksa pembaruan.
 Selamat Datang, {0}!
 Login berhasil
 Silakan masukkan email
@@ -444,8 +444,8 @@ Akun ini telah diblokir
 Mengunduh data pengguna...
 Gagal mengunduh data pengguna
 Keluar
-Apakah kamu yakin ingin logout dari  #USERNAME#?
-Perpustakaan Sumber Terbuka
+Apakah kamu yakin ingin keluar dari  #USERNAME#?
+Lisensi Open Source
 
 Statistik
 Selesai
@@ -465,10 +465,10 @@ Not yang Diperoleh
 Not yang Digunakan
 Skin yang Dimiliki
 Topi yang Dimiliki
-Anti-Aliasing Multisampel (#SHORT#)
-Anti-Aliasing Perkiraan Cepat (#SHORT#)
-Anti-Aliasing Temporal (#SHORT#)
-Anti-Aliasing Morfologis Subpiksel (#SHORT#)
+
+
+
+
 
 Planet
 Bintang
@@ -482,7 +482,7 @@ Tidak dapat menemukan level yang cocok dengan kata kunci.
 Cocokkan Semua
 Cocokkan Salah Satu
 Dapat Dimainkan
-Login dengan email dan password
+Login dengan email dan kata sandi
 Login dengan OAuth
 Autentikasi gagal. Silakan coba lagi.
 Nonaktifkan
@@ -492,16 +492,16 @@ Aplikasi sudah usang, silakan periksa pembaruan.
 Kode Penukaran
 Masukkan kode penukaran…
 Tukarkan
-Penukaran sedang dalam masa tunggu, silakan coba lagi nanti.
-Kode penukaran tidak sah atau sudah digunakan.
+Penukaran sedang cooldown, coba lagi nanti.
+Kode penukaran tidak valid atau sudah dipakai.
 Penukaran berhasil untuk item-item berikut:
-Level: #NAME#
-Skin: #NAME#
+
+
 Topi: #NAME#
 Not × {0}
 Kepala di Awan
 Syarat dan Ketentuan
-Verifikasi integritas lingkungan permainan gagal.
+Verifikasi integritas environment game gagal.
 Overlay Steam
 
 
@@ -510,10 +510,10 @@ Loong
 Mixer Audio
 
 
-Suara Keliling 4.0
-Suara Keliling 5.0
-Suara Keliling 5.1
-Suara Keliling 7.1
+
+
+
+
 Pilih Level
 Koleksi Level
 Beli di Steam
@@ -540,7 +540,7 @@ VSync saat ini diaktifkan. Pengaturan frame rate hanya akan berpengaruh saat VSy
 Server saat ini sedang dalam pemeliharaan. Game tidak akan tersedia selama periode ini.\n\nAlasan Pemeliharaan: {0}\nWaktu Selesai: {1}
 Mohon pantau terus pengumuman resmi selanjutnya.
 Sesi akunmu telah kedaluwarsa. Kamu mungkin telah login dari perangkat lain.\nSilakan login kembali.
-Server saat ini sedang dalam pemeliharaan. Kamu dapat login ke dalam game selama pemeliharaan, tetapi layanan game mungkin tidak stabil.\n\nAlasan Pemeliharaan: {0}\nWaktu Selesai: {1}
+Server saat ini sedang dalam pemeliharaan. Kamu dapat masuk ke dalam game selama pemeliharaan, tetapi layanan game mungkin tidak stabil.\n\nAlasan Pemeliharaan: {0}\nWaktu Selesai: {1}
 Misi
 Diperbarui dalam: {0}
 Login ke dalam game
@@ -555,7 +555,7 @@ Dapatkan Bintang
 Interaksi Khusus Level
 Level ini memiliki interaksi khusus, yang dapat dipicu melalui layar sentuh atau dengan menahan tombol.
 Tidak dapat terhubung ke jaringan Steam
-Cloud Steam
+
 Level Terkunci
 Fungsi 1
 Fungsi 2
@@ -574,11 +574,11 @@ Halaman Sebelumnya
 Halaman Berikutnya
 Audio
 Volume Utama
-Gagal menginisialisasi klien Steam, silakan luncurkan ulang game.
-Tidak dapat terhubung ke klien Steam. Pastikan klien Steam sedang berjalan, lalu luncurkan ulang game.
+Gagal menginisialisasi klien Steam, silakan buka ulang game.
+Tidak dapat terhubung ke klien Steam. Pastikan klien Steam sedang berjalan, lalu buka ulang game.
 Klien Steam tampaknya sudah usang, pastikan klien Steam kamu sudah yang terbaru.
 Kesalahan Steam
-Penyimpanan cloud Steam rusak dan tidak dapat dibaca.\nMungkin karena kamu keluar dari game saat proses penyimpanan, sehingga data yang tidak lengkap tertulis ke dalam penyimpanan.\nGame telah mencoba membaca penyimpanan dari cache lokal, tetapi tetap gagal.\nKamu dapat memilih untuk membuat penyimpanan baru dan masuk ke dalam game. Apakah kamu ingin melanjutkan?
+Penyimpanan Steam Cloud rusak dan tidak dapat dibaca.\nMungkin karena kamu keluar dari game saat proses penyimpanan, sehingga data yang tidak lengkap tertulis ke dalam penyimpanan.\nGame telah mencoba membaca penyimpanan dari cache lokal, tetapi tetap gagal.\nKamu dapat memilih untuk membuat penyimpanan baru dan masuk ke dalam game. Apakah kamu ingin melanjutkan?
 Kesalahan Steam Cloud
 Mode Latihan akan mengaktifkan Garis Panduan.\n\nIkuti Garis Panduan untuk mempelajari rute dan bebas menikmati semua yang ditawarkan oleh level ini.\n\nLuangkan waktu untuk menemukan jalan ke depan —— rekor kamu bisa menunggu. Progres di Mode Latihan tidak akan dihitung dalam skor, misi, atau pencapaian.\n\nAktifkan Mode Latihan?
 Mode Latihan
@@ -588,7 +588,7 @@ PERINGATAN: KEJANG EPILEPSI/FOTOSENSITIVITAS
 Papan Peringkat
 Garis Panduan
 Buka Level
-AA Native
+
 Kualitas Ultra
 Kualitas
 Seimbang
@@ -599,52 +599,52 @@ Ketajaman FSR
 Neraka
 Peringkat Global
 Peringkat Teman
-Peringkat Saya
+Peringkatku
 Perjalanan Sempurna
-Selesaikan level dengan sempurna untuk membuka medali ini.\nRaih penyelesaian tanpa cela tanpa garis panduan untuk meningkatkannya menjadi emas.
-Medali perak diperoleh!\nRaih penyelesaian tanpa cela tanpa garis panduan untuk meningkatkannya menjadi emas.
-Medali emas diperoleh!\nTerus raih penyelesaian tanpa cela untuk menambah skor papan peringkat.
-Papan peringkat kosong
+Selesaikan level dengan sempurna untuk membuka medali ini.\nSelesaikan level dengan sempurna tanpa garis panduan untuk meningkatkannya menjadi emas.
+Medali perak diperoleh!\nSelesaikan level dengan sempurna tanpa garis panduan untuk meningkatkannya menjadi emas.
+Medali emas diperoleh!\nTerus selesaikan level dengan sempurna untuk menambah skor di papan peringkat.
+Papan peringkat kosong.
 Detail
 Panduan Medali
 <b><size=50>Medali</size></b>\nSetelah menyelesaikan level, kamu menerima medali sesuai hasilmu.
-Selesaikan level dengan sempurna untuk pertama kalinya memakai garis panduan untuk mendapatkan medali perak.
-Selesaikan level tanpa cela tanpa garis panduan untuk mendapatkan medali emas.
+Selesaikan level dengan sempurna memakai garis panduan untuk pertama kalinya agar mendapatkan medali perak.
+Selesaikan level dengan sempurna tanpa garis panduan untuk mendapatkan medali emas.
 <b><size=50>Skor Papan Peringkat</size></b>\nSetiap medali emas menambah 1 poin pada skor papan peringkat.\nSemakin tinggi skor, semakin tinggi peringkat.
 Peringkat
 
-Perjalanan Sempurna • Gold
-Perjalanan Sempurna • Silver
-Medali diperoleh:
+Perjalanan Sempurna • Emas
+Perjalanan Sempurna • Perak
+Medali yang diperoleh:
 Peringatan Kompatibilitas Layar Penuh Eksklusif
-Mode layar penuh eksklusif dapat meningkatkan performa game atau mengurangi latensi input pada sebagian perangkat, tetapi tidak semua perangkat akan mendapatkan manfaat tersebut.\nDalam mode ini, beralih ke desktop atau aplikasi lain mungkin membutuhkan waktu lebih lama dan menyebabkan layar menjadi hitam sesaat. Saat dialog sistem tertentu atau jendela sistem lainnya muncul, game mungkin diminimalkan sementara atau tampilan beralih kembali ke desktop. Hal ini normal saat berganti mode tampilan.\n\nGunakan mode layar penuh eksklusif?
+Mode layar penuh eksklusif dapat meningkatkan performa game atau mengurangi latensi input pada sebagian perangkat, tetapi tidak semua perangkat akan mendapatkan manfaat tersebut.\nDalam mode ini, beralih ke desktop atau aplikasi lain mungkin membutuhkan waktu lebih lama dan menyebabkan layar menjadi hitam untuk sementara waktu. Saat dialog sistem tertentu atau jendela sistem lainnya muncul, game mungkin diminimalkan sementara atau tampilan beralih kembali ke desktop. Hal ini normal saat berganti mode tampilan.\n\nGunakan mode layar penuh eksklusif?
 Dimaksimalkan
 Peringatan Performa FSR
-Perangkat Anda tidak memenuhi persyaratan sistem yang direkomendasikan untuk mode AA Native FSR, sehingga game mungkin tersendat.\n\nApakah Anda ingin melanjutkan?
+Perangkatmu tidak memenuhi persyaratan sistem yang direkomendasikan untuk mode Native AA FSR, sehingga game mungkin tersendat.\n\nApakah kamu ingin tetap lanjut?
 
 Peringatan Performa MSAA
-Perangkat Anda tidak memenuhi persyaratan sistem yang direkomendasikan untuk MSAA, sehingga game mungkin tersendat.\n\nApakah Anda ingin melanjutkan?
-Main Daring
-Tidak dapat mengambil informasi akun Steam. Pastikan Anda sudah masuk ke klien Steam, lalu coba lagi.
-Permainan daring tidak tersedia dalam mode arkade.
-Permainan daring dinonaktifkan dalam versi ini.
-Tidak dapat terhubung ke Steam. Coba lagi nanti.
-Tidak dapat membuat ruang. Coba lagi nanti.
+Perangkatmu tidak memenuhi persyaratan sistem yang direkomendasikan untuk MSAA, sehingga game mungkin tersendat.\n\nApakah kamu ingin tetap lanjut?
+Main Online
+Tidak dapat mengambil informasi akun Steam. Pastikan kamu sudah masuk ke klien Steam, lalu coba lagi.
+Main online tidak tersedia dalam mode arcade.
+Main online dinonaktifkan dalam versi ini.
+Gagal terhubung ke Steam. Coba lagi nanti.
+Gagal membuat ruang. Coba lagi nanti.
 Masukkan nama ruang
-Operasi gagal
-Operasi gagal: {0}
-Sedang membuat atau bergabung ke ruang. Tunggu hingga operasi selesai.
-Anda sudah berada di dalam ruang
+Proses gagal
+Proses gagal: {0}
+Sedang membuat atau bergabung ke ruang. Tunggu hingga proses selesai.
+Kamu sudah berada di dalam ruang
 Steam belum siap (klien belum berjalan atau Steam API belum diinisialisasi)
 Kode undangan ruang Steam tidak valid: {0}
 Gagal membuat lobi Steam: {0}
 Kesalahan input/output
 Pembuatan ruang dibatalkan
 Bergabung ke ruang dibatalkan
-Operasi dibatalkan
+Proses dibatalkan
 Gagal bergabung ke lobi Steam: {0}
-Pertandingan sudah dimulai. Anda belum dapat bergabung ke ruang ini.
-Versi ruang tidak kompatibel: ruang={0}, versi Anda={1}
+Pertandingan sudah dimulai. Kamu belum dapat bergabung ke ruang ini.
+Versi ruang tidak cocok: ruang={0}, versimu={1}
 Steam belum siap. Pastikan klien Steam berjalan dan Steam API sudah diinisialisasi.
 {0} gagal: tidak terhubung ke Steam.
 Tidak dapat bergabung ke ruang teman. Pastikan undangan masih berlaku.
@@ -655,9 +655,9 @@ Seseorang
 {0} merekomendasikan
 {0} merekomendasikan
 "{0}"
-Menunggu tuan rumah memulai
-Nyatakan siap di halaman ruang
-Tuan rumah telah memilih level
+Menunggu host memulai permainan
+Tekan Siap di halaman ruang
+Host telah memilih level
 "{0}" dipilih
 Level "{0}" tidak ditemukan. Tidak dapat bergabung.
 Mengunduh "{0}"…
@@ -666,28 +666,28 @@ Gagal memuat level
 Memuat "{0}"…
 Level selesai dimuat
 Level belum siap. Tidak dapat memulai.
-Tidak Dapat Memasuki Level
-Waktu pemuatan "{0}" habis. Tidak dapat bergabung ke pertandingan ini.
-bergabung ke ruang
-meninggalkan ruang
+Gagal Masuk Level
+Waktu memuat "{0}" sudah habis. Tidak dapat bergabung ke pertandingan ini.
+bergabung ke ruang ini
+meninggalkan ruang ini
 Seorang pemain
 Belum ada level yang dipilih
 Level terpilih: {0}
 Kode undangan: {0}
-Tuan rumah: {0}
-Ruang teman Steam
-Versi permainan: {0}
+Host: {0}
+Ruang dengan teman Steam
+Versi game: {0}
 Tidak diketahui
 Pemain: {0}/{1}
 Siap: {0}/{1}
 Belum ada informasi pemain
-Batalkan Kesiapan
+Batal Siap
 Siap
-Perhatian: versi tuan rumah {0}, versi Anda {1}. Sinkronisasi mungkin gagal.
-Perhatian: nomor build berbeda (tuan rumah: {0}, Anda: {1}). Biasanya permainan daring tetap dapat berjalan.
+Perhatian: versi host {0}, versimu {1}. Sinkronisasi mungkin gagal.
+Perhatian: nomor build berbeda (host: {0}, kamu: {1}). Biasanya permainan online tetap dapat berjalan.
 Semua siap. Segera dimulai…
-Semua siap. Menunggu tuan rumah memilih level dan memulai…
-Tidak dapat membuka undangan teman Steam. Salin kode undangan dan kirimkan kepada teman Anda.
+Semua siap. Menunggu host memilih level dan memulai…
+Tidak dapat membuka undangan teman Steam. Salin kode undangan dan kirim ke temanmu.
 Kode undangan disalin
 Belum terhubung ke ruang Steam
 Terputus dari ruang Steam
@@ -708,30 +708,30 @@ Daftar Pemain
 Pilih Level
 Keluar Ruang
 Undang Teman
-Anda
-Tuan Rumah
+Kamu
+
 Nama ruang (wajib)
 Jumlah Pemain Maksimal
 Ruang {0}
 Gabung Ruang
 Masukkan kode undangan
-Masukkan kode undangan
+Tolong masukkan kode undangan
 Bagikan Ruang
 Salin Tautan
 Bagikan
-Bergabunglah ke ruang saya: {0}
+Gabung ke ruangku: {0}
 Tautan ruang disalin
 Tidak dapat membuat tautan berbagi ruang
-Belum ditetapkan
+Belum diatur
 Konflik tombol
-{0} sudah ditetapkan untuk {1}. Tukar kedua penetapan tombol ini?
+{0} sudah dipakai untuk {1}. Tukar tombol ini?
 Tukar
 Tombol ini khusus untuk menu. Pilih tombol lain.
-Tombol ini ditetapkan untuk beberapa aksi. Pilih tombol lain.
+Tombol ini dipakai untuk beberapa aksi. Pilih tombol lain.
 Kontrol karakter, interaksi khusus, dan jeda harus memiliki tombol yang valid.
 Tombol bawaan bentrok dengan aksi lain. Ubah tombol aksi tersebut terlebih dahulu.
 Kontroler terputus. Permainan dijeda. Hubungkan kembali, lalu pilih Lanjutkan.
-Kontroler terputus. Pertandingan tetap berjalan. Hubungkan kembali atau gunakan papan ketik.
+Kontroler terputus. Pertandingan tetap berjalan. Hubungkan kembali atau gunakan keyboard.
 Tombol bawah
 Tombol kanan
 Tombol kiri
@@ -745,8 +745,8 @@ Stik kiri
 Stik kanan
 Tekan stik kiri
 Tekan stik kanan
-Pemicu kiri
-Pemicu kanan
+Trigger kiri
+Trigger kanan
 Pilih
 Navigasi
 Tab sebelumnya
@@ -757,7 +757,7 @@ Gulir
 Menu
 Atas
 Bawah
-Konfirmasi sekunder
+Konfirmasi kedua
 Aksi tambahan
 Fungsi 6
 Fungsi 7
@@ -774,33 +774,33 @@ Tab sebelumnya
 Tab berikutnya
 Hapus
 Cari
-Saat menggunakan kontroler, sebaiknya aktifkan overlay Steam Big Picture di dalam game dan jalankan game dari mode Big Picture agar dapat menggunakan keyboard layar. Anda juga dapat menggunakan keyboard fisik untuk mengetik.
+Saat menggunakan kontroler, sebaiknya aktifkan overlay Steam Big Picture di dalam game dan jalankan game dari mode Big Picture agar kamu bisa menggunakan keyboard layar. Kamu juga bisa menggunakan keyboard fisik untuk mengetik.
 Getaran
 Keluar dari Level
 Hapus Tag
 Putar Medali
 Konten Baru
-Skala Antarmuka
+Skala UI
 en
 Simpan ke Foto
-Ekspor gambar
+Ekspor Gambar
 Kursor Dinamis
 Ukuran Kursor
 Mode Latensi
 Otomatis
 Latensi Rendah
 Utamakan Kelancaran
-Menyesuaikan cara game merender gambar. “Latensi Rendah” dapat membuat game lebih responsif, tetapi gambar mungkin sedikit tersendat. “Utamakan Kelancaran” meningkatkan latensi tampilan agar gambar lebih lancar.
+Menyesuaikan cara game dalam merender gambar. “Latensi Rendah” dapat membuat game lebih responsif, tetapi gambar mungkin sedikit tersendat. “Utamakan Kelancaran” meningkatkan latensi tampilan agar gambar lebih lancar.
 Menu debug
 Uji getaran
-Data simpanan mana yang ingin kamu pertahankan?
-Game akan menggunakan seluruh data simpanan yang dipilih dan menyinkronkannya ke Steam Cloud.
-Simpanan lokal
-Pilihanmu telah disimpan. Mulai ulang game untuk memuat data simpanan ini.
+Data penyimpanan mana yang mau kamu pakai?
+Game akan menggunakan seluruh data penyimpanan yang dipilih dan menyinkronkannya ke Steam Cloud.
+Penyimpanan lokal
+Pilihanmu telah disimpan. Mulai ulang game untuk memuat data penyimpanan ini.
 Level selesai: {0}
-Simpanan di cloud
-Daftar Level
-Pembaruan Tersedia
+Penyimpanan cloud
+Level
+Tersedia Pembaruan
 Versi baru game telah tersedia. Perbarui game melalui klien Steam lalu coba lagi.
 Keluar dan Perbarui di Steam
 Keluar dari Game
