@@ -82,7 +82,7 @@ Dimensiune buffer I/O
 Latență ieșire audio
 Latență intrare tactilă
 VERSIUNE BETA ##UID# NU DIVULGAȚI
-Efecte de giroscop
+Funcția giroscopului
 Game Center
 Revendicați
 Stele gratuite zilnice
@@ -90,7 +90,7 @@ Revendicabil după {0}
 Echipat
 Echipează
 Revivaluri gratuite: {0}/{1}
-Doriți să cheltuiți {0} stele pentru a debloca temporar linia de ghidare?
+Doriți să cheltuiți {0} #Coin-Icon# pentru a debloca temporar linia de ghidare?
 Revendicarea stelelor gratuite zilnice a eșuat, verificarea timpului a eșuat.
 Setări avansate
 Această setare se aplică doar nivelului curent, permițând ajustări individuale pentru fiecare nivel pe baza întârzierii globale a muzicii.\n\n<b>Întârziere efectivă = Întârziere nivel + Întârziere globală</b>
@@ -139,7 +139,7 @@ Setări
 Aspect
 Stânga
 Dreapta
-Confirmare
+Selectează
 Repornire
 Realizări
 Backspace
@@ -299,7 +299,7 @@ Spiriduș
 Șobolan
 Se descarcă nivelul nou
 Vă rugăm să rămâneți conectați la internet
-HUD intrare
+Indicații pentru tastele tastaturii
 Descărcarea nivelului a eșuat
 Ștergere cache
 Cache-ul precum datele nivelului și muzicii descărcate vor fi șterse, continuați ștergerea?
@@ -435,7 +435,7 @@ Bun venit, {0}!
 Autentificare reușită
 Introduceți adresa de e-mail
 Introduceți parola
-Prin autentificare, sunteți de acord cu <b><color=#3d6ec0>Termenii de serviciu DLRS GAS</color></b>
+Prin autentificare, sunteți de acord cu <b>Termenii de serviciu DLRS GAS</b>
 Cont recent
 Autentificare nouă
 Sigur doriți să eliminați contul #name#?
@@ -531,7 +531,7 @@ Verificarea actualizărilor a eșuat, reîncercați?
 Descărcarea actualizărilor a eșuat. Se reîncearcă...
 Colaborare
 Sari peste nivel
-Utilizați {0} note pentru a sări peste acest nivel de provocare?
+Utilizați {0} #Note-Icon# pentru a sări peste acest nivel de provocare?
 Nu sunt suficiente note. Aveți nevoie de cel puțin {0} pentru a sări.
 {0}z {1}h
 Se reînnoiește în: {0}
@@ -588,3 +588,221 @@ AVERTISMENT: FOTOSENSIBILITATE / CRIZE DE EPILEPSIE
 Clasament Steam
 Linie de ghidare
 Deblocare nivel
+Antialiasing nativ
+Calitate foarte ridicată
+Calitate
+Echilibrat
+Performanță
+Performanță foarte ridicată
+Mod de calitate FSR
+Claritate FSR
+Infernul
+Clasament global
+Clasamentul prietenilor
+Poziția mea
+Călătorie fără cusur
+Finalizează perfect un nivel pentru a debloca această medalie.\nFinalizează nivelul fără greșeli și fără linii de ghidare pentru a o transforma în aur.
+Ai câștigat medalia de argint!\nFinalizează nivelul fără greșeli și fără linii de ghidare pentru a o transforma în aur.
+Ai câștigat medalia de aur!\nContinuă să finalizezi niveluri fără greșeli pentru a-ți crește scorul în clasament.
+Clasamentul este gol.
+Detalii
+Ghidul medaliilor
+<b><size=50>Medalii</size></b>\nLa fiecare finalizare a unui nivel, primești o medalie în funcție de rezultat.
+Finalizează pentru prima dată un nivel perfect, cu linii de ghidare, pentru a câștiga o medalie de argint.
+Finalizează un nivel fără greșeli și fără linii de ghidare pentru a câștiga o medalie de aur.
+<b><size=50>Scor în clasament</size></b>\nFiecare medalie de aur adaugă 1 punct la scorul tău.\nUn scor mai mare înseamnă o poziție mai bună.
+Clasament
+„{0}”
+Călătorie fără cusur • Aur
+Călătorie fără cusur • Argint
+Medalie obținută:
+Avertisment de compatibilitate pentru ecran complet exclusiv
+Modul ecran complet exclusiv poate îmbunătăți performanța sau reduce latența comenzilor pe unele dispozitive, dar nu pe toate.\nÎn acest mod, trecerea la desktop sau la altă aplicație poate dura mai mult, iar ecranul se poate înnegri pentru scurt timp. La apariția anumitor dialoguri sau ferestre ale sistemului, jocul se poate minimiza temporar sau poate reveni la desktop. Acest lucru este normal la schimbarea modurilor de afișare.\n\nFolosești modul ecran complet exclusiv?
+Maximizat
+Avertisment de performanță FSR
+Dispozitivul nu îndeplinește cerințele recomandate pentru antialiasingul nativ FSR, ceea ce poate provoca sacadări.\n\nVrei să continui?
+
+Avertisment de performanță MSAA
+Dispozitivul nu îndeplinește cerințele recomandate pentru MSAA, ceea ce poate provoca sacadări.\n\nVrei să continui?
+Joc online
+Nu s-au putut obține datele contului Steam. Conectează-te în clientul Steam și încearcă din nou.
+Jocul online nu este disponibil în modul arcade.
+Jocul online este dezactivat în această versiune.
+Conectarea la Steam a eșuat. Încearcă din nou mai târziu.
+Camera nu a putut fi creată. Încearcă din nou mai târziu.
+Introdu un nume pentru cameră
+Operațiune eșuată
+Operațiune eșuată: {0}
+Se creează o cameră sau se intră într-o cameră. Așteaptă încheierea operațiunii.
+Ești deja într-o cameră
+Steam nu este pregătit (clientul nu rulează sau API-ul Steam nu este inițializat)
+Cod de invitație Steam invalid: {0}
+Crearea sălii Steam a eșuat: {0}
+Eroare de intrare/ieșire
+Crearea camerei a fost anulată
+Intrarea în cameră a fost anulată
+Operațiune anulată
+Intrarea în sala Steam a eșuat: {0}
+Meciul a început deja. Momentan nu poți intra în această cameră.
+Versiune incompatibilă a camerei: cameră={0}, versiunea ta={1}
+Steam nu este pregătit. Asigură-te că rulează clientul Steam și că API-ul Steam este inițializat.
+{0} a eșuat: nu există conexiune la Steam.
+Nu poți intra în camera prietenului tău. Verifică dacă invitația mai este valabilă.
+Creează o cameră
+Doar prieteni Steam
+Alege nivelul
+Cineva
+{0} a recomandat
+{0} a recomandat
+„{0}”
+Se așteaptă ca gazda să înceapă
+Marchează-te ca pregătit pe pagina camerei
+Gazda a ales un nivel
+„{0}” selectat
+Nivelul „{0}” nu a fost găsit. Nu poți intra.
+Se descarcă „{0}”…
+Descărcarea nivelului „{0}” a expirat. Nu poți intra în acest meci.
+Încărcarea nivelului a eșuat
+Se încarcă „{0}”…
+Nivel încărcat
+Nivelul nu este încă pregătit. Nu se poate începe.
+Nu se poate intra în nivel
+Încărcarea nivelului „{0}” a expirat. Nu poți intra în acest meci.
+a intrat în cameră
+a părăsit camera
+Un jucător
+Niciun nivel selectat
+Nivel selectat: {0}
+Cod de invitație: {0}
+Gazdă: {0}
+Cameră pentru prieteni Steam
+Versiunea jocului: {0}
+Necunoscută
+Jucători: {0}/{1}
+Pregătiți: {0}/{1}
+Nu există încă informații despre jucători
+Anulează pregătirea
+Pregătit
+Atenție: versiunea gazdei este {0}, a ta este {1}. Sincronizarea poate eșua.
+Atenție: numerele de compilare diferă (gazdă: {0}, tu: {1}). De obicei, jocul online funcționează în continuare.
+Toți sunt pregătiți. Începe în curând…
+Toți sunt pregătiți. Se așteaptă ca gazda să aleagă un nivel și să înceapă…
+Nu s-a putut deschide fereastra de invitații Steam. Copiază codul de invitație și trimite-l prietenilor.
+Cod de invitație copiat
+Nu ești conectat la o cameră Steam
+Conexiunea la camera Steam s-a întrerupt
+{0} ms
+—
+Profil
+Acest jucător nu are un profil accesibil.
+{0} (eu)
+Terminat
+{0}%
+—
+Se așteaptă ca ceilalți jucători să fie pregătiți
+Start
+Meciul începe la sfârșitul numărătorii inverse
+Rezultatele vor fi calculate la sfârșitul numărătorii inverse
+Pornește automat după reînviere
+Lista jucătorilor
+Alege nivelul
+Părăsește camera
+Invită prieteni
+Tu
+Gazdă
+Numele camerei (obligatoriu)
+Număr maxim de jucători
+Camera lui {0}
+Intră în cameră
+Introdu codul de invitație
+Introdu un cod de invitație
+Distribuie camera
+Copiază linkul
+Distribuie
+Intră în camera mea: {0}
+Linkul camerei a fost copiat
+Nu s-a putut crea un link de distribuire a camerei
+Neatribuit
+Conflict de butoane
+{0} este deja atribuit pentru {1}. Schimbi aceste atribuiri?
+Schimbă
+Acest buton este rezervat meniurilor. Alege alt buton.
+Acest buton este atribuit mai multor acțiuni. Alege alt buton.
+Controlul personajului, interacțiunea specială și pauza trebuie să aibă atribuiri valide.
+Atribuirea implicită intră în conflict cu altă acțiune. Modifică mai întâi acea atribuire.
+Controler deconectat. Jocul este în pauză. Reconectează-l, apoi alege Continuă.
+Controler deconectat. Meciul continuă. Reconectează-l sau folosește tastatura.
+Butonul de jos
+Butonul din dreapta
+Butonul din stânga
+Butonul de sus
+Butoane direcționale
+Direcțional sus
+Direcțional jos
+Direcțional stânga
+Direcțional dreapta
+Stick stâng
+Stick drept
+Apăsare stick stâng
+Apăsare stick drept
+Trăgaci stâng
+Trăgaci drept
+Selectare
+Navigare
+Fila precedentă
+Fila următoare
+Caută
+Intră în nivel
+Derulare
+Meniu
+Sus
+Jos
+Confirmare secundară
+Acțiune auxiliară
+Funcția 6
+Funcția 7
+Funcția 8
+Funcția 9
+Funcția 10
+Funcția 11
+Funcția 12
+Adaugă la favorite
+Lipește
+Șterge
+Aspecte / Decorațiuni
+Fila precedentă
+Fila următoare
+Șterge
+Caută
+Când folosești un controler, recomandăm activarea suprapunerii Steam Big Picture în joc și pornirea jocului din modul Big Picture pentru a folosi tastatura de pe ecran. Poți folosi și o tastatură fizică pentru a introduce text.
+Vibrații
+Părăsește nivelul
+Elimină eticheta
+Rotește medalia
+Conținut nou
+Scalarea interfeței
+en
+Salvează în Poze
+Exportă imaginea
+Cursor dinamic
+Dimensiunea cursorului
+Mod de latență
+Auto
+Latență redusă
+Prioritate fluidității
+Ajustează modul de randare al jocului. „Latență redusă” poate îmbunătăți viteza de răspuns, dar poate provoca mici sacadări. „Prioritate fluidității” mărește întârzierea afișării pentru o imagine mai fluidă.
+Meniu de depanare
+Test de vibrații
+Ce salvare vrei să păstrezi?
+Jocul va folosi întreaga salvare aleasă și o va sincroniza cu Steam Cloud.
+Salvare locală
+Alegerea a fost salvată. Repornește jocul pentru a încărca această salvare.
+Niveluri finalizate: {0}
+Salvare în cloud
+Lista nivelurilor
+Actualizare disponibilă
+Este disponibilă o nouă versiune a jocului. Actualizează jocul din clientul Steam și încearcă din nou.
+Ieși și actualizează pe Steam
+Ieși din joc
+Natura
+Sleepwalking

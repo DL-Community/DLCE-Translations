@@ -90,7 +90,7 @@ Disponible dans {0}
 Équipé
 Équiper
 Résurrections Gratuites : {0}/{1}
-Voulez-vous dépenser {0} étoiles pour débloquer temporairement la ligne de guidage ?
+Voulez-vous dépenser {0} #Coin-Icon# pour débloquer temporairement la ligne de guidage ?
 Impossible de récupérer les étoiles gratuites quotidiennes : échec de la vérification de l'heure.
 Paramètres Avancés
 Ce paramètre ne s'applique qu'au niveau actuel et permet un réglage individuel pour chaque niveau en fonction du décalage musical global.\n\n<b>Décalage Réel = Décalage du Niveau + Décalage Global</b>
@@ -531,7 +531,7 @@ Le Refuge Oublié
 Échec du téléchargement des mises à jour. Nouvelle tentative…
 Collaboration
 Passer le Niveau
-Utiliser {0} notes pour passer ce niveau du défi ?
+Utiliser {0} #Note-Icon# pour passer ce niveau du défi ?
 Pas assez de notes. Il en faut au moins {0} pour passer.
 {0}j {1}h
 Actualisation dans : {0}
@@ -588,3 +588,221 @@ AVERTISSEMENT : CRISES D'ÉPILEPSIE / PHOTOSENSIBILITÉ
 Classement Steam
 Ligne de Guidage
 Déblocage de Niveau
+AA natif
+Ultra qualité
+Qualité
+Équilibré
+Performances
+Ultra performances
+Mode de qualité FSR
+Netteté FSR
+L’Enfer
+Classement mondial
+Classement des amis
+Mon classement
+Parcours sans faute
+Terminez parfaitement le niveau pour débloquer cette médaille.\nRéussissez un sans-faute sans ligne de guidage pour la convertir en or.
+Médaille d’argent obtenue !\nRéussissez un sans-faute sans ligne de guidage pour la convertir en or.
+Médaille d’or obtenue !\nContinuez les sans-faute pour augmenter votre score au classement.
+Le classement est vide
+Détails
+Guide des médailles
+<b><size=50>Médailles</size></b>\nAprès chaque niveau, vous recevez une médaille selon votre résultat.
+Réussissez votre premier niveau parfait avec la ligne de guidage pour obtenir une médaille d’argent.
+Réussissez un sans-faute sans ligne de guidage pour obtenir une médaille d’or.
+<b><size=50>Score du classement</size></b>\nChaque médaille d’or ajoute 1 point à votre score.\nPlus le score est élevé, meilleur est le classement.
+Rangs
+« {0} »
+Parcours sans faute • Gold
+Parcours sans faute • Silver
+Médaille obtenue :
+Avertissement de compatibilité : plein écran exclusif
+Le mode plein écran exclusif peut améliorer les performances du jeu ou réduire la latence des commandes sur certains appareils, mais ces avantages ne sont pas garantis sur tous les appareils.\nDans ce mode, le passage au bureau ou à une autre application peut prendre plus de temps et s'accompagner d'un bref écran noir. Lorsque certaines boîtes de dialogue ou fenêtres système s'affichent, le jeu peut se réduire temporairement ou revenir au bureau. Il s'agit d'un comportement normal lors d'un changement de mode d'affichage.\n\nVoulez-vous utiliser le mode plein écran exclusif ?
+Agrandie
+Avertissement concernant les performances de FSR
+La configuration de votre appareil ne répond pas aux recommandations pour le mode « AA natif » de FSR. Le jeu risque de présenter des saccades.\n\nVoulez-vous continuer ?
+
+Avertissement concernant les performances de MSAA
+La configuration de votre appareil ne répond pas aux recommandations pour MSAA. Le jeu risque de présenter des saccades.\n\nVoulez-vous continuer ?
+Jeu en ligne
+Impossible de récupérer les informations du compte Steam. Connectez-vous au client Steam, puis réessayez.
+Le jeu en ligne est indisponible en mode arcade.
+Le jeu en ligne est désactivé dans cette version.
+Impossible de se connecter à Steam. Réessayez plus tard.
+Impossible de créer le salon. Réessayez plus tard.
+Saisissez un nom de salon
+Échec de l'opération
+Échec de l'opération : {0}
+Création ou accès à un salon en cours. Veuillez patienter.
+Vous êtes déjà dans un salon
+Steam n'est pas prêt (client fermé ou API Steam non initialisée)
+Code d'invitation Steam invalide : {0}
+Échec de création du salon Steam : {0}
+Erreur d'entrée/sortie
+Création du salon annulée
+Accès au salon annulé
+Opération annulée
+Échec de l'accès au salon Steam : {0}
+La partie a déjà commencé. Impossible de rejoindre ce salon pour le moment.
+Version du salon incompatible : salon={0}, votre version={1}
+Steam n'est pas prêt. Vérifiez que le client Steam est lancé et que l'API Steam est initialisée.
+Échec de {0} : aucune connexion à Steam.
+Impossible de rejoindre le salon de votre ami. Vérifiez que l'invitation est toujours valide.
+Créer un salon
+Amis Steam uniquement
+Choisir un niveau
+Quelqu'un
+{0} recommande
+{0} recommande
+« {0} »
+En attente du lancement par l'hôte
+Indiquez que vous êtes prêt dans le salon
+L'hôte a choisi un niveau
+« {0} » sélectionné
+Niveau « {0} » introuvable. Impossible de rejoindre la partie.
+Téléchargement de « {0} »…
+Délai de téléchargement de « {0} » dépassé. Impossible de rejoindre cette partie.
+Échec du chargement du niveau
+Chargement de « {0} »…
+Niveau chargé
+Le niveau n'est pas prêt. Impossible de commencer.
+Impossible d'accéder au niveau
+Délai de chargement de « {0} » dépassé. Impossible de rejoindre cette partie.
+a rejoint le salon
+a quitté le salon
+Un joueur
+Aucun niveau sélectionné
+Niveau sélectionné : {0}
+Code d'invitation : {0}
+Hôte : {0}
+Salon d'amis Steam
+Version du jeu : {0}
+Inconnue
+Joueurs : {0}/{1}
+Prêts : {0}/{1}
+Aucune information sur les joueurs
+Annuler la préparation
+Prêt
+Attention : version de l'hôte : {0}, votre version : {1}. La synchronisation pourrait échouer.
+Attention : les numéros de build diffèrent (hôte : {0}, vous : {1}). Cela n'empêche généralement pas le jeu en ligne.
+Tout le monde est prêt. Début imminent…
+Tout le monde est prêt. L'hôte doit choisir un niveau et lancer la partie…
+Impossible d'ouvrir les invitations d'amis Steam. Copiez le code d'invitation et envoyez-le à vos amis.
+Code d'invitation copié
+Aucune connexion à un salon Steam
+Connexion au salon Steam perdue
+{0} ms
+—
+Profil
+Ce joueur n'a pas de profil accessible.
+{0} (moi)
+Terminé
+{0}%
+—
+En attente des autres joueurs
+Partez
+La partie commence à la fin du compte à rebours
+Les résultats seront calculés à la fin du compte à rebours
+Démarrage automatique après la réanimation
+Liste des joueurs
+Choisir un niveau
+Quitter le salon
+Inviter des amis
+Vous
+Hôte
+Nom du salon (obligatoire)
+Nombre maximal de joueurs
+Salon de {0}
+Rejoindre un salon
+Saisissez un code d'invitation
+Veuillez saisir un code d'invitation
+Partager le salon
+Copier le lien
+Partager
+Rejoignez mon salon : {0}
+Lien du salon copié
+Impossible de créer un lien de partage du salon
+Non attribué
+Conflit de commandes
+{0} est déjà attribué à « {1} ». Permuter ces commandes ?
+Permuter
+Cette touche est réservée aux menus. Choisissez-en une autre.
+Cette touche est attribuée à plusieurs actions. Choisissez-en une autre.
+Le contrôle du personnage, l’interaction spéciale et la pause doivent garder une commande valide.
+La commande par défaut entre en conflit avec une autre action. Modifiez d’abord cette commande.
+Manette déconnectée. Le jeu est en pause. Reconnectez-la, puis choisissez Reprendre.
+Manette déconnectée. La partie continue. Reconnectez-la ou utilisez le clavier.
+Bouton du bas
+Bouton de droite
+Bouton de gauche
+Bouton du haut
+Croix directionnelle
+Croix vers le haut
+Croix vers le bas
+Croix vers la gauche
+Croix vers la droite
+Stick gauche
+Stick droit
+Appui sur le stick gauche
+Appui sur le stick droit
+Gâchette gauche
+Gâchette droite
+Sélection
+Naviguer
+Onglet précédent
+Onglet suivant
+Rechercher
+Entrer dans le niveau
+Faire défiler
+Menu
+Haut
+Bas
+Confirmation secondaire
+Action auxiliaire
+Fonction 6
+Fonction 7
+Fonction 8
+Fonction 9
+Fonction 10
+Fonction 11
+Fonction 12
+Ajouter aux favoris
+Coller
+Effacer
+Apparences / Décorations
+Onglet précédent
+Onglet suivant
+Effacer
+Rechercher
+Avec une manette, nous recommandons d’activer l’overlay en jeu Steam Big Picture et de lancer le jeu depuis le mode Big Picture pour utiliser le clavier à l’écran. Vous pouvez aussi utiliser un clavier physique pour saisir du texte.
+Vibrations
+Quitter le niveau
+Retirer le filtre
+Faire tourner la médaille
+Nouveau contenu
+Échelle de l'interface
+en
+Enregistrer dans Photos
+Exporter l’image
+Curseur dynamique
+Taille du curseur
+Mode de latence
+Auto
+Faible latence
+Priorité à la fluidité
+Ajuste le rendu du jeu. « Faible latence » peut améliorer la réactivité, mais risque de provoquer de légères saccades. « Priorité à la fluidité » augmente le délai d’affichage pour un rendu plus fluide.
+Menu de débogage
+Test des vibrations
+Quelle sauvegarde voulez-vous garder ?
+Le jeu utilisera toute la sauvegarde choisie et la synchronisera avec Steam Cloud.
+Sauvegarde locale
+Votre choix a été enregistré. Redémarrez le jeu pour charger cette sauvegarde.
+Niveaux terminés : {0}
+Sauvegarde dans le cloud
+Liste des niveaux
+Mise à jour disponible
+Une nouvelle version du jeu est disponible. Veuillez mettre le jeu à jour via le client Steam puis réessayer.
+Quitter et mettre à jour sur Steam
+Quitter le jeu
+La Nature
+Sleepwalking

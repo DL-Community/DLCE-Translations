@@ -90,7 +90,7 @@ Disponible en {0}
 Equipado
 Equipar
 Reanimaciones Gratuitas: {0}/{1}
-¿Quieres gastar {0} estrellas para desbloquear temporalmente la línea guía?
+¿Quieres gastar {0} #Coin-Icon# para desbloquear temporalmente la línea guía?
 No se han podido reclamar las estrellas gratis diarias: ha fallado la verificación de la hora.
 Ajustes Avanzados
 Este ajuste solo se aplica al nivel actual y permite modificar cada nivel por separado según el retraso global de la música.\n\n<b>Retraso real = Retraso del nivel + Retraso global</b>
@@ -531,7 +531,7 @@ No se ha podido comprobar si hay actualizaciones. ¿Reintentar?
 No se han podido descargar las actualizaciones. Reintentando…
 Colaboración
 Saltar Nivel
-¿Usar {0} notas para saltarte este nivel del desafío?
+¿Usar {0} #Note-Icon# para saltarte este nivel del desafío?
 No tienes suficientes notas. Necesitas al menos {0} para saltarlo.
 {0}d {1}h
 Se renueva en: {0}
@@ -588,3 +588,221 @@ ADVERTENCIA: FOTOSENSIBILIDAD Y CRISIS EPILÉPTICAS
 Clasificación de Steam
 Línea Guía
 Desbloqueo De Nivel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Atrás
+Cancelar
+
+Siguiente nivel
+Menu principal
+Iniciar nivel
+Salir del juego
+Nivel anterior
+Pagina anterior
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sin asignar
+Conflicto de botones
+{0} ya está asignado a {1}. ¿Intercambiar estas asignaciones?
+Intercambiar
+Este botón está reservado para los menús. Elige otro botón.
+Este botón está asignado a varias acciones. Elige otro botón.
+El control del personaje, la interacción especial y la pausa deben conservar una asignación válida.
+La asignación predeterminada entra en conflicto con otra acción. Cambia primero esa asignación.
+Mando desconectado. El juego está en pausa. Vuelve a conectarlo y elige Continuar.
+Mando desconectado. La partida continúa. Vuelve a conectarlo o usa el teclado.
+Botón inferior
+Botón derecho
+Botón izquierdo
+Botón superior
+Cruceta
+Cruceta arriba
+Cruceta abajo
+Cruceta izquierda
+Cruceta derecha
+Palanca izquierda
+Palanca derecha
+Pulsar palanca izquierda
+Pulsar palanca derecha
+Gatillo izquierdo
+Gatillo derecho
+Seleccionar
+Navegar
+Pestaña anterior
+Pestaña siguiente
+Buscar
+Entrar al nivel
+Desplazar
+Menú
+Arriba
+Abajo
+Confirmación secundaria
+Acción auxiliar
+Función 6
+Función 7
+Función 8
+Función 9
+Función 10
+Función 11
+Función 12
+LevelList.Favorite
+RedeemCode.Paste
+RedeemCode.Clear
+CharactersBar.HeadIcon
+
+
+LevelList.Search.Clear
+LevelList.Search.Submit
+Al usar un mando, recomendamos activar la interfaz superpuesta de Steam Big Picture dentro del juego e iniciar el juego desde el modo Big Picture para usar el teclado en pantalla. También puedes usar un teclado físico para escribir.
+
+
+
+
+
+
+en
+Guardar en Fotos
+Exportar imagen
+Cursor dinámico
+Tamaño del cursor
+Modo de latencia
+Automático
+Baja latencia
+Priorizar fluidez
+Ajusta cómo se renderiza el juego. «Baja latencia» puede mejorar la respuesta, pero puede provocar pequeños tirones. «Priorizar fluidez» aumenta el retardo de visualización para ofrecer una imagen más fluida.
+Menú de depuración
+Prueba de vibración
+¿Qué partida quieres conservar?
+El juego usará todos los datos de la partida elegida y los sincronizará con Steam Cloud.
+Partida local
+Se ha guardado tu elección. Reinicia el juego para cargar esta partida.
+Niveles completados: {0}
+Partida en la nube
+Lista de niveles
+Actualización disponible
+Hay una nueva versión del juego disponible. Actualiza el juego desde el cliente de Steam e inténtalo de nuevo.
+Salir y actualizar en Steam
+Salir del juego
+La Naturaleza
+Sleepwalking

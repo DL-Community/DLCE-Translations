@@ -82,7 +82,7 @@ I/O huǎnchōngqǖ dàxiǎo
 yīnpín shūchū yánchí
 chùkòng xiǎngyìng yánchí
 
-tuóluóyí xiàoguǒ
+tuóluóyí gōngnéng
 Game Center
 lǐngqǔ
 měirì miǎnfèi bǎoshí
@@ -299,7 +299,7 @@ jīnglíng
 Ruì shǔ
 xīn guānqiǎ zhèngzài xiàzài
 qǐng bǎochí wǎngluò chàngtōng
-jiànwèi zhǐshìqì
+jiàn pán àn niǔ tí shì
 guānqiǎ xiàzài shībài
 qīngchú huǎncún
 guānqiǎ jí yīnyuè děng yǐ xiàzài de huǎncún wénjiàn jiāng bèi qīngchú, shìfǒu jìxù?
@@ -446,7 +446,7 @@ wánchéng
 
 
 
-https://dlce.fengyan.ip-ddns.com/#/legal/open-source
+https://dl-community.github.io/Docs/#/legal/open-source
 
 
 
@@ -587,4 +587,222 @@ Xià Yi Yè
 
 
 yǐndǎo xiàn
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+dúzhàn quánpíng jiānróngxìng jǐnggào
+dúzhàn quánpíng kěnéng zài bùfen shèbèi shàng gǎishàn yóuxì xìngnéng huò jiàngdī shūrù yánchí, dàn bìngfēi suǒyǒu shèbèi dōu néng huòdé tíshēng.\nzài cǐ móshì xià, qiēhuàn dào zhuōmiàn huò qítā yìngyòng kěnéng xūyào gèng cháng shíjiān, bìng bànsuí duǎnzàn hēipíng. xiǎnshì bùfen xìtǒng duìhuàkuàng huò qítā xìtǒng chuāngkǒu shí, yóuxì yě kěnéng zànshí zuìxiǎohuà huò fǎnhuí zhuōmiàn, shǔyú zhèngcháng de xiǎnshì móshì qiēhuàn xiànxiàng.\n\nshìfǒu shǐyòng dúzhàn quánpíng móshì?
+zuìdàhuà
+FSR xìngnéng jǐnggào
+dāngqián shèbèi bù mǎnzú dāngqián FSR yuánshēng AA de tuījiàn pèizhì, kěnéng dǎozhì yóuxì kǎdùn.\n\nshìfǒu quèrèn jìxù?
+
+MSAA xìngnéng jǐnggào
+dāngqián shèbèi bù mǎnzú dāngqián MSAA de tuījiàn pèizhì, kěnéng dǎozhì yóuxì kǎdùn.\n\nshìfǒu quèrèn jìxù?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+wèi bǎng dìng
+àn jiàn chōng tū
+{0} yǐ yòng yú {1}。yào jiāo huàn zhè liǎng gè bǎng dìng ma？
+jiāo huàn
+cǐ àn jiàn yòng yú gù dìng cài dān cāo zuò，qǐng xuǎn zé qí tā àn jiàn。
+cǐ àn jiàn yǐ bǎng dìng duō gè cāo zuò，qǐng xuǎn zé qí tā àn jiàn。
+jué sè kòng zhì、guān qiǎ tè shū jiāo hù hé zàn tíng yóu xì dōu bì xū bǎo liú yǒu xiào bǎng dìng。
+mò rèn àn jiàn yǔ qí tā yóu xì cāo zuò chōng tū，qǐng xiān tiáo zhěng duì yìng àn jiàn。
+shǒu bǐng yǐ duàn kāi，yóu xì yǐ zàn tíng。chóng xīn lián jiē hòu xuǎn zé jì xù。
+shǒu bǐng yǐ duàn kāi，bǐ sài réng zài jì xù。kě chóng xīn lián jiē shǒu bǐng huò shǐ yòng jiàn pán jiē guǎn。
+xià fāng miàn jiàn
+yòu cè miàn jiàn
+zuǒ cè miàn jiàn
+shàng fāng miàn jiàn
+shí zì jiàn
+shí zì jiàn shàng
+shí zì jiàn xià
+shí zì jiàn zuǒ
+shí zì jiàn yòu
+zuǒ yáo gǎn
+yòu yáo gǎn
+zuǒ yáo gǎn àn xià
+yòu yáo gǎn àn xià
+zuǒ bān jī
+yòu bān jī
+xuǎn zé jiàn
+dǎo háng
+shàng yī yè qiān
+xià yī yè qiān
+sōu suǒ
+jìn rù guān qiǎ
+gǔn dòng
+cài dān
+shàng
+xià
+èr jí què rèn
+fǔ zhù cāo zuò
+gōng néng 6
+gōng néng 7
+gōng néng 8
+gōng néng 9
+gōng néng 10
+gōng néng 11
+gōng néng 12
+LevelList.Favorite
+RedeemCode.Paste
+RedeemCode.Clear
+CharactersBar.HeadIcon
+
+
+LevelList.Search.Clear
+LevelList.Search.Submit
+shǒu bǐng mó shì xià tuī jiàn qǐ yòng Steam dà píng mù yóu xì nèi dié jiā jiè miàn，bìng cóng dà píng mù mó shì qǐ dòng yóu xì，yǐ biàn qǐ yòng píng mù xū nǐ jiàn pán；yě kě yǐ zhí jiē shǐ yòng shí tǐ jiàn pán shū rù。
+
+
+
+
+
+
+zh
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+guānqiǎ lièbiǎo
+bǎnběn gēngxīn
+yóuxì xīnbǎnběn yǐ tuīchū, jiànyì qiánwǎng Steam kèhùduān gēngxīn yóuxì hòu chóngshì.
+tuìchū bìng qiánwǎng Steam gēngxīn
+tuìchū yóuxì
+
 

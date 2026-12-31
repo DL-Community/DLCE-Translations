@@ -31,7 +31,7 @@ Low
 Medium
 High
 Ultra
-Max
+Extreme
 Anti-Aliasing
 Sound
 VSync
@@ -82,7 +82,7 @@ I/O Buffer Size
 Audio Output Latency
 Touch Input Latency
 BETA BUILD ##UID# DO NOT LEAK
-Gyroscope Effects
+Gyroscope Function
 Game Center
 Claim
 Daily Free Stars
@@ -90,7 +90,7 @@ Claimable after {0}
 Equipped
 Equip
 Free Revivals: {0}/{1}
-Do you want to spend {0} stars to unlock the guidance line temporarily?
+Do you want to spend {0} #Coin-Icon# to unlock the guidance line temporarily?
 Unable to claim daily free stars, time verification failed.
 Advanced Settings
 This setting only applies to the current level, allowing individual adjustments for each level based on global music delay.\n\n<b>Actual Delay = Level Delay + Global Delay</b>
@@ -139,7 +139,7 @@ Settings
 Skin
 Left
 Right
-Confirm
+Select
 Restart
 Achievements
 Backspace
@@ -299,7 +299,7 @@ Sprite
 Rat
 New level is downloading
 Please stay connected to the internet
-Input HUD
+Keyboard Button Hints
 Failed to download level
 Clear Cache
 Caches such as level & music data downloaded will be cleared, continue clearing?
@@ -435,7 +435,7 @@ Welcome, {0}!
 Login successful
 Please enter email
 Please enter password
-By logging in, you agree to the <b><color=#3d6ec0>DLRS GAS Terms of Service</color></b>
+By logging in, you agree to the <b>DLRS GAS Terms of Service</b>
 Recent Account
 New Login
 Are you sure you want to remove account #name#?
@@ -446,7 +446,7 @@ Failed to load player data
 Logout
 Are you sure you want to log out of  #USERNAME#?
 Open Source Libraries
-https://dlce.fengyan.ip-ddns.com/#/en/legal/open-source
+https://dl-community.github.io/Docs/#/en/legal/open-source
 Statistics
 Completed
 Diamonds
@@ -469,7 +469,7 @@ Multisample AA (#SHORT#)
 Fast Approximate AA (#SHORT#)
 Temporal AA (#SHORT#)
 Subpixel Morphological AA (#SHORT#)
-AMD FidelityFX™ Super Resolution (#SHORT#)
+#SHORT#
 Planet
 Star
 Go to #LEVELNAME#
@@ -531,7 +531,7 @@ Failed to check for update, retry?
 Updates download failed. Retrying…
 Collab
 Skip Level
-Use {0} Notes to skip this challenge level?
+Use {0} #Note-Icon# to skip this challenge level?
 Not enough Notes. Need at least {0} to skip.
 {0}d {1}h
 Refreshes in: {0}
@@ -585,6 +585,224 @@ Practice Mode
 Practice Mode
 WARNING: PHOTOSENSITIVITY/EPILEPSY SEIZURES
 <b>READ THIS NOTICE BEFORE PLAYING</b>\n\nA very small percentage of people may experience epileptic seizures or blackouts when exposed to certain kinds of flashing lights or light patterns. These persons, or even people who have no history of seizures or epilepsy, may experience epileptic symptoms or seizures while playing video games.\n\nIf you or any of your relatives has an epileptic condition or has had seizures of any kind, consult your physician before playing any video game.\n\nIMMEDIATELY DISCONTINUE use and consult a physician if you or your child experience any of the following symptoms: dizziness, altered vision, eye or muscle twitching, involuntary movements, loss of awareness, disorientation, or convulsions. Parents should watch for or ask their children about the above symptoms.\n\nYou may reduce risk of photosensitive epileptic seizures by taking the following precautions: sit farther from the screen, use a smaller screen, play in a well-lit room, do not play when you are drowsy or fatigued.
-Steam Leaderboard
+Leaderboard
 Guidance Line
 Level Unlock
+Native AA
+Ultra Quality
+Quality
+Balanced
+Performance
+Ultra Performance
+FSR Quality Mode
+FSR Sharpness
+The Inferno
+Global Ranking
+Friends Ranking
+My Rank
+Flawless Journey
+Achieve a perfect clear to unlock this medal.\nClear the level flawlessly without guidance lines to upgrade it to gold.
+Silver medal earned!\nClear the level flawlessly without guidance lines to upgrade it to gold.
+Gold medal earned!\nKeep completing flawless clears to increase your leaderboard score.
+The leaderboard is empty.
+Details
+Medal Guide
+<b><size=50>Medals</size></b>\nAfter each clear, you receive a medal based on your result.
+Achieve your first perfect clear with guidance lines to earn a silver medal.
+Complete a flawless clear without guidance lines to earn a gold medal.
+<b><size=50>Leaderboard Score</size></b>\nEach gold medal adds 1 point to your leaderboard score.\nHigher scores earn higher ranks.
+Ranks
+"{0}"
+Flawless Journey • Gold
+Flawless Journey • Silver
+Medal acquired:
+Exclusive Fullscreen Compatibility Warning
+Exclusive fullscreen may improve game performance or reduce input latency on some devices, but not all devices will benefit.\nIn this mode, switching to the desktop or another app may take longer and cause the screen to briefly go black. When certain system dialogs or other system windows appear, the game may temporarily minimize or switch back to the desktop. This is normal when switching display modes.\n\nUse exclusive fullscreen mode?
+Maximized
+FSR Performance Warning
+Your device does not meet the recommended system requirements for FSR Native AA, which may cause the game to stutter.\n\nDo you want to continue?
+Dancing Line Community Edition
+MSAA Performance Warning
+Your device does not meet the recommended system requirements for MSAA, which may cause the game to stutter.\n\nDo you want to continue?
+Online Play
+Unable to get your Steam account details. Make sure you are signed in to the Steam client, then try again.
+Online play is unavailable in arcade mode.
+Online play is disabled in this build.
+Unable to connect to Steam. Please try again later.
+Unable to create the room. Please try again later.
+Please enter a room name
+Operation failed
+Operation failed: {0}
+Creating or joining a room. Please wait for the current operation to finish.
+You are already in a room
+Steam is not ready (the client is not running or the Steam API is not initialized)
+Invalid Steam room invite code: {0}
+Failed to create Steam lobby: {0}
+I/O error
+Room creation cancelled
+Room join cancelled
+Operation cancelled
+Failed to join Steam lobby: {0}
+The match has already started. You cannot join this room right now.
+Incompatible room version: room={0}, yours={1}
+Steam is not ready. Make sure the Steam client is running and the Steam API is initialized.
+{0} failed: not connected to Steam.
+Unable to join your friend's room. Make sure the invitation is still valid.
+Create Room
+Steam friends only
+Select Level
+Someone
+{0} recommended
+{0} recommended
+"{0}"
+Waiting for the host to start
+Ready up on the room page
+The host selected a level
+Selected "{0}"
+Level "{0}" not found. Unable to join.
+Downloading "{0}"…
+Download of "{0}" timed out. Unable to join this match.
+Failed to load level
+Loading "{0}"…
+Level loaded
+The level is not ready. Unable to start.
+Unable to Enter Level
+Loading "{0}" timed out. Unable to join this match.
+joined the room
+left the room
+A player
+No level selected
+Selected level: {0}
+Invite code: {0}
+Host: {0}
+Steam friends room
+Game version: {0}
+Unknown
+Players: {0}/{1}
+Ready: {0}/{1}
+No player information yet
+Cancel Ready
+Ready
+Warning: the host's version is {0}, yours is {1}. Synchronization may fail.
+Warning: build numbers differ (host: {0}, yours: {1}). Online play should usually still work.
+Everyone is ready. Starting soon…
+Everyone is ready. Waiting for the host to select a level and start…
+Unable to open Steam's friend invitation window. Copy the invite code and send it to your friends.
+Invite code copied
+Not connected to a Steam room
+Disconnected from the Steam room
+{0} ms
+—
+Profile
+This player has no accessible profile.
+{0} (me)
+Finished
+{0}%
+—
+Waiting for other players to get ready
+Go
+The match starts when the countdown ends
+The match results will be calculated when the countdown ends
+Automatically starts after revival
+Player List
+Select Level
+Leave Room
+Invite Friends
+You
+Host
+Room name (required)
+Maximum Players
+{0}'s Room
+Join Room
+Enter invite code
+Please enter an invite code
+Share Room
+Copy Link
+Share
+Join my room: {0}
+Room link copied
+Unable to create a room share link
+Unbound
+Control conflict
+{0} is already assigned to {1}. Swap these bindings?
+Swap
+This control is reserved for menu actions. Choose another control.
+This control is assigned to multiple actions. Choose another control.
+Character control, special interaction and pause must each keep a valid binding.
+The default binding conflicts with another gameplay action. Change that binding first.
+Controller disconnected. The game is paused. Reconnect, then choose Resume.
+Controller disconnected. The match continues. Reconnect or use the keyboard.
+South button
+East button
+West button
+North button
+D-pad
+D-pad up
+D-pad down
+D-pad left
+D-pad right
+Left stick
+Right stick
+Left stick press
+Right stick press
+Left trigger
+Right trigger
+Select
+Navigate
+Previous tab
+Next tab
+Search
+Enter level
+Scroll
+Menu
+Up
+Down
+Secondary confirm
+Auxiliary action
+Function 6
+Function 7
+Function 8
+Function 9
+Function 10
+Function 11
+Function 12
+Favorite
+Paste
+Clear
+Skins / Decorations
+Previous tab
+Next tab
+Clear
+Search
+When using a controller, we recommend enabling the Steam Big Picture in-game overlay and launching the game from Big Picture mode to use the on-screen keyboard. You can also use a physical keyboard to type.
+Vibration Function
+Quit Level
+Remove Tag
+Rotate Medal
+New Content
+UI Scaling
+en
+Save to Photos
+Export Image
+Dynamic Cursor
+Cursor Size
+Latency Mode
+Auto
+Low Latency
+Prioritize Smoothness
+Adjusts how the game renders frames. “Low Latency” can improve responsiveness but may cause slight stuttering. “Prioritize Smoothness” increases display latency for smoother rendering.
+Debug menu
+Vibration test
+Which save do you want to keep?
+The game will use the entire save you choose and sync it to Steam Cloud.
+Local save
+Your choice has been saved. Restart the game to load it.
+Levels cleared: {0}
+Cloud save
+Level List
+Update Available
+A new version of the game is available. Please update the game in the Steam client and try again.
+Quit and Update on Steam
+Quit Game
+The Nature
+Sleepwalking

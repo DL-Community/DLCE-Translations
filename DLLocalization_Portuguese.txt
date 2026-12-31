@@ -1,4 +1,4 @@
-﻿Português (Brasil)
+Português (Brasil)
 English
 
 Dancing Line
@@ -82,7 +82,7 @@ Tamanho do Buffer de E/S
 Latência da Saída de Áudio
 Latência da Entrada por Toque
 VERSÃO BETA ##UID# NÃO DIVULGUE
-Efeitos de Giroscópio
+Função do giroscópio
 Game Center
 Resgatar
 Estrelas Grátis Diárias
@@ -90,7 +90,7 @@ Disponível para resgate após {0}
 Equipado
 Equipar
 Ressurreições grátis: {0}/{1}
-Deseja gastar {0} estrelas para desbloquear temporariamente a linha-guia?
+Deseja gastar {0} #Coin-Icon# para desbloquear temporariamente a linha-guia?
 Não foi possível resgatar as estrelas grátis diárias: falha na verificação do horário.
 Configurações Avançadas
 Esta configuração se aplica apenas ao nível atual, permitindo ajustes individuais para cada nível com base no atraso global da música.\n\n<b>Atraso real = Atraso do nível + Atraso global</b>
@@ -139,7 +139,7 @@ Configurações
 Aparência
 Esquerda
 Direita
-Confirmar
+Selecionar
 Reiniciar
 Conquistas
 Backspace
@@ -435,7 +435,7 @@ Boas-vindas, {0}!
 Login realizado com sucesso
 Digite o e-mail
 Digite a senha
-Ao entrar, você concorda com os <b><color=#3d6ec0>Termos de Serviço do DLRS GAS</color></b>
+Ao entrar, você concorda com os <b>Termos de Serviço do DLRS GAS</b>
 Conta Recente
 Novo Login
 Tem certeza de que deseja remover a conta #name#?
@@ -531,7 +531,7 @@ Falha ao verificar atualizações. Tentar novamente?
 Falha ao baixar as atualizações. Tentando novamente…
 Colaboração
 Pular Nível
-Usar {0} notas para pular este nível do desafio?
+Usar {0} #Note-Icon# para pular este nível do desafio?
 Notas insuficientes. São necessárias pelo menos {0} para pular.
 {0}d {1}h
 Atualiza em: {0}
@@ -588,3 +588,221 @@ AVISO: FOTOSSENSIBILIDADE/CRISES EPILÉPTICAS
 Classificação da Steam
 Linha-guia
 Desbloquear Nível
+AA Nativo
+Qualidade Ultra
+Qualidade
+Equilibrado
+Desempenho
+Desempenho Ultra
+Modo de Qualidade FSR
+Nitidez FSR
+O Inferno
+Classificação Global
+Classificação de Amigos
+Minha Classificação
+Jornada Impecável
+Conclua uma fase perfeitamente para desbloquear a medalha.\nConclua-a sem falhas e sem a linha-guia para aprimorar a medalha para ouro.
+Medalha de prata obtida!\nConclua a fase sem falhas e sem a linha-guia para aprimorar a medalha para ouro.
+Medalha de ouro obtida!\nContinue concluindo fases sem falhas para aumentar sua pontuação.
+A classificação está vazia
+Detalhes
+Guia de Medalhas
+<b><size=50>Medalhas</size></b>\nApós cada fase, você recebe uma medalha de acordo com o resultado.
+Conclua a fase perfeitamente pela primeira vez com a linha-guia para obter uma medalha de prata.
+Conclua a fase sem falhas e sem a linha-guia para obter uma medalha de ouro.
+<b><size=50>Pontuação da Classificação</size></b>\nCada medalha de ouro adiciona 1 ponto.\nQuanto maior a pontuação, melhor a classificação.
+Ranque
+
+Jornada Impecável • Gold
+Jornada Impecável • Silver
+Medalha obtida:
+Aviso de compatibilidade do modo de tela cheia exclusiva
+O modo de tela cheia exclusiva pode melhorar o desempenho do jogo ou reduzir a latência de entrada em alguns dispositivos, mas nem todos terão esses benefícios.\nNeste modo, alternar para a área de trabalho ou outro aplicativo pode demorar mais e deixar a tela preta por um breve momento. Quando determinadas caixas de diálogo ou outras janelas do sistema aparecem, o jogo pode ser minimizado temporariamente ou retornar à área de trabalho. Isso é normal durante a mudança do modo de exibição.\n\nDeseja usar o modo de tela cheia exclusiva?
+Maximizado
+Aviso de desempenho do FSR
+Seu dispositivo não atende aos requisitos recomendados para o modo AA Nativo do FSR, o que pode causar engasgos no jogo.\n\nDeseja continuar?
+
+Aviso de desempenho do MSAA
+Seu dispositivo não atende aos requisitos recomendados para o MSAA, o que pode causar engasgos no jogo.\n\nDeseja continuar?
+Jogo online
+Não foi possível obter os dados da conta Steam. Entre no cliente Steam e tente novamente.
+O jogo online não está disponível no modo arcade.
+O jogo online está desativado nesta versão.
+Não foi possível conectar ao Steam. Tente novamente mais tarde.
+Não foi possível criar a sala. Tente novamente mais tarde.
+Digite um nome para a sala
+Falha na operação
+Falha na operação: {0}
+Criando ou entrando em uma sala. Aguarde a conclusão da operação atual.
+Você já está em uma sala
+O Steam não está pronto (cliente fechado ou API Steam não inicializada)
+Código de convite da sala Steam inválido: {0}
+Falha ao criar o lobby Steam: {0}
+Erro de entrada/saída
+Criação da sala cancelada
+Entrada na sala cancelada
+Operação cancelada
+Falha ao entrar no lobby Steam: {0}
+A partida já começou. Não é possível entrar na sala agora.
+Versão da sala incompatível: sala={0}, sua versão={1}
+O Steam não está pronto. Verifique se o cliente Steam está aberto e se a API Steam foi inicializada.
+Falha em {0}: sem conexão com o Steam.
+Não foi possível entrar na sala do seu amigo. Verifique se o convite ainda é válido.
+Criar sala
+Apenas amigos do Steam
+Selecionar fase
+Alguém
+{0} recomendou
+{0} recomendou
+"{0}"
+Aguardando o anfitrião iniciar
+Marque-se como pronto na página da sala
+O anfitrião selecionou uma fase
+"{0}" selecionada
+A fase "{0}" não foi encontrada. Não é possível entrar.
+Baixando "{0}"…
+O tempo de download de "{0}" esgotou. Não é possível entrar nesta partida.
+Falha ao carregar a fase
+Carregando "{0}"…
+Fase carregada
+A fase ainda não está pronta. Não é possível iniciar.
+Não foi possível entrar na fase
+O tempo de carregamento de "{0}" esgotou. Não é possível entrar nesta partida.
+entrou na sala
+saiu da sala
+Um jogador
+Nenhuma fase selecionada
+Fase selecionada: {0}
+Código de convite: {0}
+Anfitrião: {0}
+Sala de amigos do Steam
+Versão do jogo: {0}
+Desconhecida
+Jogadores: {0}/{1}
+Prontos: {0}/{1}
+Ainda não há informações dos jogadores
+Cancelar prontidão
+Pronto
+Atenção: a versão do anfitrião é {0}, a sua é {1}. A sincronização pode falhar.
+Atenção: os números de compilação são diferentes (anfitrião: {0}, você: {1}). Isso geralmente não impede o jogo online.
+Todos prontos. Começando em breve…
+Todos prontos. Aguardando o anfitrião selecionar uma fase e iniciar…
+Não foi possível abrir os convites de amigos do Steam. Copie o código de convite e envie aos seus amigos.
+Código de convite copiado
+Sem conexão com uma sala Steam
+Conexão com a sala Steam perdida
+{0} ms
+—
+Perfil
+Este jogador não tem um perfil acessível.
+{0} (eu)
+Concluído
+{0}%
+—
+Aguardando os outros jogadores ficarem prontos
+Já
+A partida começa ao fim da contagem regressiva
+Os resultados serão calculados ao fim da contagem regressiva
+Início automático após reviver
+Lista de jogadores
+Selecionar fase
+Sair da sala
+Convidar amigos
+Você
+Anfitrião
+Nome da sala (obrigatório)
+Máximo de jogadores
+Sala de {0}
+Entrar na sala
+Digite o código de convite
+Digite um código de convite
+Compartilhar sala
+Copiar link
+Compartilhar
+Entre na minha sala: {0}
+Link da sala copiado
+Não foi possível gerar um link de compartilhamento da sala
+Sem atribuição
+Conflito de botões
+{0} já está atribuído a {1}. Trocar estas atribuições?
+Trocar
+Este botão está reservado para os menus. Escolha outro botão.
+Este botão está atribuído a várias ações. Escolha outro botão.
+O controlo da personagem, a interação especial e a pausa devem ter uma atribuição válida.
+A atribuição predefinida entra em conflito com outra ação. Altere primeiro essa atribuição.
+Comando desligado. O jogo está em pausa. Volte a ligá-lo e escolha Continuar.
+Comando desligado. A partida continua. Volte a ligá-lo ou utilize o teclado.
+Botão inferior
+Botão direito
+Botão esquerdo
+Botão superior
+Botões direcionais
+Direcional para cima
+Direcional para baixo
+Direcional para a esquerda
+Direcional para a direita
+Manípulo esquerdo
+Manípulo direito
+Premir manípulo esquerdo
+Premir manípulo direito
+Gatilho esquerdo
+Gatilho direito
+Selecionar
+Navegar
+Separador anterior
+Separador seguinte
+Pesquisar
+Entrar no nível
+Deslocar
+Menu
+Cima
+Baixo
+Confirmação secundária
+Ação auxiliar
+Função 6
+Função 7
+Função 8
+Função 9
+Função 10
+Função 11
+Função 12
+Adicionar aos favoritos
+Colar
+Limpar
+Aparências / Decorações
+Separador anterior
+Separador seguinte
+Limpar
+Pesquisar
+Ao usar um controle, recomendamos ativar o painel Steam Big Picture dentro do jogo e iniciar o jogo pelo modo Big Picture para usar o teclado virtual. Você também pode usar um teclado físico para digitar.
+Vibração
+Sair da fase
+Remover marcador
+Girar medalha
+Novo conteúdo
+Escala da interface
+en
+Salvar em Fotos
+Exportar imagem
+Cursor dinâmico
+Tamanho do cursor
+Modo de latência
+Automático
+Baixa latência
+Priorizar fluidez
+Ajusta a forma como o jogo renderiza as imagens. “Baixa latência” pode melhorar a resposta do jogo, mas pode causar pequenas travadas. “Priorizar fluidez” aumenta a latência de exibição para deixar as imagens mais fluidas.
+Menu de depuração
+Teste de vibração
+Qual jogo salvo você quer manter?
+O jogo usará todos os dados do arquivo escolhido e os sincronizará com a Nuvem Steam.
+Jogo salvo local
+Sua escolha foi salva. Reinicie o jogo para carregar esses dados.
+Níveis concluídos: {0}
+Jogo salvo na nuvem
+Lista de níveis
+Atualização disponível
+Uma nova versão do jogo está disponível. Atualize o jogo pelo cliente Steam e tente novamente.
+Sair e atualizar no Steam
+Sair do jogo
+A Natureza
+Sleepwalking

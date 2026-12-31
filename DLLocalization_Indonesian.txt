@@ -81,8 +81,8 @@ Keluar dari permainan
 Ukuran Buffer I/O
 Latensi Output Audio
 Latensi Input Sentuh
-
-Efek Giroskop
+VERSI BETA ##UID# DILARANG MENYEBARKAN
+Fungsi Giroskop
 
 Klaim
 Bintang Gratis Harian
@@ -90,7 +90,7 @@ Dapatkan setelah {0}
 Dipakai
 Pakai
 Kebangkitan Gratis: {0}/{1}
-Apakah kamu ingin menghabiskan {0} bintang untuk membuka garis panduan sementara?
+Apakah kamu ingin menghabiskan {0} #Coin-Icon# untuk membuka garis panduan sementara?
 Tidak dapat mengklaim bintang gratis setiap hari, verifikasi waktu gagal.
 Pengaturan Lanjutan
 Pengaturan ini hanya berlaku untuk level saat ini, yang memungkinkan penyesuaian individual untuk setiap level berdasarkan offset musik global.\n\n<b>Offset Aktual = Offset Level + Offset Global</b> 
@@ -136,10 +136,10 @@ Jeda Permainan
 Kontrol Karakter
 Garis Panduan
 Pengaturan
-
+Tampilan
 Kiri
 Kanan
-Konfirmasi
+Pilih
 Mulai ulang
 Pencapaian
 
@@ -165,7 +165,7 @@ Option Kiri
 Option Kanan
 Menu
 Selesai
-
+Titik Pemeriksaan
 Selamat Natal
 Dapatkan
 Ketuk
@@ -185,7 +185,7 @@ Kekacauan
 Pegunungan
 Kuas Tiongkok
 Penyihir Ajaib
-
+Melata
 Domino
 Modul
 Cahaya
@@ -299,7 +299,7 @@ Peri
 Tikus
 Level baru sedang diunduh
 Harap tetap terhubung ke internet
-HUD Input
+Petunjuk tombol papan ketik
 Gagal mengunduh level
 Hapus Cache
 Cache seperti data level & musik yang telah diunduh akan dihapus, tetap lanjutkan?
@@ -356,7 +356,7 @@ Saat Bermain
 Tidak Pernah
 Resmi
 
-
+Acara
 Musim
 Orisinal
 Lawas
@@ -369,7 +369,7 @@ Bilah Status
 Profil
 Pengaturan Akun
 Nama Pengguna: {0}\nID Pengguna: {1}
-
+Laju Bingkai
 Tampilkan Frame Rate
 Server
 Dukungan Multi-sentuh
@@ -383,7 +383,7 @@ Pohon Void
 Masuk ke jalur rahasia di level Kehampaan
 Klik otomatis mungkin tidak akurat sebelum level selesai diunduh.
 Memperbarui Database Game
-
+Bawaan
 Hijau
 Duet
 Grup QQ
@@ -392,7 +392,7 @@ Resolusi Render
 Otomatis
 Topi
 Lepas
-
+Fiksi Ilmiah
 
 
 
@@ -416,12 +416,12 @@ Ikuti Bahasa Sistem
 Salin
 Buka Direktori Eksternal
 Membuka direktori secara langsung saat ini tidak didukung. Silakan klik tombol untuk menyalin direktori berikut dan membukanya secara manual:\n\n#DIRECTORY#
-
+Sistem Akun DL RS Games
 Email...
 Kata Sandi...
 Ingat Pengguna
 Login Akun
-
+Masuk
 Daftar
 Lupa Kata Sandi
 Sedang login...
@@ -435,7 +435,7 @@ Selamat Datang, {0}!
 Login berhasil
 Silakan masukkan email
 Silakan masukkan kata sandi
-Dengan masuk, kamu menyetujui <b><color=#3d6ec0>Ketentuan Layanan DLRS GAS</color></b>
+Dengan masuk, kamu menyetujui <b>Ketentuan Layanan DLRS GAS</b>
 Akun Sebelumnya
 Login Baru
 Apakah kamu yakin ingin menghapus akun #name#?
@@ -443,7 +443,7 @@ Membuka di browser eksternal...
 Akun ini telah diblokir
 Mengunduh data pengguna...
 Gagal mengunduh data pengguna
-
+Keluar
 Apakah kamu yakin ingin logout dari  #USERNAME#?
 Perpustakaan Sumber Terbuka
 
@@ -465,10 +465,10 @@ Not yang Diperoleh
 Not yang Digunakan
 Skin yang Dimiliki
 Topi yang Dimiliki
-
-
-
-
+Anti-Aliasing Multisampel (#SHORT#)
+Anti-Aliasing Perkiraan Cepat (#SHORT#)
+Anti-Aliasing Temporal (#SHORT#)
+Anti-Aliasing Morfologis Subpiksel (#SHORT#)
 
 Planet
 Bintang
@@ -510,10 +510,10 @@ Loong
 Mixer Audio
 
 
-
-
-
-
+Suara Keliling 4.0
+Suara Keliling 5.0
+Suara Keliling 5.1
+Suara Keliling 7.1
 Pilih Level
 Koleksi Level
 Beli di Steam
@@ -531,7 +531,7 @@ Gagal memeriksa pembaruan, mau coba lagi?
 Gagal mengunduh pembaruan. Mencoba lagi…
 Kolaborasi
 Lewati Level
-Gunakan {0} Not untuk melewati level tantangan ini?
+Gunakan {0} #Note-Icon# untuk melewati level tantangan ini?
 Not tidak cukup. Butuh setidaknya {0} untuk melewati.
 {0} hari {1} jam
 Diperbarui dalam: {0}
@@ -555,7 +555,7 @@ Dapatkan Bintang
 Interaksi Khusus Level
 Level ini memiliki interaksi khusus, yang dapat dipicu melalui layar sentuh atau dengan menahan tombol.
 Tidak dapat terhubung ke jaringan Steam
-
+Cloud Steam
 Level Terkunci
 Fungsi 1
 Fungsi 2
@@ -572,7 +572,7 @@ Keluar Game
 Level Sebelumnya
 Halaman Sebelumnya
 Halaman Berikutnya
-
+Audio
 Volume Utama
 Gagal menginisialisasi klien Steam, silakan luncurkan ulang game.
 Tidak dapat terhubung ke klien Steam. Pastikan klien Steam sedang berjalan, lalu luncurkan ulang game.
@@ -585,6 +585,224 @@ Mode Latihan
 Mode Latihan
 PERINGATAN: KEJANG EPILEPSI/FOTOSENSITIVITAS
 <b>BACA PEMBERITAHUAN INI SEBELUM BERMAIN</b>\n\nSebagian kecil orang dapat mengalami kejang epilepsi atau pingsan saat terpapar jenis lampu kilat atau pola cahaya tertentu. Orang-orang ini, atau bahkan mereka yang tidak memiliki riwayat kejang atau epilepsi, dapat mengalami gejala atau kejang epilepsi saat bermain game.\n\nJika kamu atau salah satu kerabatmu memiliki kondisi epilepsi atau pernah mengalami kejang dalam bentuk apa pun, konsultasikan dengan dokter sebelum bermain game.\n\nSEGERA HENTIKAN penggunaan dan hubungi dokter jika kamu atau anakmu mengalami gejala-gejala berikut: pusing, gangguan penglihatan, kedutan pada mata atau otot, gerakan tak terkendali, kehilangan kesadaran, disorientasi, atau kejang-kejang. Orang tua harus mengawasi atau menanyakan kepada anak-anak mereka tentang gejala-gejala di atas.\n\nKamu dapat mengurangi risiko kejang epilepsi fotosensitif dengan melakukan tindakan pencegahan berikut: duduk lebih jauh dari layar, gunakan layar yang lebih kecil, bermainlah di ruangan dengan pencahayaan yang baik, serta jangan bermain saat kamu sedang mengantuk atau lelah.
-
+Papan Peringkat
 Garis Panduan
 Buka Level
+AA Native
+Kualitas Ultra
+Kualitas
+Seimbang
+Performa
+Performa Ultra
+Mode Kualitas FSR
+Ketajaman FSR
+Neraka
+Peringkat Global
+Peringkat Teman
+Peringkat Saya
+Perjalanan Sempurna
+Selesaikan level dengan sempurna untuk membuka medali ini.\nRaih penyelesaian tanpa cela tanpa garis panduan untuk meningkatkannya menjadi emas.
+Medali perak diperoleh!\nRaih penyelesaian tanpa cela tanpa garis panduan untuk meningkatkannya menjadi emas.
+Medali emas diperoleh!\nTerus raih penyelesaian tanpa cela untuk menambah skor papan peringkat.
+Papan peringkat kosong
+Detail
+Panduan Medali
+<b><size=50>Medali</size></b>\nSetelah menyelesaikan level, kamu menerima medali sesuai hasilmu.
+Selesaikan level dengan sempurna untuk pertama kalinya memakai garis panduan untuk mendapatkan medali perak.
+Selesaikan level tanpa cela tanpa garis panduan untuk mendapatkan medali emas.
+<b><size=50>Skor Papan Peringkat</size></b>\nSetiap medali emas menambah 1 poin pada skor papan peringkat.\nSemakin tinggi skor, semakin tinggi peringkat.
+Peringkat
+
+Perjalanan Sempurna • Gold
+Perjalanan Sempurna • Silver
+Medali diperoleh:
+Peringatan Kompatibilitas Layar Penuh Eksklusif
+Mode layar penuh eksklusif dapat meningkatkan performa game atau mengurangi latensi input pada sebagian perangkat, tetapi tidak semua perangkat akan mendapatkan manfaat tersebut.\nDalam mode ini, beralih ke desktop atau aplikasi lain mungkin membutuhkan waktu lebih lama dan menyebabkan layar menjadi hitam sesaat. Saat dialog sistem tertentu atau jendela sistem lainnya muncul, game mungkin diminimalkan sementara atau tampilan beralih kembali ke desktop. Hal ini normal saat berganti mode tampilan.\n\nGunakan mode layar penuh eksklusif?
+Dimaksimalkan
+Peringatan Performa FSR
+Perangkat Anda tidak memenuhi persyaratan sistem yang direkomendasikan untuk mode AA Native FSR, sehingga game mungkin tersendat.\n\nApakah Anda ingin melanjutkan?
+
+Peringatan Performa MSAA
+Perangkat Anda tidak memenuhi persyaratan sistem yang direkomendasikan untuk MSAA, sehingga game mungkin tersendat.\n\nApakah Anda ingin melanjutkan?
+Main Daring
+Tidak dapat mengambil informasi akun Steam. Pastikan Anda sudah masuk ke klien Steam, lalu coba lagi.
+Permainan daring tidak tersedia dalam mode arkade.
+Permainan daring dinonaktifkan dalam versi ini.
+Tidak dapat terhubung ke Steam. Coba lagi nanti.
+Tidak dapat membuat ruang. Coba lagi nanti.
+Masukkan nama ruang
+Operasi gagal
+Operasi gagal: {0}
+Sedang membuat atau bergabung ke ruang. Tunggu hingga operasi selesai.
+Anda sudah berada di dalam ruang
+Steam belum siap (klien belum berjalan atau Steam API belum diinisialisasi)
+Kode undangan ruang Steam tidak valid: {0}
+Gagal membuat lobi Steam: {0}
+Kesalahan input/output
+Pembuatan ruang dibatalkan
+Bergabung ke ruang dibatalkan
+Operasi dibatalkan
+Gagal bergabung ke lobi Steam: {0}
+Pertandingan sudah dimulai. Anda belum dapat bergabung ke ruang ini.
+Versi ruang tidak kompatibel: ruang={0}, versi Anda={1}
+Steam belum siap. Pastikan klien Steam berjalan dan Steam API sudah diinisialisasi.
+{0} gagal: tidak terhubung ke Steam.
+Tidak dapat bergabung ke ruang teman. Pastikan undangan masih berlaku.
+Buat Ruang
+Hanya teman Steam
+Pilih Level
+Seseorang
+{0} merekomendasikan
+{0} merekomendasikan
+"{0}"
+Menunggu tuan rumah memulai
+Nyatakan siap di halaman ruang
+Tuan rumah telah memilih level
+"{0}" dipilih
+Level "{0}" tidak ditemukan. Tidak dapat bergabung.
+Mengunduh "{0}"…
+Waktu unduh "{0}" habis. Tidak dapat bergabung ke pertandingan ini.
+Gagal memuat level
+Memuat "{0}"…
+Level selesai dimuat
+Level belum siap. Tidak dapat memulai.
+Tidak Dapat Memasuki Level
+Waktu pemuatan "{0}" habis. Tidak dapat bergabung ke pertandingan ini.
+bergabung ke ruang
+meninggalkan ruang
+Seorang pemain
+Belum ada level yang dipilih
+Level terpilih: {0}
+Kode undangan: {0}
+Tuan rumah: {0}
+Ruang teman Steam
+Versi permainan: {0}
+Tidak diketahui
+Pemain: {0}/{1}
+Siap: {0}/{1}
+Belum ada informasi pemain
+Batalkan Kesiapan
+Siap
+Perhatian: versi tuan rumah {0}, versi Anda {1}. Sinkronisasi mungkin gagal.
+Perhatian: nomor build berbeda (tuan rumah: {0}, Anda: {1}). Biasanya permainan daring tetap dapat berjalan.
+Semua siap. Segera dimulai…
+Semua siap. Menunggu tuan rumah memilih level dan memulai…
+Tidak dapat membuka undangan teman Steam. Salin kode undangan dan kirimkan kepada teman Anda.
+Kode undangan disalin
+Belum terhubung ke ruang Steam
+Terputus dari ruang Steam
+{0} ms
+—
+Profil
+Pemain ini tidak memiliki profil yang dapat diakses.
+{0} (saya)
+Selesai
+{0}%
+—
+Menunggu pemain lain siap
+Mulai
+Pertandingan dimulai setelah hitung mundur selesai
+Hasil pertandingan dihitung setelah hitung mundur selesai
+Mulai otomatis setelah hidup kembali
+Daftar Pemain
+Pilih Level
+Keluar Ruang
+Undang Teman
+Anda
+Tuan Rumah
+Nama ruang (wajib)
+Jumlah Pemain Maksimal
+Ruang {0}
+Gabung Ruang
+Masukkan kode undangan
+Masukkan kode undangan
+Bagikan Ruang
+Salin Tautan
+Bagikan
+Bergabunglah ke ruang saya: {0}
+Tautan ruang disalin
+Tidak dapat membuat tautan berbagi ruang
+Belum ditetapkan
+Konflik tombol
+{0} sudah ditetapkan untuk {1}. Tukar kedua penetapan tombol ini?
+Tukar
+Tombol ini khusus untuk menu. Pilih tombol lain.
+Tombol ini ditetapkan untuk beberapa aksi. Pilih tombol lain.
+Kontrol karakter, interaksi khusus, dan jeda harus memiliki tombol yang valid.
+Tombol bawaan bentrok dengan aksi lain. Ubah tombol aksi tersebut terlebih dahulu.
+Kontroler terputus. Permainan dijeda. Hubungkan kembali, lalu pilih Lanjutkan.
+Kontroler terputus. Pertandingan tetap berjalan. Hubungkan kembali atau gunakan papan ketik.
+Tombol bawah
+Tombol kanan
+Tombol kiri
+Tombol atas
+Tombol arah
+Arah atas
+Arah bawah
+Arah kiri
+Arah kanan
+Stik kiri
+Stik kanan
+Tekan stik kiri
+Tekan stik kanan
+Pemicu kiri
+Pemicu kanan
+Pilih
+Navigasi
+Tab sebelumnya
+Tab berikutnya
+Cari
+Masuk level
+Gulir
+Menu
+Atas
+Bawah
+Konfirmasi sekunder
+Aksi tambahan
+Fungsi 6
+Fungsi 7
+Fungsi 8
+Fungsi 9
+Fungsi 10
+Fungsi 11
+Fungsi 12
+Favoritkan
+Tempel
+Hapus
+Skin / Dekorasi
+Tab sebelumnya
+Tab berikutnya
+Hapus
+Cari
+Saat menggunakan kontroler, sebaiknya aktifkan overlay Steam Big Picture di dalam game dan jalankan game dari mode Big Picture agar dapat menggunakan keyboard layar. Anda juga dapat menggunakan keyboard fisik untuk mengetik.
+Getaran
+Keluar dari Level
+Hapus Tag
+Putar Medali
+Konten Baru
+Skala Antarmuka
+en
+Simpan ke Foto
+Ekspor gambar
+Kursor Dinamis
+Ukuran Kursor
+Mode Latensi
+Otomatis
+Latensi Rendah
+Utamakan Kelancaran
+Menyesuaikan cara game merender gambar. “Latensi Rendah” dapat membuat game lebih responsif, tetapi gambar mungkin sedikit tersendat. “Utamakan Kelancaran” meningkatkan latensi tampilan agar gambar lebih lancar.
+Menu debug
+Uji getaran
+Data simpanan mana yang ingin kamu pertahankan?
+Game akan menggunakan seluruh data simpanan yang dipilih dan menyinkronkannya ke Steam Cloud.
+Simpanan lokal
+Pilihanmu telah disimpan. Mulai ulang game untuk memuat data simpanan ini.
+Level selesai: {0}
+Simpanan di cloud
+Daftar Level
+Pembaruan Tersedia
+Versi baru game telah tersedia. Perbarui game melalui klien Steam lalu coba lagi.
+Keluar dan Perbarui di Steam
+Keluar dari Game
+Alam
+Sleepwalking

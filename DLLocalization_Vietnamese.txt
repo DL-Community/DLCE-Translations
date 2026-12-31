@@ -82,7 +82,7 @@ Kích thước bộ đệm I/O
 Độ trễ âm thanh đầu ra
 Độ trễ cảm ứng đầu vào
 BẢN DỰNG BETA ##UID# CẤM CÔNG KHAI
-Cảm biến con quay
+Chức năng con quay hồi chuyển
 Game Center
 Thu nhập
 Đá quý hằng ngày
@@ -90,7 +90,7 @@ Lấy sau {0}
 Đã trang bị
 Trang bị
 Hồi sinh miễn phí: {0}/{1}
-Mở khóa đường chỉ dẫn trong màn chơi này với {0} đá quý?
+Mở khóa đường chỉ dẫn trong màn chơi này với {0} #Coin-Icon#?
 Không thể nhận đá quý, đã hết thời gian chờ.
 Cài đặt nâng cao
 Cài đặt này chỉ áp dụng DUY NHẤT cho màn chơi hiện tại.\n\n<b>Độ trễ thực = Độ trễ cấp độ + Độ trễ tổng thể</b>
@@ -139,7 +139,7 @@ Cài đặt
 Ngoại hình
 Trái
 Phải
-Xác nhận
+Chọn
 Bắt đầu lại
 Thành tích
 Phím xoá
@@ -299,7 +299,7 @@ Linh hồn
 Chuột
 Đang tải xuống cấp độ mới
 Hãy đảm bảo giữ kết nối với Internet
-Hiển thị đầu vào
+Gợi ý phím bàn phím
 Không thể tải xuống cấp độ
 Xóa bộ nhớ đệm
 Các bộ nhớ đệm như cấp độ, nhạc,... sẽ bị xóa, tiếp tục?
@@ -435,7 +435,7 @@ Chào mừng {0}!
 Đăng nhập thành công
 Vui lòng nhập email
 Vui lòng nhập mật khẩu
-Bằng cách đăng nhập, bạn đồng ý với <b><color=#3d6ec0>Điều khoản dịch vụ của Hệ Thống Tài Khoản Trò Chơi DLRS</color></b>
+Bằng cách đăng nhập, bạn đồng ý với <b>Điều khoản dịch vụ của Hệ Thống Tài Khoản Trò Chơi DLRS</b>
 Tài khoản gần đây
 Đăng nhập bằng tài khoản khác
 Bạn có muốn loại bỏ tài khoản #name#?
@@ -520,10 +520,10 @@ Mua trên Steam
 Hãy mua và tải nội dung bổ sung này tại cửa hàng Steam
 Di sản
 Nộp màn chơi
-
-
-
-
+{0} giây
+{0} phút {1} giây
+{0} giờ {1} phút {3} giây
+{0} giờ {1} phút
 Tải xuống các bản cập nhật thất bại. Thử lại?
 Có bản cập nhật mới, cần {0} để tải xuống. Tiếp tục?
 Bến Cảng Bị Lãng Quên
@@ -531,9 +531,9 @@ Kiểm tra cập nhật thất bại. Thử lại?
 Tải xuống các bản cập nhật thất bại. Đang thử lại...
 Hợp tác
 Bỏ qua màn chơi
-Sử dụng {0} Nốt Nhạc để bỏ qua thử thách này?
+Sử dụng {0} #Note-Icon# để bỏ qua thử thách này?
 Không đủ Nốt Nhạc. Cần ít nhất {0} Nốt Nhạc để bỏ qua.
-
+{0} ngày {1} giờ
 Làm mới lúc: {0}
 Trang trí
 Đồng bộ dọc đang được bật. Các cài đặt khung hình chỉ có hiệu nghiệm khi Đồng bộ dọc được tắt. \nBạn có muốn tắt Đồng bộ dọc?
@@ -588,3 +588,221 @@ CẢNH BÁO: NHẠY CẢM VỚI ÁNH SÁNG/ĐỘNG KINH
 Bảng xếp hạng Steam
 Đường chỉ dẫn
 Mở khóa màn chơi
+AA nguyên bản
+Chất lượng siêu cao
+Chất lượng
+Cân bằng
+Hiệu năng
+Hiệu năng siêu cao
+Chế độ chất lượng FSR
+Độ sắc nét FSR
+Địa Ngục
+Xếp hạng toàn cầu
+Xếp hạng bạn bè
+Hạng của tôi
+Hành trình hoàn mỹ
+Hoàn thành màn chơi một cách hoàn hảo để mở khóa huy chương.\nHoàn thành hoàn mỹ mà không dùng đường chỉ dẫn để nâng cấp thành huy chương vàng.
+Đã nhận huy chương bạc!\nHoàn thành hoàn mỹ mà không dùng đường chỉ dẫn để nâng cấp thành huy chương vàng.
+Đã nhận huy chương vàng!\nTiếp tục hoàn thành hoàn mỹ để tăng điểm xếp hạng.
+Bảng xếp hạng đang trống
+Chi tiết
+Hướng dẫn huy chương
+<b><size=50>Huy chương</size></b>\nSau mỗi lần hoàn thành, bạn nhận được huy chương tương ứng với kết quả.
+Hoàn thành màn chơi một cách hoàn hảo lần đầu với đường chỉ dẫn để nhận huy chương bạc.
+Hoàn thành hoàn mỹ không dùng đường chỉ dẫn để nhận huy chương vàng.
+<b><size=50>Điểm xếp hạng</size></b>\nMỗi huy chương vàng cộng 1 điểm.\nĐiểm càng cao, thứ hạng càng cao.
+Xếp hạng
+
+Hành trình hoàn mỹ • Gold
+Hành trình hoàn mỹ • Silver
+Đã nhận huy chương:
+Cảnh báo tương thích của chế độ toàn màn hình độc quyền
+Chế độ toàn màn hình độc quyền có thể cải thiện hiệu suất trò chơi hoặc giảm độ trễ đầu vào trên một số thiết bị, nhưng không phải thiết bị nào cũng được cải thiện.\nỞ chế độ này, việc chuyển sang màn hình nền hoặc ứng dụng khác có thể mất nhiều thời gian hơn và màn hình có thể tạm thời chuyển sang màu đen. Khi một số hộp thoại hoặc cửa sổ hệ thống xuất hiện, trò chơi có thể tạm thời thu nhỏ hoặc chuyển về màn hình nền. Đây là hiện tượng bình thường khi chuyển chế độ hiển thị.\n\nBạn có muốn sử dụng chế độ toàn màn hình độc quyền không?
+Tối đa hóa
+Cảnh báo hiệu suất FSR
+Thiết bị của bạn không đáp ứng cấu hình khuyến nghị cho chế độ AA nguyên bản của FSR, nên trò chơi có thể bị giật.\n\nBạn có muốn tiếp tục không?
+
+Cảnh báo hiệu suất MSAA
+Thiết bị của bạn không đáp ứng cấu hình khuyến nghị cho MSAA, nên trò chơi có thể bị giật.\n\nBạn có muốn tiếp tục không?
+Chơi trực tuyến
+Không thể lấy thông tin tài khoản Steam. Hãy đăng nhập vào ứng dụng Steam rồi thử lại.
+Không thể chơi trực tuyến trong chế độ trưng bày.
+Tính năng chơi trực tuyến bị tắt trong phiên bản này.
+Không thể kết nối với Steam. Vui lòng thử lại sau.
+Không thể tạo phòng. Vui lòng thử lại sau.
+Vui lòng nhập tên phòng
+Thao tác thất bại
+Thao tác thất bại: {0}
+Đang tạo hoặc tham gia phòng. Vui lòng chờ thao tác hiện tại hoàn tất.
+Bạn đã ở trong một phòng
+Steam chưa sẵn sàng (ứng dụng chưa chạy hoặc Steam API chưa được khởi tạo)
+Mã mời phòng Steam không hợp lệ: {0}
+Không thể tạo sảnh Steam: {0}
+Lỗi nhập/xuất
+Đã hủy tạo phòng
+Đã hủy tham gia phòng
+Đã hủy thao tác
+Không thể tham gia sảnh Steam: {0}
+Trận đấu đã bắt đầu. Hiện không thể tham gia phòng.
+Phiên bản phòng không tương thích: phòng={0}, của bạn={1}
+Steam chưa sẵn sàng. Hãy đảm bảo ứng dụng Steam đang chạy và Steam API đã được khởi tạo.
+{0} thất bại: chưa kết nối với Steam.
+Không thể tham gia phòng của bạn bè. Hãy kiểm tra xem lời mời còn hiệu lực không.
+Tạo phòng
+Chỉ bạn bè trên Steam
+Chọn màn chơi
+Ai đó
+{0} đã đề xuất
+{0} đã đề xuất
+“{0}”
+Đang chờ chủ phòng bắt đầu
+Hãy sẵn sàng tại trang phòng
+Chủ phòng đã chọn màn chơi
+Đã chọn “{0}”
+Không tìm thấy màn “{0}”. Không thể tham gia.
+Đang tải xuống “{0}”…
+Tải xuống “{0}” quá thời gian. Không thể tham gia trận này.
+Không thể tải màn chơi
+Đang tải “{0}”…
+Đã tải xong màn chơi
+Màn chơi chưa sẵn sàng. Không thể bắt đầu.
+Không thể vào màn chơi
+Tải màn “{0}” quá thời gian. Không thể tham gia trận này.
+đã tham gia phòng
+đã rời phòng
+Một người chơi
+Chưa chọn màn chơi
+Màn chơi đã chọn: {0}
+Mã mời: {0}
+Chủ phòng: {0}
+Phòng bạn bè Steam
+Phiên bản trò chơi: {0}
+Không rõ
+Người chơi: {0}/{1}
+Sẵn sàng: {0}/{1}
+Chưa có thông tin người chơi
+Hủy sẵn sàng
+Sẵn sàng
+Chú ý: phiên bản chủ phòng là {0}, của bạn là {1}. Có thể không đồng bộ được.
+Chú ý: số bản dựng khác nhau (chủ phòng: {0}, bạn: {1}). Thông thường vẫn có thể chơi trực tuyến.
+Tất cả đã sẵn sàng. Sắp bắt đầu…
+Tất cả đã sẵn sàng. Đang chờ chủ phòng chọn màn và bắt đầu…
+Không thể mở giao diện mời bạn bè Steam. Hãy sao chép mã mời và gửi cho bạn bè.
+Đã sao chép mã mời
+Chưa kết nối với phòng Steam
+Đã ngắt kết nối với phòng Steam
+{0} ms
+—
+Trang cá nhân
+Người chơi này không có trang cá nhân có thể truy cập.
+{0} (tôi)
+Hoàn thành
+{0}%
+—
+Đang chờ người chơi khác sẵn sàng
+Bắt đầu
+Trận đấu bắt đầu khi hết đếm ngược
+Kết quả trận đấu được tính khi hết đếm ngược
+Tự động bắt đầu sau khi hồi sinh
+Danh sách người chơi
+Chọn màn chơi
+Rời phòng
+Mời bạn bè
+Bạn
+Chủ phòng
+Tên phòng (bắt buộc)
+Số người chơi tối đa
+Phòng của {0}
+Tham gia phòng
+Nhập mã mời
+Vui lòng nhập mã mời
+Chia sẻ phòng
+Sao chép liên kết
+Chia sẻ
+Tham gia phòng của tôi: {0}
+Đã sao chép liên kết phòng
+Không thể tạo liên kết chia sẻ phòng
+Chưa gán
+Trùng phím
+{0} đã được gán cho {1}. Đổi chỗ hai phím này?
+Đổi chỗ
+Phím này dành riêng cho menu. Hãy chọn phím khác.
+Phím này được gán cho nhiều thao tác. Hãy chọn phím khác.
+Điều khiển nhân vật, tương tác đặc biệt và tạm dừng đều phải có phím hợp lệ.
+Phím mặc định trùng với thao tác khác. Hãy đổi phím của thao tác đó trước.
+Tay cầm đã ngắt kết nối. Trò chơi đã tạm dừng. Kết nối lại rồi chọn Tiếp tục.
+Tay cầm đã ngắt kết nối. Trận đấu vẫn tiếp diễn. Kết nối lại hoặc dùng bàn phím.
+Nút dưới
+Nút bên phải
+Nút bên trái
+Nút trên
+Phím điều hướng
+Phím điều hướng lên
+Phím điều hướng xuống
+Phím điều hướng trái
+Phím điều hướng phải
+Cần trái
+Cần phải
+Nhấn cần trái
+Nhấn cần phải
+Cò trái
+Cò phải
+Chọn
+Điều hướng
+Thẻ trước
+Thẻ tiếp
+Tìm kiếm
+Vào màn chơi
+Cuộn
+Menu
+Lên
+Xuống
+Xác nhận phụ
+Thao tác bổ trợ
+Chức năng 6
+Chức năng 7
+Chức năng 8
+Chức năng 9
+Chức năng 10
+Chức năng 11
+Chức năng 12
+Thêm vào yêu thích
+Dán
+Xóa
+Ngoại hình / Trang trí
+Thẻ trước
+Thẻ tiếp
+Xóa
+Tìm kiếm
+Khi dùng tay cầm, bạn nên bật lớp phủ Steam Big Picture trong trò chơi và khởi chạy trò chơi từ chế độ Big Picture để dùng bàn phím ảo trên màn hình. Bạn cũng có thể dùng bàn phím vật lý để nhập văn bản.
+Chức năng rung
+Thoát màn chơi
+Xóa thẻ
+Xoay huy chương
+Nội dung mới
+Tỷ lệ giao diện
+en
+Lưu vào Ảnh
+Xuất ảnh
+Con trỏ động
+Kích thước con trỏ
+Chế độ độ trễ
+Tự động
+Độ trễ thấp
+Ưu tiên độ mượt
+Điều chỉnh cách trò chơi kết xuất hình ảnh. “Độ trễ thấp” có thể cải thiện tốc độ phản hồi nhưng có thể gây giật nhẹ. “Ưu tiên độ mượt” tăng độ trễ hiển thị để hình ảnh mượt mà hơn.
+Menu gỡ lỗi
+Kiểm tra rung
+Bạn muốn giữ bản lưu nào?
+Trò chơi sẽ dùng toàn bộ bản lưu bạn chọn và đồng bộ bản lưu đó với Steam Cloud.
+Bản lưu trên máy
+Đã lưu lựa chọn của bạn. Hãy khởi động lại trò chơi để tải bản lưu này.
+Đã qua {0} màn
+Bản lưu trên đám mây
+Danh sách màn chơi
+Có bản cập nhật mới
+Trò chơi đã có phiên bản mới. Vui lòng cập nhật trò chơi trên ứng dụng Steam rồi thử lại.
+Thoát và cập nhật trên Steam
+Thoát trò chơi
+Thiên Nhiên
+Sleepwalking

@@ -90,7 +90,7 @@ Verfügbar in {0}
 Ausgerüstet
 Ausrüsten
 Kostenlose Wiederbelebungen: {0}/{1}
-Möchtest du {0} Sterne ausgeben, um die Hilfslinie vorübergehend freizuschalten?
+Möchtest du {0} #Coin-Icon# ausgeben, um die Hilfslinie vorübergehend freizuschalten?
 Tägliche Gratissterne konnten nicht abgeholt werden: Zeitüberprüfung fehlgeschlagen.
 Erweiterte Einstellungen
 Diese Einstellung gilt nur für das aktuelle Level und ermöglicht eine individuelle Anpassung auf Grundlage der globalen Musikverzögerung.\n\n<b>Tatsächliche Verzögerung = Levelverzögerung + globale Verzögerung</b>
@@ -531,7 +531,7 @@ Updateprüfung fehlgeschlagen. Erneut versuchen?
 Update-Download fehlgeschlagen. Neuer Versuch …
 Zusammenarbeit
 Level Überspringen
-{0} Noten ausgeben, um dieses Herausforderungslevel zu überspringen?
+{0} #Note-Icon# ausgeben, um dieses Herausforderungslevel zu überspringen?
 Nicht genügend Noten. Du benötigst mindestens {0}, um es zu überspringen.
 {0}d {1}h
 Aktualisierung in: {0}
@@ -588,3 +588,221 @@ WARNUNG: LICHTEMPFINDLICHKEIT/EPILEPTISCHE ANFÄLLE
 Steam-Bestenliste
 Hilfslinie
 Level-Freischaltung
+Natives AA
+Ultra-Qualität
+Qualität
+Ausgeglichen
+Leistung
+Ultra-Leistung
+FSR-Qualitätsmodus
+FSR-Schärfe
+Das Inferno
+Globale Rangliste
+Freundesrangliste
+Mein Rang
+Makellose Reise
+Schließe das Level perfekt ab, um diese Medaille freizuschalten.\nSchaffe einen makellosen Abschluss ohne Führungslinie, um sie auf Gold aufzuwerten.
+Silbermedaille erhalten!\nSchaffe einen makellosen Abschluss ohne Führungslinie, um sie auf Gold aufzuwerten.
+Goldmedaille erhalten!\nErziele weitere makellose Abschlüsse, um deine Ranglistenpunkte zu erhöhen.
+Die Rangliste ist leer
+Details
+Medailleninfo
+<b><size=50>Medaillen</size></b>\nNach jedem Abschluss erhältst du eine Medaille entsprechend deinem Ergebnis.
+Schließe das Level erstmals mit Führungslinie perfekt ab, um eine Silbermedaille zu erhalten.
+Schließe das Level ohne Führungslinie makellos ab, um eine Goldmedaille zu erhalten.
+<b><size=50>Ranglistenpunkte</size></b>\nJede Goldmedaille erhöht deine Ranglistenpunkte um 1.\nJe mehr Punkte, desto höher der Rang.
+Ränge
+„{0}“
+Makellose Reise • Gold
+Makellose Reise • Silver
+Medaille erhalten:
+Kompatibilitätswarnung zum exklusiven Vollbildmodus
+Der exklusive Vollbildmodus kann auf manchen Geräten die Spielleistung verbessern oder die Eingabeverzögerung verringern. Allerdings profitieren nicht alle Geräte davon.\nIn diesem Modus kann der Wechsel zum Desktop oder zu einer anderen Anwendung länger dauern und der Bildschirm dabei kurz schwarz werden. Wenn bestimmte Systemdialoge oder andere Systemfenster angezeigt werden, kann das Spiel vorübergehend minimiert werden oder zum Desktop wechseln. Das ist beim Wechsel des Anzeigemodus normal.\n\nExklusiven Vollbildmodus verwenden?
+Maximiert
+FSR-Leistungswarnung
+Dein Gerät erfüllt nicht die empfohlenen Systemanforderungen für den FSR-Modus „Natives AA“. Dadurch kann es im Spiel zu Rucklern kommen.\n\nMöchtest du fortfahren?
+
+MSAA-Leistungswarnung
+Dein Gerät erfüllt nicht die empfohlenen Systemanforderungen für MSAA. Dadurch kann es im Spiel zu Rucklern kommen.\n\nMöchtest du fortfahren?
+Online-Spiel
+Steam-Kontoinformationen konnten nicht abgerufen werden. Melde dich im Steam-Client an und versuche es erneut.
+Online-Spiele sind im Arcade-Modus nicht verfügbar.
+Online-Spiele sind in dieser Version deaktiviert.
+Verbindung zu Steam fehlgeschlagen. Versuche es später erneut.
+Raum konnte nicht erstellt werden. Versuche es später erneut.
+Bitte einen Raumnamen eingeben
+Aktion fehlgeschlagen
+Aktion fehlgeschlagen: {0}
+Ein Raum wird erstellt oder betreten. Bitte warte, bis der Vorgang abgeschlossen ist.
+Du bist bereits in einem Raum
+Steam ist nicht bereit (Client nicht gestartet oder Steam-API nicht initialisiert)
+Ungültiger Steam-Einladungscode: {0}
+Steam-Lobby konnte nicht erstellt werden: {0}
+Ein-/Ausgabefehler
+Raumerstellung abgebrochen
+Raumbeitritt abgebrochen
+Aktion abgebrochen
+Beitritt zur Steam-Lobby fehlgeschlagen: {0}
+Die Partie hat bereits begonnen. Ein Beitritt ist derzeit nicht möglich.
+Inkompatible Raumversion: Raum={0}, deine Version={1}
+Steam ist nicht bereit. Stelle sicher, dass der Steam-Client läuft und die Steam-API initialisiert ist.
+{0} fehlgeschlagen: keine Verbindung zu Steam.
+Du kannst dem Raum deines Freundes nicht beitreten. Prüfe, ob die Einladung noch gültig ist.
+Raum erstellen
+Nur Steam-Freunde
+Level auswählen
+Jemand
+{0} empfiehlt
+{0} empfiehlt
+„{0}“
+Warten auf den Start durch den Host
+Melde dich auf der Raumseite bereit
+Der Host hat ein Level ausgewählt
+„{0}“ ausgewählt
+Level „{0}“ nicht gefunden. Beitritt nicht möglich.
+„{0}“ wird heruntergeladen…
+Zeitüberschreitung beim Download von „{0}“. Beitritt zu dieser Partie nicht möglich.
+Level konnte nicht geladen werden
+„{0}“ wird geladen…
+Level geladen
+Das Level ist noch nicht bereit. Start nicht möglich.
+Level kann nicht betreten werden
+Zeitüberschreitung beim Laden von „{0}“. Beitritt zu dieser Partie nicht möglich.
+ist dem Raum beigetreten
+hat den Raum verlassen
+Ein Spieler
+Kein Level ausgewählt
+Ausgewähltes Level: {0}
+Einladungscode: {0}
+Host: {0}
+Steam-Freundesraum
+Spielversion: {0}
+Unbekannt
+Spieler: {0}/{1}
+Bereit: {0}/{1}
+Noch keine Spielerinformationen
+Bereitschaft aufheben
+Bereit
+Achtung: Host-Version {0}, deine Version {1}. Die Synchronisierung könnte fehlschlagen.
+Achtung: unterschiedliche Build-Nummern (Host: {0}, du: {1}). Online-Spiele sind normalerweise trotzdem möglich.
+Alle sind bereit. Es geht gleich los…
+Alle sind bereit. Der Host muss ein Level auswählen und starten…
+Steam-Freundeseinladung konnte nicht geöffnet werden. Kopiere den Einladungscode und sende ihn an deine Freunde.
+Einladungscode kopiert
+Nicht mit einem Steam-Raum verbunden
+Verbindung zum Steam-Raum getrennt
+{0} ms
+—
+Profil
+Dieser Spieler hat kein zugängliches Profil.
+{0} (ich)
+Fertig
+{0}%
+—
+Warten, bis die anderen Spieler bereit sind
+Los
+Die Partie beginnt nach Ablauf des Countdowns
+Die Partie wird nach Ablauf des Countdowns ausgewertet
+Startet nach der Wiederbelebung automatisch
+Spielerliste
+Level auswählen
+Raum verlassen
+Freunde einladen
+Du
+Host
+Raumname (erforderlich)
+Maximale Spielerzahl
+Raum von {0}
+Raum beitreten
+Einladungscode eingeben
+Bitte einen Einladungscode eingeben
+Raum teilen
+Link kopieren
+Teilen
+Tritt meinem Raum bei: {0}
+Raumlink kopiert
+Freigabelink für den Raum konnte nicht erstellt werden
+Nicht belegt
+Tastenbelegungskonflikt
+{0} ist bereits „{1}“ zugewiesen. Diese Belegungen tauschen?
+Tauschen
+Diese Taste ist für Menüs reserviert. Wähle eine andere Taste.
+Diese Taste ist mehreren Aktionen zugewiesen. Wähle eine andere Taste.
+Figurensteuerung, Spezialinteraktion und Pause müssen jeweils eine gültige Belegung behalten.
+Die Standardbelegung kollidiert mit einer anderen Spielaktion. Ändere zuerst deren Belegung.
+Controller getrennt. Das Spiel ist pausiert. Verbinde ihn erneut und wähle Fortsetzen.
+Controller getrennt. Die Partie läuft weiter. Verbinde ihn erneut oder nutze die Tastatur.
+Untere Taste
+Rechte Taste
+Linke Taste
+Obere Taste
+Steuerkreuz
+Steuerkreuz oben
+Steuerkreuz unten
+Steuerkreuz links
+Steuerkreuz rechts
+Linker Stick
+Rechter Stick
+Linken Stick drücken
+Rechten Stick drücken
+Linker Trigger
+Rechter Trigger
+Auswahl
+Navigieren
+Vorheriger Tab
+Nächster Tab
+Suchen
+Level betreten
+Scrollen
+Menü
+Oben
+Unten
+Zweite Bestätigung
+Zusatzaktion
+Funktion 6
+Funktion 7
+Funktion 8
+Funktion 9
+Funktion 10
+Funktion 11
+Funktion 12
+Favorisieren
+Einfügen
+Leeren
+Skins / Dekorationen
+Vorheriger Tab
+Nächster Tab
+Leeren
+Suchen
+Bei Verwendung eines Controllers empfehlen wir, das Steam-Big-Picture-Overlay im Spiel zu aktivieren und das Spiel im Big-Picture-Modus zu starten, um die Bildschirmtastatur zu nutzen. Du kannst auch eine physische Tastatur zur Texteingabe verwenden.
+Vibration
+Level verlassen
+Tag entfernen
+Medaille drehen
+Neue Inhalte
+Oberflächenskalierung
+en
+In „Fotos“ sichern
+Bild exportieren
+Dynamischer Cursor
+Cursorgröße
+Latenzmodus
+Automatisch
+Niedrige Latenz
+Flüssigkeit bevorzugen
+Passt die Bildberechnung des Spiels an. „Niedrige Latenz“ kann die Reaktionsgeschwindigkeit verbessern, aber leichte Ruckler verursachen. „Flüssigkeit bevorzugen“ erhöht die Anzeigeverzögerung für eine flüssigere Darstellung.
+Debugmenü
+Vibrationstest
+Welchen Spielstand möchtest du behalten?
+Der gewählte Spielstand wird vollständig übernommen und mit der Steam Cloud synchronisiert.
+Lokaler Spielstand
+Deine Auswahl wurde gespeichert. Starte das Spiel neu, um diesen Spielstand zu laden.
+Abgeschlossene Level: {0}
+Cloud-Spielstand
+Levelliste
+Update verfügbar
+Eine neue Version des Spiels ist verfügbar. Bitte aktualisiere das Spiel über den Steam-Client und versuche es erneut.
+Beenden und über Steam aktualisieren
+Spiel beenden
+Die Natur
+Sleepwalking

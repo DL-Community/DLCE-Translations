@@ -90,7 +90,7 @@ Dostępne za {0}
 Wyposażono
 Załóż
 Darmowe wskrzeszenia: {0}/{1}
-Czy chcesz wydać {0} gwiazdek, aby tymczasowo odblokować linię pomocniczą?
+Czy chcesz wydać {0} #Coin-Icon#, aby tymczasowo odblokować linię pomocniczą?
 Nie udało się odebrać codziennych darmowych gwiazdek: weryfikacja czasu nie powiodła się.
 Ustawienia zaawansowane
 To ustawienie dotyczy tylko bieżącego poziomu i umożliwia osobną regulację każdego poziomu względem globalnego opóźnienia muzyki.\n\n<b>Rzeczywiste opóźnienie = Opóźnienie poziomu + Opóźnienie globalne</b>
@@ -531,7 +531,7 @@ Nie udało się sprawdzić aktualizacji. Spróbować ponownie?
 Nie udało się pobrać aktualizacji. Ponawianie próby…
 Współpraca
 Pomiń poziom
-Użyć {0} nut, aby pominąć ten poziom wyzwania?
+Użyć {0} #Note-Icon#, aby pominąć ten poziom wyzwania?
 Za mało nut. Aby pominąć poziom, potrzebujesz co najmniej {0}.
 {0}d {1}h
 Odświeżenie za: {0}
@@ -588,3 +588,221 @@ OSTRZEŻENIE: NADWRAŻLIWOŚĆ NA ŚWIATŁO / NAPADY PADACZKOWE
 Ranking Steam
 Linia pomocnicza
 Odblokowanie poziomu
+Natywne AA
+Ultra jakość
+Jakość
+Zbalansowany
+Wydajność
+Ultra wydajność
+Tryb jakości FSR
+Ostrość FSR
+Piekło
+Ranking globalny
+Ranking znajomych
+Moja pozycja
+Bezbłędna podróż
+Ukończ poziom perfekcyjnie, aby odblokować medal.\nUkończ go bezbłędnie bez linii prowadzącej, aby ulepszyć medal do złotego.
+Zdobyto srebrny medal!\nUkończ poziom bezbłędnie bez linii prowadzącej, aby ulepszyć medal do złotego.
+Zdobyto złoty medal!\nKontynuuj bezbłędne ukończenia, aby zwiększać wynik rankingu.
+Tabela wyników jest pusta
+Szczegóły
+Informacje o medalach
+<b><size=50>Medale</size></b>\nPo każdym ukończeniu otrzymasz medal zależny od wyniku.
+Ukończ poziom perfekcyjnie po raz pierwszy z linią prowadzącą, aby zdobyć srebrny medal.
+Ukończ poziom bezbłędnie bez linii prowadzącej, aby zdobyć złoty medal.
+<b><size=50>Wynik rankingu</size></b>\nKażdy złoty medal zwiększa wynik o 1.\nIm wyższy wynik, tym wyższa pozycja.
+Rangi
+„{0}”
+Bezbłędna podróż • Gold
+Bezbłędna podróż • Silver
+Zdobyto medal:
+Ostrzeżenie dotyczące zgodności wyłącznego trybu pełnoekranowego
+Wyłączny tryb pełnoekranowy może poprawić wydajność gry lub zmniejszyć opóźnienie sterowania na niektórych urządzeniach, ale nie na wszystkich.\nW tym trybie przełączanie na pulpit lub do innej aplikacji może trwać dłużej, a ekran może na chwilę stać się czarny. Gdy pojawią się niektóre systemowe okna dialogowe lub inne okna systemowe, gra może tymczasowo się zminimalizować lub przełączyć na pulpit. Jest to normalne podczas zmiany trybu wyświetlania.\n\nCzy chcesz użyć wyłącznego trybu pełnoekranowego?
+Zmaksymalizowane
+Ostrzeżenie dotyczące wydajności FSR
+Twoje urządzenie nie spełnia zalecanych wymagań dla trybu FSR „Natywne AA”, co może powodować przycięcia gry.\n\nCzy chcesz kontynuować?
+
+Ostrzeżenie dotyczące wydajności MSAA
+Twoje urządzenie nie spełnia zalecanych wymagań dla MSAA, co może powodować przycięcia gry.\n\nCzy chcesz kontynuować?
+Gra online
+Nie można pobrać danych konta Steam. Zaloguj się w kliencie Steam i spróbuj ponownie.
+Gra online jest niedostępna w trybie pokazowym.
+Gra online jest wyłączona w tej wersji.
+Nie można połączyć się ze Steam. Spróbuj ponownie później.
+Nie można utworzyć pokoju. Spróbuj ponownie później.
+Wpisz nazwę pokoju
+Operacja nie powiodła się
+Operacja nie powiodła się: {0}
+Trwa tworzenie pokoju lub dołączanie do niego. Poczekaj na zakończenie operacji.
+Jesteś już w pokoju
+Steam nie jest gotowy (klient nie działa lub API Steam nie zostało zainicjalizowane)
+Nieprawidłowy kod zaproszenia do pokoju Steam: {0}
+Nie udało się utworzyć lobby Steam: {0}
+Błąd wejścia/wyjścia
+Anulowano tworzenie pokoju
+Anulowano dołączanie do pokoju
+Anulowano operację
+Nie udało się dołączyć do lobby Steam: {0}
+Mecz już się rozpoczął. Teraz nie można dołączyć do pokoju.
+Niezgodna wersja pokoju: pokój={0}, twoja wersja={1}
+Steam nie jest gotowy. Upewnij się, że klient Steam działa, a API Steam zostało zainicjalizowane.
+Nie udało się wykonać {0}: brak połączenia ze Steam.
+Nie można dołączyć do pokoju znajomego. Sprawdź, czy zaproszenie jest nadal ważne.
+Utwórz pokój
+Tylko znajomi ze Steam
+Wybierz poziom
+Ktoś
+{0} poleca
+{0} poleca
+„{0}”
+Oczekiwanie na rozpoczęcie przez gospodarza
+Zgłoś gotowość na stronie pokoju
+Gospodarz wybrał poziom
+Wybrano „{0}”
+Nie znaleziono poziomu „{0}”. Nie można dołączyć.
+Pobieranie „{0}”…
+Upłynął limit czasu pobierania „{0}”. Nie można dołączyć do tego meczu.
+Nie udało się wczytać poziomu
+Wczytywanie „{0}”…
+Poziom wczytany
+Poziom nie jest jeszcze gotowy. Nie można rozpocząć.
+Nie można wejść na poziom
+Upłynął limit czasu wczytywania „{0}”. Nie można dołączyć do tego meczu.
+dołączył do pokoju
+opuścił pokój
+Gracz
+Nie wybrano poziomu
+Wybrany poziom: {0}
+Kod zaproszenia: {0}
+Gospodarz: {0}
+Pokój znajomych ze Steam
+Wersja gry: {0}
+Nieznana
+Gracze: {0}/{1}
+Gotowi: {0}/{1}
+Brak informacji o graczach
+Anuluj gotowość
+Gotowy
+Uwaga: wersja gospodarza to {0}, twoja to {1}. Synchronizacja może się nie powieść.
+Uwaga: numery kompilacji są różne (gospodarz: {0}, ty: {1}). Zwykle nie wpływa to na grę online.
+Wszyscy gotowi. Zaraz zaczynamy…
+Wszyscy gotowi. Oczekiwanie, aż gospodarz wybierze poziom i rozpocznie mecz…
+Nie można otworzyć zaproszeń znajomych Steam. Skopiuj kod zaproszenia i wyślij go znajomym.
+Skopiowano kod zaproszenia
+Brak połączenia z pokojem Steam
+Utracono połączenie z pokojem Steam
+{0} ms
+—
+Profil
+Ten gracz nie ma dostępnego profilu.
+{0} (ja)
+Ukończono
+{0}%
+—
+Oczekiwanie na gotowość innych graczy
+Start
+Mecz rozpocznie się po zakończeniu odliczania
+Wyniki meczu zostaną obliczone po zakończeniu odliczania
+Automatyczny start po odrodzeniu
+Lista graczy
+Wybierz poziom
+Opuść pokój
+Zaproś znajomych
+Ty
+Gospodarz
+Nazwa pokoju (wymagana)
+Maksymalna liczba graczy
+Pokój gracza {0}
+Dołącz do pokoju
+Wpisz kod zaproszenia
+Wpisz kod zaproszenia
+Udostępnij pokój
+Kopiuj link
+Udostępnij
+Dołącz do mojego pokoju: {0}
+Skopiowano link do pokoju
+Nie można utworzyć linku do udostępnienia pokoju
+Nieprzypisany
+Konflikt przycisków
+{0} jest już przypisany do: {1}. Zamienić te przypisania?
+Zamień
+Ten przycisk jest zarezerwowany dla menu. Wybierz inny.
+Ten przycisk jest przypisany do kilku działań. Wybierz inny.
+Sterowanie postacią, interakcja specjalna i pauza muszą mieć prawidłowe przypisania.
+Domyślne przypisanie koliduje z innym działaniem. Najpierw zmień jego przycisk.
+Kontroler odłączony. Gra została wstrzymana. Podłącz go ponownie i wybierz Wznów.
+Kontroler odłączony. Rozgrywka trwa dalej. Podłącz go ponownie lub użyj klawiatury.
+Dolny przycisk
+Prawy przycisk
+Lewy przycisk
+Górny przycisk
+Krzyżak
+Krzyżak w górę
+Krzyżak w dół
+Krzyżak w lewo
+Krzyżak w prawo
+Lewy drążek
+Prawy drążek
+Wciśnięcie lewego drążka
+Wciśnięcie prawego drążka
+Lewy spust
+Prawy spust
+Wybór
+Nawigacja
+Poprzednia karta
+Następna karta
+Szukaj
+Wejdź do poziomu
+Przewijanie
+Menu
+Góra
+Dół
+Dodatkowe potwierdzenie
+Działanie pomocnicze
+Funkcja 6
+Funkcja 7
+Funkcja 8
+Funkcja 9
+Funkcja 10
+Funkcja 11
+Funkcja 12
+Dodaj do ulubionych
+Wklej
+Wyczyść
+Skórki / Dekoracje
+Poprzednia karta
+Następna karta
+Wyczyść
+Szukaj
+Podczas korzystania z kontrolera zalecamy włączenie nakładki Steam Big Picture w grze i uruchamianie gry w trybie Big Picture, aby móc używać klawiatury ekranowej. Możesz też wpisywać tekst za pomocą fizycznej klawiatury.
+Wibracje
+Opuść poziom
+Usuń tag
+Obróć medal
+Nowa zawartość
+Skala interfejsu
+en
+Zapisz w Zdjęciach
+Eksportuj obraz
+Dynamiczny kursor
+Rozmiar kursora
+Tryb opóźnienia
+Automatycznie
+Niskie opóźnienie
+Priorytet płynności
+Dostosowuje sposób renderowania gry. „Niskie opóźnienie” może poprawić szybkość reakcji, ale może powodować lekkie przycięcia. „Priorytet płynności” zwiększa opóźnienie wyświetlania, aby zapewnić płynniejszy obraz.
+Menu debugowania
+Test wibracji
+Który zapis gry chcesz zachować?
+Gra użyje całego wybranego zapisu i zsynchronizuje go ze Steam Cloud.
+Zapis lokalny
+Twój wybór został zapisany. Uruchom grę ponownie, aby wczytać ten zapis.
+Ukończone poziomy: {0}
+Zapis w chmurze
+Lista poziomów
+Dostępna aktualizacja
+Dostępna jest nowa wersja gry. Zaktualizuj grę w kliencie Steam i spróbuj ponownie.
+Wyjdź i zaktualizuj na Steamie
+Wyjdź z gry
+Natura
+Sleepwalking
