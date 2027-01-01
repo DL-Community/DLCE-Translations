@@ -589,36 +589,36 @@ Bảng xếp hạng Steam
 Đường chỉ dẫn
 Mở khóa màn chơi
 AA nguyên bản
-Chất lượng siêu cao
+Chất lượng rất cao
 Chất lượng
 Cân bằng
 Hiệu năng
-Hiệu năng siêu cao
+Hiệu năng rất cao
 Chế độ chất lượng FSR
 Độ sắc nét FSR
 Địa Ngục
 Xếp hạng toàn cầu
 Xếp hạng bạn bè
 Hạng của tôi
-Hành trình hoàn mỹ
-Hoàn thành màn chơi một cách hoàn hảo để mở khóa huy chương.\nHoàn thành hoàn mỹ mà không dùng đường chỉ dẫn để nâng cấp thành huy chương vàng.
-Đã nhận huy chương bạc!\nHoàn thành hoàn mỹ mà không dùng đường chỉ dẫn để nâng cấp thành huy chương vàng.
-Đã nhận huy chương vàng!\nTiếp tục hoàn thành hoàn mỹ để tăng điểm xếp hạng.
+Hành trình hoàn hảo
+Hoàn thành màn chơi một cách hoàn hảo để mở khóa huy chương.\nHoàn thành hoàn hảo mà không dùng đường chỉ dẫn để nâng cấp thành huy chương vàng.
+Đã nhận huy chương bạc!\nHoàn thành hoàn hảo mà không dùng đường chỉ dẫn để nâng cấp thành huy chương vàng.
+Đã nhận huy chương vàng!\nTiếp tục hoàn thành hoàn hảo để tăng điểm xếp hạng.
 Bảng xếp hạng đang trống
 Chi tiết
 Hướng dẫn huy chương
 <b><size=50>Huy chương</size></b>\nSau mỗi lần hoàn thành, bạn nhận được huy chương tương ứng với kết quả.
 Hoàn thành màn chơi một cách hoàn hảo lần đầu với đường chỉ dẫn để nhận huy chương bạc.
-Hoàn thành hoàn mỹ không dùng đường chỉ dẫn để nhận huy chương vàng.
+Hoàn thành hoàn hảo và không dùng đường chỉ dẫn để nhận huy chương vàng.
 <b><size=50>Điểm xếp hạng</size></b>\nMỗi huy chương vàng cộng 1 điểm.\nĐiểm càng cao, thứ hạng càng cao.
 Xếp hạng
 
-Hành trình hoàn mỹ • Gold
-Hành trình hoàn mỹ • Silver
+Hành trình hoàn hảo • Vàng
+Hành trình hoàn hảo • 
 Đã nhận huy chương:
 Cảnh báo tương thích của chế độ toàn màn hình độc quyền
 Chế độ toàn màn hình độc quyền có thể cải thiện hiệu suất trò chơi hoặc giảm độ trễ đầu vào trên một số thiết bị, nhưng không phải thiết bị nào cũng được cải thiện.\nỞ chế độ này, việc chuyển sang màn hình nền hoặc ứng dụng khác có thể mất nhiều thời gian hơn và màn hình có thể tạm thời chuyển sang màu đen. Khi một số hộp thoại hoặc cửa sổ hệ thống xuất hiện, trò chơi có thể tạm thời thu nhỏ hoặc chuyển về màn hình nền. Đây là hiện tượng bình thường khi chuyển chế độ hiển thị.\n\nBạn có muốn sử dụng chế độ toàn màn hình độc quyền không?
-Tối đa hóa
+Cực đại hóa
 Cảnh báo hiệu suất FSR
 Thiết bị của bạn không đáp ứng cấu hình khuyến nghị cho chế độ AA nguyên bản của FSR, nên trò chơi có thể bị giật.\n\nBạn có muốn tiếp tục không?
 
@@ -634,7 +634,7 @@ Vui lòng nhập tên phòng
 Thao tác thất bại
 Thao tác thất bại: {0}
 Đang tạo hoặc tham gia phòng. Vui lòng chờ thao tác hiện tại hoàn tất.
-Bạn đã ở trong một phòng
+Bạn đã ở trong phòng.
 Steam chưa sẵn sàng (ứng dụng chưa chạy hoặc Steam API chưa được khởi tạo)
 Mã mời phòng Steam không hợp lệ: {0}
 Không thể tạo sảnh Steam: {0}
@@ -661,13 +661,13 @@ Chủ phòng đã chọn màn chơi
 Đã chọn “{0}”
 Không tìm thấy màn “{0}”. Không thể tham gia.
 Đang tải xuống “{0}”…
-Tải xuống “{0}” quá thời gian. Không thể tham gia trận này.
+Tải xuống “{0}” hết thời gian. Không thể tham gia trận này.
 Không thể tải màn chơi
 Đang tải “{0}”…
 Đã tải xong màn chơi
 Màn chơi chưa sẵn sàng. Không thể bắt đầu.
 Không thể vào màn chơi
-Tải màn “{0}” quá thời gian. Không thể tham gia trận này.
+Tải màn “{0}” hết thời gian. Không thể tham gia trận này.
 đã tham gia phòng
 đã rời phòng
 Một người chơi
@@ -685,8 +685,8 @@ Hủy sẵn sàng
 Sẵn sàng
 Chú ý: phiên bản chủ phòng là {0}, của bạn là {1}. Có thể không đồng bộ được.
 Chú ý: số bản dựng khác nhau (chủ phòng: {0}, bạn: {1}). Thông thường vẫn có thể chơi trực tuyến.
-Tất cả đã sẵn sàng. Sắp bắt đầu…
-Tất cả đã sẵn sàng. Đang chờ chủ phòng chọn màn và bắt đầu…
+Tất cả người chơi đã sẵn sàng. Sắp bắt đầu…
+Tất cả người chơi đã sẵn sàng. Đang chờ chủ phòng chọn màn và bắt đầu…
 Không thể mở giao diện mời bạn bè Steam. Hãy sao chép mã mời và gửi cho bạn bè.
 Đã sao chép mã mời
 Chưa kết nối với phòng Steam
@@ -801,7 +801,7 @@ Bản lưu trên máy
 Bản lưu trên đám mây
 Danh sách màn chơi
 Có bản cập nhật mới
-Trò chơi đã có phiên bản mới. Vui lòng cập nhật trò chơi trên ứng dụng Steam rồi thử lại.
+Trò chơi đã có phiên bản mới. Vui lòng cập nhật trò chơi trên ứng dụng Steam và thử lại.
 Thoát và cập nhật trên Steam
 Thoát trò chơi
 Thiên Nhiên
